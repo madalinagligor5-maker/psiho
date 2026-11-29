@@ -167,6 +167,38 @@
   .advent-bar__sub{opacity:.85}
   .advent-bar__cta{flex:none;background:#E9C87A;color:#1F3A2B;font-weight:700;font-size:.82rem;padding:.3rem .85rem;border-radius:999px;white-space:nowrap}
   @media(max-width:700px){.advent-bar{justify-content:space-between;gap:.6rem;font-size:.82rem;padding:.5rem .8rem;text-align:left}.advent-bar__sub,.advent-bar__star{display:none}}
+  /* ---- Calendar de Advent: banner mare, sus ---- */
+  .advent{position:relative;overflow:hidden;isolation:isolate;color:#F6ECD2;background:radial-gradient(120% 140% at 50% 0%,#2C6A49 0%,#1B4531 45%,#102A1E 100%)}
+  .advent__stars{position:absolute;inset:0;z-index:-1;pointer-events:none}
+  .advent__stars i{position:absolute;color:#F2D58C;font-style:normal;line-height:1;animation:advTw 3.6s ease-in-out infinite}
+  @keyframes advTw{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+  .advent__fir{position:absolute;top:-8px;bottom:-8px;width:170px;z-index:-1;pointer-events:none}
+  .advent__fir--l{display:none;left:-4px;transform:scaleX(-1)}.advent__fir--r{right:-4px}
+  .advent__in{width:var(--wrap);margin-inline:auto;padding:clamp(1.6rem,4vw,2.8rem) 0;display:grid;gap:1.6rem 3rem;align-items:center;position:relative}
+  .advent__eyebrow{margin:0;font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#E9C87A}
+  .advent h2{margin:.5rem 0 .6rem;font-family:var(--serif);font-weight:600;font-size:clamp(2rem,1.2rem + 3.4vw,3.6rem);line-height:1.04;color:#FBF1D9;text-wrap:balance}
+  .advent h2 em{display:block;font-style:italic;font-weight:500;color:#F2D58C}
+  .advent__sub{margin:0 0 1.2rem;max-width:46ch;color:#E7DCC0;font-size:1.02rem;line-height:1.6}
+  .advent__sub b{color:#FBF1D9}
+  .advent__form{max-width:34rem;position:relative}
+  .advent__row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem}
+  .advent__row input[type=email]{min-width:0;width:100%;font:inherit;color:#2A1F1B;background:#FFFBF2;border:2px solid transparent;border-radius:999px;padding:.85rem 1.2rem}
+  .advent__row input[type=email]:focus{outline:none;border-color:#E9C87A}
+  .advent__btn{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:999px;padding:.85rem 1.5rem;background:linear-gradient(180deg,#F2D58C,#DDB45C);color:#2B2410;box-shadow:0 8px 22px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.5);white-space:nowrap;transition:transform .2s}
+  .advent__btn:hover{transform:translateY(-2px)}.advent__btn[disabled]{opacity:.65;cursor:default}
+  .advent__consent{display:flex;gap:.6rem;align-items:flex-start;margin-top:.8rem;font-size:.8rem;line-height:1.5;color:#CFC5AA}
+  .advent__consent input{margin-top:.2rem;accent-color:#E9C87A}.advent__consent a{color:#F2D58C}
+  .advent__msg{margin:.7rem 0 0;min-height:1.2em;font-size:.92rem;color:#F2D58C;font-weight:600}.advent__msg.err{color:#FFB4A2}
+  .advent .hp{position:absolute;left:-9999px;width:1px;height:1px}
+  .advent__doors{display:grid;grid-template-columns:repeat(6,1fr);gap:.55rem;max-width:23rem;justify-self:center}
+  .advent__door{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:1.05rem;color:#F2D58C;background:radial-gradient(circle at 35% 30%,#B83A3A,#7E1F25 70%);border:1.5px solid rgba(242,213,140,.55);box-shadow:0 4px 10px rgba(0,0,0,.35)}
+  .advent__door:nth-child(3n+2){background:radial-gradient(circle at 35% 30%,#3F8A5F,#1F5238 70%)}
+  .advent__door--gold{background:radial-gradient(circle at 35% 30%,#FBE7A8,#D3A545 70%)!important;color:#3A2B07;border-color:#FFF3C9;box-shadow:0 0 18px rgba(242,213,140,.7)}
+  @media(min-width:900px){.advent__in{grid-template-columns:1.15fr .85fr}}
+  @media(min-width:1500px){.advent__fir--l{display:block;width:220px}.advent__fir--r{width:220px}}
+  @media(max-width:899px){.advent__doors{display:none}.advent__fir{opacity:.3;width:30vw}.advent__fir--l{display:block}}
+  @media(max-width:560px){.advent__row{grid-template-columns:1fr}.advent__btn{width:100%}}
+  @media(prefers-reduced-motion:reduce){.advent__stars i{animation:none;opacity:.7}}
   header.top{position:sticky; top:0; z-index:40; background:color-mix(in srgb,var(--bg) 82%,transparent);
     backdrop-filter:saturate(140%) blur(12px); border-bottom:1px solid var(--line)}
   .bar{width:var(--wrap); margin-inline:auto; display:flex; align-items:center; gap:1.5rem; height:74px}
@@ -423,12 +455,59 @@
 
 <a class="skip-link" href="#continut">Sari la conținut</a>
 
+<section class="advent" id="advent" aria-labelledby="advent-titlu">
+  <div class="advent__stars" aria-hidden="true"><i style="left:43%;top:25%;font-size:16px;animation-delay:2.3s">✦</i><i style="left:11%;top:74%;font-size:8px;animation-delay:1.3s">✦</i><i style="left:9%;top:70%;font-size:10px;animation-delay:0.1s">✦</i><i style="left:57%;top:59%;font-size:8px;animation-delay:0.8s">✦</i><i style="left:72%;top:60%;font-size:8px;animation-delay:2.9s">✦</i><i style="left:17%;top:34%;font-size:8px;animation-delay:2.0s">✦</i><i style="left:52%;top:12%;font-size:10px;animation-delay:0.2s">✦</i><i style="left:19%;top:43%;font-size:16px;animation-delay:0.5s">✦</i><i style="left:17%;top:79%;font-size:12px;animation-delay:2.0s">✦</i><i style="left:89%;top:29%;font-size:8px;animation-delay:2.0s">✦</i><i style="left:83%;top:30%;font-size:12px;animation-delay:0.3s">✦</i><i style="left:93%;top:14%;font-size:8px;animation-delay:2.2s">✦</i><i style="left:65%;top:74%;font-size:16px;animation-delay:2.7s">✦</i><i style="left:61%;top:80%;font-size:16px;animation-delay:1.3s">✦</i><i style="left:33%;top:29%;font-size:10px;animation-delay:0.3s">✦</i><i style="left:40%;top:73%;font-size:16px;animation-delay:3.1s">✦</i><i style="left:95%;top:63%;font-size:12px;animation-delay:2.1s">✦</i><i style="left:11%;top:21%;font-size:16px;animation-delay:0.6s">✦</i><i style="left:45%;top:25%;font-size:16px;animation-delay:1.5s">✦</i><i style="left:87%;top:15%;font-size:12px;animation-delay:1.2s">✦</i><i style="left:46%;top:82%;font-size:16px;animation-delay:2.0s">✦</i><i style="left:60%;top:14%;font-size:8px;animation-delay:3.3s">✦</i><i style="left:62%;top:91%;font-size:8px;animation-delay:0.2s">✦</i><i style="left:91%;top:45%;font-size:16px;animation-delay:1.0s">✦</i><i style="left:51%;top:91%;font-size:12px;animation-delay:0.1s">✦</i><i style="left:61%;top:51%;font-size:10px;animation-delay:2.1s">✦</i></div>
+  <svg class="advent__fir advent__fir--l" viewBox="0 0 130 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><line x1="130" y1="0" x2="130" y2="400" stroke="#0F2A1D" stroke-width="5"/><path d="M130 14 Q96 22 61 48" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 24 Q102 36 75 66" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="61" cy="48" r="4" fill="#F2D58C"/><path d="M130 40 Q92 48 54 74" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 50 Q100 62 69 92" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 66 Q88 74 47 100" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 76 Q97 88 64 118" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="47" cy="100" r="4" fill="#F2D58C"/><path d="M130 92 Q85 100 40 126" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 102 Q94 114 58 144" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 118 Q82 126 33 152" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 128 Q91 140 52 170" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="33" cy="152" r="4" fill="#F2D58C"/><path d="M130 144 Q78 152 26 178" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 154 Q88 166 47 196" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 170 Q74 178 19 204" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 180 Q86 192 41 222" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="19" cy="204" r="4" fill="#F2D58C"/><path d="M130 196 Q71 204 12 230" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 206 Q83 218 36 248" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 222 Q73 230 16 256" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 232 Q84 244 39 274" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="16" cy="256" r="4" fill="#F2D58C"/><path d="M130 248 Q77 256 24 282" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 258 Q88 270 45 300" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 274 Q80 282 31 308" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 284 Q90 296 51 326" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="31" cy="308" r="4" fill="#F2D58C"/><path d="M130 300 Q84 308 38 334" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 310 Q93 322 56 352" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 326 Q88 334 45 360" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 336 Q96 348 62 378" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="45" cy="360" r="4" fill="#F2D58C"/><path d="M130 352 Q91 360 52 386" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 362 Q99 374 68 404" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 378 Q94 386 59 412" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 388 Q102 400 73 430" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="59" cy="412" r="4" fill="#F2D58C"/></svg>
+  <svg class="advent__fir advent__fir--r" viewBox="0 0 130 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><line x1="130" y1="0" x2="130" y2="400" stroke="#0F2A1D" stroke-width="5"/><path d="M130 14 Q96 22 61 48" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 24 Q102 36 75 66" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="61" cy="48" r="4" fill="#F2D58C"/><path d="M130 40 Q92 48 54 74" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 50 Q100 62 69 92" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 66 Q88 74 47 100" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 76 Q97 88 64 118" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="47" cy="100" r="4" fill="#F2D58C"/><path d="M130 92 Q85 100 40 126" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 102 Q94 114 58 144" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 118 Q82 126 33 152" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 128 Q91 140 52 170" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="33" cy="152" r="4" fill="#F2D58C"/><path d="M130 144 Q78 152 26 178" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 154 Q88 166 47 196" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 170 Q74 178 19 204" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 180 Q86 192 41 222" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="19" cy="204" r="4" fill="#F2D58C"/><path d="M130 196 Q71 204 12 230" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 206 Q83 218 36 248" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 222 Q73 230 16 256" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 232 Q84 244 39 274" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="16" cy="256" r="4" fill="#F2D58C"/><path d="M130 248 Q77 256 24 282" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 258 Q88 270 45 300" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 274 Q80 282 31 308" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 284 Q90 296 51 326" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="31" cy="308" r="4" fill="#F2D58C"/><path d="M130 300 Q84 308 38 334" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 310 Q93 322 56 352" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 326 Q88 334 45 360" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 336 Q96 348 62 378" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="45" cy="360" r="4" fill="#F2D58C"/><path d="M130 352 Q91 360 52 386" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 362 Q99 374 68 404" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M130 378 Q94 386 59 412" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M130 388 Q102 400 73 430" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="59" cy="412" r="4" fill="#F2D58C"/></svg>
+  <div class="advent__in">
+    <div>
+      <p class="advent__eyebrow">✦ Newsletter · 1–24 decembrie</p>
+      <h2 id="advent-titlu">Calendar de Advent <em>pentru suflet</em></h2>
+      <p class="advent__sub">În fiecare dimineață, până pe 24 decembrie, primești un mesaj scurt: <b>o carte</b>, <b>un gând bun</b> și <b>o idee din terapia sistemică</b>. O pauză blândă, doar a ta.</p>
+      <form class="advent__form" id="advent-form" novalidate>
+        <input type="hidden" name="access_key" value="beedf521-7a91-4329-9b2f-816696abb58d">
+        <input type="hidden" name="subject" value="Înscriere Calendar de Advent — cristinaadam.ro">
+        <input type="hidden" name="from_name" value="Calendar de Advent Adam Cristina">
+        <input type="hidden" name="tip" value="Abonare newsletter (Calendar de Advent)">
+        <label class="sr-only" for="advent-email">Adresa de email</label>
+        <div class="advent__row">
+          <input id="advent-email" type="email" name="email" required autocomplete="email" placeholder="adresa@exemplu.ro">
+          <button type="submit" class="advent__btn" id="advent-btn">Mă înscriu gratuit</button>
+        </div>
+        <label class="advent__consent"><input type="checkbox" name="consimtamant" value="Da" required><span>Sunt de acord să primesc mesajele calendarului și newsletterul și am citit <a href="/confidentialitate">politica de confidențialitate</a>. Mă pot retrage oricând.</span></label>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="advent__msg" id="advent-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="advent__doors" aria-hidden="true"><span class="advent__door advent__door--gold">1</span><span class="advent__door">2</span><span class="advent__door">3</span><span class="advent__door">4</span><span class="advent__door">5</span><span class="advent__door">6</span><span class="advent__door">7</span><span class="advent__door">8</span><span class="advent__door">9</span><span class="advent__door">10</span><span class="advent__door">11</span><span class="advent__door">12</span><span class="advent__door">13</span><span class="advent__door">14</span><span class="advent__door">15</span><span class="advent__door">16</span><span class="advent__door">17</span><span class="advent__door">18</span><span class="advent__door">19</span><span class="advent__door">20</span><span class="advent__door">21</span><span class="advent__door">22</span><span class="advent__door">23</span><span class="advent__door advent__door--gold">24</span></div>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('advent-form'); if(!f) return;
+  var msg=document.getElementById('advent-msg'), btn=document.getElementById('advent-btn');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(f.botcheck.checked) return;
+    if(!f.email.value||!f.email.checkValidity()){msg.textContent='Scrie o adresă de email validă.';msg.className='advent__msg err';f.email.focus();return;}
+    if(!f.consimtamant.checked){msg.textContent='Bifează acordul ca să te poți înscrie.';msg.className='advent__msg err';return;}
+    btn.disabled=true;btn.textContent='Se înscrie...';msg.textContent='';msg.className='advent__msg';
+    var data={};new FormData(f).forEach(function(v,k){data[k]=v;});
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+    .then(function(r){return r.json();}).then(function(j){
+      if(!j.success) throw new Error(j.message||'eroare');
+      try{localStorage.setItem('newsletter-popup-v1',JSON.stringify({abonat:true,la:new Date().toISOString()}));}catch(e){}
+      if(window.dataLayer) window.dataLayer.push({event:'newsletter_abonare',sursa:'advent_banner'});
+      f.reset();msg.textContent='Te-ai înscris. Primul mesaj ajunge pe 1 decembrie. Mulțumesc!';btn.textContent='Înscris ✓';
+    }).catch(function(){
+      msg.textContent='Înscrierea nu a reușit. Încearcă din nou sau scrie la terapiecunico@gmail.com.';msg.className='advent__msg err';
+      btn.disabled=false;btn.textContent='Mă înscriu gratuit';
+    });
+  });
+})();
+</script>
+
 <header class="top">
-  <a class="advent-bar" href="/newsletter?sursa=advent">
-    <span class="advent-bar__star" aria-hidden="true">✦</span>
-    <span class="advent-bar__text"><strong>Calendar de Advent pentru suflet</strong><span class="advent-bar__sub"> · 1–24 decembrie, un mesaj în fiecare zi</span></span>
-    <span class="advent-bar__cta">Înscrie-te gratuit →</span>
-  </a>
   <div class="bar">
     <a class="marca" href="/">
       <img class="marca__sigil" src="/favicon.svg" width="50" height="50" alt="">
