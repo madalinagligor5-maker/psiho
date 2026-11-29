@@ -9,6 +9,7 @@ import Pagina from '../layouts/Pagina.astro';
     <div class="nl-card">
       <p class="eyebrow">Newsletter</p>
       <h1>Psihologie explicată fără grabă.</h1>
+      <p class="nl-advent"><strong>✦ Calendar de Advent pentru suflet</strong> — din 1 până în 24 decembrie primești în fiecare dimineață un mesaj scurt: o carte, un gând bun și o idee din terapia sistemică și psihologie. Te înscrii mai jos.</p>
       <p class="muted nl-intro">Primești articole noi și idei practice despre anxietate, epuizare, relații și parenting. Fără mesaje dese și fără promisiuni simpliste.</p>
 
       <form id="nl-form" novalidate>
@@ -37,6 +38,8 @@ import Pagina from '../layouts/Pagina.astro';
     .nl-pagina{padding:clamp(2.5rem,7vw,6rem) 0;min-height:60vh;display:grid;place-items:center}
     .nl-card{width:min(38rem,100%);background:color-mix(in srgb,var(--lav-bg) 58%,var(--surface));border:1px solid var(--line);border-radius:32px;padding:clamp(1.8rem,5vw,3.2rem)}
     .nl-card h1{font-size:clamp(2rem,1.3rem+3vw,3rem);margin-top:.6rem}
+    .nl-advent{margin:1rem 0 0;padding:.9rem 1.1rem;border-radius:16px;background:#1F4A35;color:#F6ECD2;font-size:.95rem;line-height:1.55}
+    .nl-advent strong{color:#E9C87A}
     .nl-intro{margin:.9rem 0 1.6rem}
     .nl-rand{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.7rem}
     .nl-rand input{min-width:0;width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:12px;padding:.85rem 1rem}
