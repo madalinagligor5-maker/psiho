@@ -159,6 +159,14 @@
   .wrap{width:var(--wrap); margin-inline:auto}
 
   /* ---- header ---- */
+  /* banda de sus: Calendar de Advent (culori fixe, aceleasi in mod luminos si intunecat) */
+  .advent-bar{display:flex;align-items:center;justify-content:center;gap:.7rem;padding:.55rem 1rem;background:#1F4A35;color:#F6ECD2;text-decoration:none;font-size:.9rem;line-height:1.3;text-align:center}
+  .advent-bar:hover{background:#265A41}
+  .advent-bar:focus-visible{outline:2px solid #E9C87A;outline-offset:-4px}
+  .advent-bar__star{color:#E9C87A}
+  .advent-bar__sub{opacity:.85}
+  .advent-bar__cta{flex:none;background:#E9C87A;color:#1F3A2B;font-weight:700;font-size:.82rem;padding:.3rem .85rem;border-radius:999px;white-space:nowrap}
+  @media(max-width:700px){.advent-bar{justify-content:space-between;gap:.6rem;font-size:.82rem;padding:.5rem .8rem;text-align:left}.advent-bar__sub,.advent-bar__star{display:none}}
   header.top{position:sticky; top:0; z-index:40; background:color-mix(in srgb,var(--bg) 82%,transparent);
     backdrop-filter:saturate(140%) blur(12px); border-bottom:1px solid var(--line)}
   .bar{width:var(--wrap); margin-inline:auto; display:flex; align-items:center; gap:1.5rem; height:74px}
@@ -416,6 +424,11 @@
 <a class="skip-link" href="#continut">Sari la conținut</a>
 
 <header class="top">
+  <a class="advent-bar" href="/newsletter?sursa=advent">
+    <span class="advent-bar__star" aria-hidden="true">✦</span>
+    <span class="advent-bar__text"><strong>Calendar de Advent pentru suflet</strong><span class="advent-bar__sub"> · 1–24 decembrie, un mesaj în fiecare zi</span></span>
+    <span class="advent-bar__cta">Înscrie-te gratuit →</span>
+  </a>
   <div class="bar">
     <a class="marca" href="/">
       <img class="marca__sigil" src="/favicon.svg" width="50" height="50" alt="">
