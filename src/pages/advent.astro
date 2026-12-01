@@ -115,6 +115,7 @@ const ramura = (() => {
         <p class="fer__autor" id="fer-autor"></p>
         <p id="fer-carte-text"></p>
         <p class="fer__deCe"><b>De ce ți-o recomand.</b> <span id="fer-carte-dece"></span></p>
+        <a class="fer__link" id="fer-carte-link" target="_blank" rel="noopener noreferrer" href="#">Caută cartea →</a>
       </section>
       <section class="fer__sec">
         <p class="fer__eticheta">Gândul zilei</p>
@@ -136,6 +137,13 @@ const ramura = (() => {
         <h3 id="fer-film"></h3>
         <p class="fer__autor" id="fer-film-meta"></p>
         <p id="fer-film-text"></p>
+      </section>
+      <section class="fer__sec fer__muz">
+        <p class="fer__eticheta">♪ Muzica zilei</p>
+        <h3 id="fer-muz"></h3>
+        <p class="fer__autor" id="fer-muz-autor"></p>
+        <p id="fer-muz-text"></p>
+        <a class="fer__link" id="fer-muz-link" target="_blank" rel="noopener noreferrer" href="#">Ascultă acum →</a>
       </section>
       <section class="fer__sec">
         <p class="fer__eticheta">Întrebarea de seară</p>
@@ -235,6 +243,9 @@ const ramura = (() => {
     .fer__autor{margin:.15rem 0 .5rem;color:#6B6551;font-size:.95rem}
     .fer__sec p:not(.fer__eticheta):not(.fer__autor){margin:.4rem 0 0;line-height:1.7;font-size:1.02rem;color:#2D2A22}
     .fer blockquote{margin:0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid #D8A44B;font-family:var(--serif);font-size:1.35rem;line-height:1.5;color:#1F4A35;font-style:italic}
+    .fer__link{display:inline-block;margin-top:.7rem;padding:.55rem 1.1rem;border-radius:999px;background:#1F4A35;color:#F2D58C!important;font-weight:700;font-size:.92rem;text-decoration:none}
+    .fer__link:hover{background:#123222}
+    .fer__muz{background:linear-gradient(135deg,rgba(201,162,77,.18),rgba(142,42,42,.08));border-radius:18px;padding:1.2rem 1.2rem 1.3rem;border-top:0;margin-left:-.4rem;margin-right:-.4rem}
     .fer__deCe{font-size:.97rem!important;color:#4A4636!important}
     .fer__relax ol{margin:.5rem 0 0;padding-left:1.3rem;line-height:1.7}
     .fer__relax li{margin:.3rem 0;padding-left:.2rem}
@@ -331,6 +342,11 @@ const ramura = (() => {
         document.getElementById('fer-film').textContent = d.film.titlu;
         document.getElementById('fer-film-meta').textContent = d.film.regie + ', ' + d.film.an;
         document.getElementById('fer-film-text').textContent = d.film.text;
+        document.getElementById('fer-carte-link').href = d.carte.url;
+        document.getElementById('fer-muz').textContent = d.muzica.titlu;
+        document.getElementById('fer-muz-autor').textContent = d.muzica.autor;
+        document.getElementById('fer-muz-text').textContent = d.muzica.text;
+        document.getElementById('fer-muz-link').href = d.muzica.url;
         document.getElementById('fer-intrebare').textContent = d.intrebare;
         document.querySelector('.fer__in').scrollTop = 0;
         document.getElementById('fer-gand').textContent = d.gand;

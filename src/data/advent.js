@@ -6,6 +6,7 @@ export const ZILE = [
     zi: 1,
     carte: {
       titlu: 'Ține-mă strâns în brațe', autor: 'Sue Johnson',
+      url: 'https://www.google.com/search?q=%C8%9Aine-m%C4%83+str%C3%A2ns+%C3%AEn+bra%C8%9Be+Sue+Johnson+carte',
       text: 'Sue Johnson, creatoarea terapiei de cuplu centrate pe emoții, pornește de la o idee simplă: iubirea adultă e o legătură de atașament, la fel cum e legătura dintre un copil și părintele lui. Când ne certăm pentru vase, bani sau timp, de fapt ne întrebăm, fără să spunem, „ești acolo pentru mine?”. Cartea descrie ciclurile în care se blochează cuplurile (unul critică, celălalt se retrage) și propune conversații prin care se poate reface apropierea.',
       deCe: 'După ea, o ceartă încetează să mai fie doar un război și se vede și ce e dedesubt: dorința de apropiere.',
     },
@@ -14,11 +15,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Respirația 4-7-8', durata: '3 minute', pasi: ['Așază-te confortabil, cu spatele sprijinit și umerii lăsați.', 'Expiră complet pe gură.', 'Inspiră pe nas numărând până la 4.', 'Ține aerul numărând până la 7.', 'Expiră lent pe gură numărând până la 8.', 'Repetă de patru ori. Dacă amețești sau nu te simți bine, revino la respirația obișnuită.'] },
     film: { titlu: 'Inside Out', an: 2015, regie: 'Pete Docter', text: 'Un film de animație despre emoțiile unei fete de unsprezece ani, mutată într-un oraș nou. Ne arată cu blândețe că și tristețea are un rost: ne spune ce ne lipsește și îi cheamă pe ceilalți aproape. Bun de văzut cu cei mici, dar poate mai ales fără ei.' },
     intrebare: 'Cui i-ai spus azi, cu voce tare sau în gând, că ești aici pentru el?',
+    muzica: { titlu: 'Gymnopédie nr. 1', autor: 'Erik Satie', text: 'Ca o respirație lentă, pentru început de drum.', url: 'https://www.youtube.com/results?search_query=Gymnop%C3%A9die+nr.+1+Erik+Satie' },
   },
   {
     zi: 2,
     carte: {
       titlu: 'Creierul afirmativ', autor: 'Daniel J. Siegel și Tina Payne Bryson',
+      url: 'https://www.google.com/search?q=Creierul+afirmativ+Daniel+J.+Siegel+%C8%99i+Tina+Payne+Bryson+carte',
       text: 'Un ghid despre cum îi ajutăm pe copii să fie curajoși, curioși și rezilienți. Autorii vorbesc despre două moduri de a răspunde la viață: unul deschis, „da”, care explorează, și unul închis, „nu”, care se apără. Cartea oferă idei concrete pentru a hrăni starea de „da”: joacă, spațiu pentru emoții, încurajare la mici riscuri. Tradusă la Editura Paralela 45.',
       deCe: 'E o carte care nu cere părinților să fie perfecți, ci doar mai conștienți de momentul în care copilul are nevoie de conexiune înainte de lecție.',
     },
@@ -27,11 +30,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Ancorarea 5-4-3-2-1', durata: '4 minute', pasi: ['Oprește-te unde ești și privește în jur.', 'Numește cinci lucruri pe care le vezi.', 'Numește patru lucruri pe care le poți atinge, apoi atinge-le.', 'Numește trei sunete pe care le auzi.', 'Numește două mirosuri, reale sau imaginate.', 'Numește un gust. Respiră o dată adânc și observă unde a ajuns mintea.'] },
     film: { titlu: 'Ordinary People', an: 1980, regie: 'Robert Redford', text: 'O familie aparent perfectă în care nimeni nu poate vorbi despre durerea unei pierderi. Un film liniștit și dureros, despre cum tăcerea poate despărți oameni care se iubesc și cât de mult contează să ai pe cineva căruia să-i poți spune tot.' },
     intrebare: 'Când ai fost ultima dată calmat de prezența cuiva, nu de ce ți-a spus?',
+    muzica: { titlu: 'Clair de lune', autor: 'Claude Debussy', text: 'Lumina blândă a unei seri liniștite.', url: 'https://www.youtube.com/results?search_query=Clair+de+lune+Claude+Debussy' },
   },
   {
     zi: 3,
     carte: {
       titlu: 'Darurile imperfecțiunii', autor: 'Brené Brown',
+      url: 'https://www.google.com/search?q=Darurile+imperfec%C8%9Biunii+Bren%C3%A9+Brown+carte',
       text: 'Brené Brown, cercetătoare a rușinii și a vulnerabilității, propune zece „borne” pentru o viață trăită cu inima deschisă: de la cultivarea autenticității și a compasiunii față de sine până la odihnă, joacă și râs. Ideea de fond e că perfecțiunea e un scut, nu o calitate, și că apartenența adevărată începe unde ne arătăm așa cum suntem.',
       deCe: 'Are paragrafe scurte și poate fi citită seara, câte un capitol, ca un prieten care îți spune că nu ești singură.',
     },
@@ -40,11 +45,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Scanarea corpului', durata: '6 minute', pasi: ['Întinde-te sau așază-te și închide ochii.', 'Du atenția la tălpi: cum se simt, calde, reci, apăsate?', 'Urcă lent prin gambe, genunchi, coapse, observând fără să schimbi nimic.', 'Treci prin abdomen, piept, umeri, brațe și mâini.', 'Ajunge la gât, față și frunte; lasă falca moale.', 'Încheie cu trei respirații lungi și deschide ochii în ritmul tău.'] },
     film: { titlu: 'Good Will Hunting', an: 1997, regie: 'Gus Van Sant', text: 'Un tânăr genial care își ține oamenii la distanță și un psiholog care refuză să fie păcălit de armura lui. Una dintre cele mai cunoscute scene despre ce înseamnă să fii văzut și acceptat fără condiții.' },
     intrebare: 'Ce parte din tine ai ascuns azi ca să pari „în regulă”?',
+    muzica: { titlu: 'Aria din Suita nr. 3', autor: 'J. S. Bach', text: 'O melodie care parcă te ține de mână.', url: 'https://www.youtube.com/results?search_query=Aria+din+Suita+nr.+3+J.+S.+Bach' },
   },
   {
     zi: 4,
     carte: {
       titlu: 'Omul în căutarea sensului', autor: 'Viktor Frankl',
+      url: 'https://www.google.com/search?q=Omul+%C3%AEn+c%C4%83utarea+sensului+Viktor+Frankl+carte',
       text: 'Psihiatrul vienez Viktor Frankl a supraviețuit mai multor lagăre și a scris aici despre ceea ce l-a ținut în picioare: nu confortul, ci un sens. Prima parte e relatarea sobră a vieții din lagăr, a doua prezintă logoterapia, ideea că omul are, chiar și în suferință, libertatea de a-și alege atitudinea. O carte scurtă, care se citește lent.',
       deCe: 'Nu consolează ieftin. Te lasă cu o întrebare bună: pentru ce merită să mă trezesc mâine?',
     },
@@ -53,11 +60,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Respirația în pătrat', durata: '3 minute', pasi: ['Imaginează-ți un pătrat; fiecare latură e de patru timpi.', 'Inspiră pe nas numărând 1-2-3-4.', 'Ține aerul numărând 1-2-3-4.', 'Expiră lent numărând 1-2-3-4.', 'Rămâi fără aer numărând 1-2-3-4, apoi reia.', 'Fă șase runde și observă dacă umerii au coborât.'] },
     film: { titlu: 'La vita è bella (Viața e frumoasă)', an: 1997, regie: 'Roberto Benigni', text: 'Un tată care, în plin război, transformă groaza într-un joc pentru fiul lui. Un film care aduce împreună râsul și lacrimile și arată că sensul poate fi ceva pe care îl creăm pentru cei pe care îi iubim.' },
     intrebare: 'Care e un „pentru ce” care te-a ținut în picioare în ultima vreme?',
+    muzica: { titlu: 'Spiegel im Spiegel', autor: 'Arvo Pärt', text: 'Aproape tăcere, ca să lase loc gândurilor.', url: 'https://www.youtube.com/results?search_query=Spiegel+im+Spiegel+Arvo+P%C3%A4rt' },
   },
   {
     zi: 5,
     carte: {
       titlu: 'Drama copilului interior', autor: 'Alice Miller',
+      url: 'https://www.google.com/search?q=Drama+copilului+interior+Alice+Miller+carte',
       text: 'Psihanalista Alice Miller descrie cum mulți copii sensibili învață devreme să se adapteze nevoilor părinților și să-și ascundă propriile sentimente. Ca adulți, pot părea reușiți și totuși să simtă un gol sau o oboseală greu de explicat. Cartea e o invitație la a ne asculta nevoile adevărate. E o lectură grea, care merită citită cu pauze.',
       deCe: 'Ajută la a înțelege de unde vine nevoia de a fi mereu „bun” și mereu util, fără să dea vina pe nimeni.',
     },
@@ -66,11 +75,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Îmbrățișarea fluturelui', durata: '3 minute', pasi: ['Încrucișează brațele pe piept, cu palmele spre umeri.', 'Bate ușor, alternativ, cu stânga și cu dreapta, ca bătaia de aripi.', 'Respiră lent și gândește-te la un moment în care te-ai simțit în siguranță.', 'Dacă vine o emoție grea, las-o să treacă fără să o alungi.', 'Oprește-te când simți că ai ajuns la liniște.'] },
     film: { titlu: 'Mary and Max', an: 2009, regie: 'Adam Elliot', text: 'O animație în lut despre prietenia prin scrisori dintre o fetiță singuratică din Australia și un bărbat cu sindrom Asperger din New York. Tandră, uneori tristă, și mai ales onestă cu privire la singurătate și la cât de rar ne simțim înțeleși.' },
     intrebare: 'Ce nevoie a ta a rămas nespusă azi?',
+    muzica: { titlu: 'Nocturna op. 9 nr. 2', autor: 'Frédéric Chopin', text: 'Un vals de noapte, tandru și melancolic.', url: 'https://www.youtube.com/results?search_query=Nocturna+op.+9+nr.+2+Fr%C3%A9d%C3%A9ric+Chopin' },
   },
   {
     zi: 6,
     carte: {
       titlu: 'Mitul normalității', autor: 'Gabor Maté (împreună cu Daniel Maté)',
+      url: 'https://www.google.com/search?q=Mitul+normalit%C4%83%C8%9Bii+Gabor+Mat%C3%A9+%28%C3%AEmpreun%C4%83+cu+Daniel+Mat%C3%A9%29+carte',
       text: 'Medicul Gabor Maté pornește de la experiența lui clinică și argumentează că boala și suferința psihică nu pot fi înțelese în afara istoriei personale și a culturii în care trăim. Cartea îmbină povești de viață, cercetare și reflecție personală, cu accent pe trauma din copilărie și pe întoarcerea către sine. O carte amplă, apărută în română la Editura Herald.',
       deCe: 'Dă cuvinte pentru ceea ce corpul spune când noi tăcem și te invită să te privești cu mai multă blândețe.',
     },
@@ -79,11 +90,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Relaxare musculară progresivă', durata: '8 minute', pasi: ['Așază-te sau întinde-te, cu ochii închiși.', 'Strânge pumnii cinci secunde, apoi eliberează și simte diferența.', 'Procedează la fel cu brațele, umerii, fața, abdomenul, picioarele.', 'La fiecare grupă, tensionează ușor, nu dureros.', 'Încheie cu trei respirații lente, simțind greutatea corpului.', 'Dacă o zonă e dureroasă sau ai o afecțiune, sari peste ea.'] },
     film: { titlu: 'Amélie', an: 2001, regie: 'Jean-Pierre Jeunet', text: 'O tânără parizienă timidă care hotărăște să facă mici bucurii în viața celor din jur și, încet, descoperă că are nevoie de curaj și pentru ea. Un film colorat, plin de detalii mici, ideal pentru o seară în care vrei să zâmbești.' },
     intrebare: 'Ce ți-a spus corpul azi și ce i-ai răspuns?',
+    muzica: { titlu: 'Nuvole bianche', autor: 'Ludovico Einaudi', text: 'Nori albi și un pian care nu se grăbește.', url: 'https://www.youtube.com/results?search_query=Nuvole+bianche+Ludovico+Einaudi' },
   },
   {
     zi: 7,
     carte: {
       titlu: 'Inteligența erotică', autor: 'Esther Perel',
+      url: 'https://www.google.com/search?q=Inteligen%C8%9Ba+erotic%C4%83+Esther+Perel+carte',
       text: 'Psihoterapeuta Esther Perel pornește de la o întrebare incomodă: de ce dorința se stinge adesea tocmai în relațiile în care ne simțim cel mai în siguranță? Cartea explorează tensiunea dintre nevoia de siguranță și cea de aventură și arată cum cuplurile pot păstra vie curiozitatea față de celălalt. E scrisă cu căldură și fără prejudecăți. În română, la Editura Curtea Veche.',
       deCe: 'Nu oferă rețete, ci întrebări. Pentru cuplurile care vor să rămână curioase unul față de altul.',
     },
@@ -92,11 +105,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Ceaiul în atenție deplină', durata: '7 minute', pasi: ['Prepară o ceașcă de ceai sau altă băutură caldă.', 'Privește aburul și culoarea; ține ceașca în ambele mâini.', 'Miroase, apoi ia o înghițitură mică și simte gustul.', 'Observă temperatura, textura, cum coboară în corp.', 'Când mintea fuge, adu-o blând înapoi la gust.', 'Termină ceașca fără telefon și fără grabă.'] },
     film: { titlu: 'Marriage Story', an: 2019, regie: 'Noah Baumbach', text: 'Povestea unui divorț care voia să fie civilizat și devine tot mai dureros. Un portret sincer al iubirii care se schimbă și al celor pe care îi lasă pe loc. Greu, dar foarte uman.' },
     intrebare: 'Ce întrebare nouă i-ai pune azi celui mai apropiat om?',
+    muzica: { titlu: 'Pavane pour une infante défunte', autor: 'Maurice Ravel', text: 'Grațioasă și puțin tristă, ca o amintire.', url: 'https://www.youtube.com/results?search_query=Pavane+pour+une+infante+d%C3%A9funte+Maurice+Ravel' },
   },
   {
     zi: 8,
     carte: {
       titlu: 'A deveni o persoană', autor: 'Carl Rogers',
+      url: 'https://www.google.com/search?q=A+deveni+o+persoan%C4%83+Carl+Rogers+carte',
       text: 'Carl Rogers, părintele abordării centrate pe persoană, adună aici eseuri despre ce înseamnă o relație care vindecă: empatie, acceptare necondiționată și autenticitate. Ideea lui centrală e că oamenii se schimbă mai ușor când se simt ascultați decât când sunt sfătuiți. Capitolele pot fi citite separat.',
       deCe: 'O carte pentru oricine vrea să asculte mai bine, la serviciu, acasă sau la cabinet.',
     },
@@ -105,11 +120,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Relaxarea umerilor și a maxilarului', durata: '2 minute', pasi: ['Ridică umerii spre urechi, ține trei secunde.', 'Lasă-i să cadă brusc, cu o expirație zgomotoasă.', 'Deschide ușor gura și lasă falca să atârne.', 'Rotește umerii de cinci ori înapoi.', 'Mișcă ușor gâtul stânga-dreapta, fără forță.'] },
     film: { titlu: 'Dead Poets Society (Clubul poeților dispăruți)', an: 1989, regie: 'Peter Weir', text: 'Un profesor care îi învață pe elevi să-și caute vocea, într-o școală care pretinde conformism. Despre curajul de a gândi liber și despre prețul pe care îl poate avea.' },
     intrebare: 'Cui i-ai dat azi timp să se audă pe sine?',
+    muzica: { titlu: 'On the Nature of Daylight', autor: 'Max Richter', text: 'Pentru când ai nevoie să plângi puțin, fără motiv.', url: 'https://www.youtube.com/results?search_query=On+the+Nature+of+Daylight+Max+Richter' },
   },
   {
     zi: 9,
     carte: {
       titlu: 'Compasiunea de sine', autor: 'Kristin Neff',
+      url: 'https://www.google.com/search?q=Compasiunea+de+sine+Kristin+Neff+carte',
       text: 'Kristin Neff, pionieră în cercetarea compasiunii față de sine, arată că bunătatea față de noi înșine nu e răsfăț și nu duce la lene, ci ne face mai rezilienți. Descrie trei componente: blândețea față de sine, simțul umanității comune și atenția deplină. Cartea cuprinde și exerciții simple, ușor de repetat. Apărută la Curtea Veche.',
       deCe: 'Pentru cine are un critic interior foarte zgomotos și vrea să încerce o altă voce.',
     },
@@ -118,11 +135,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Mâna pe inimă', durata: '3 minute', pasi: ['Pune o mână pe piept și simte căldura ei.', 'Respiră lent și simte mișcarea pieptului.', 'Spune-ți în gând: „Acesta e un moment greu. Nu ești singur. Fii blând cu tine.”', 'Rămâi cu mâna acolo încă trei respirații.', 'Dacă îți e greu, poți pune mâna pe brațul tău.'] },
     film: { titlu: 'Wonder', an: 2017, regie: 'Stephen Chbosky', text: 'Un băiat cu o diferență facială merge pentru prima dată la școală. Un film despre bunătate, curaj și despre cum arată familia care te susține. Potrivit pentru toată familia.' },
     intrebare: 'Ce i-ai spune unui prieten aflat în locul tău de azi?',
+    muzica: { titlu: 'Träumerei (Reverie)', autor: 'Robert Schumann', text: 'O reverie scurtă, ca un vis cu ochii deschiși.', url: 'https://www.youtube.com/results?search_query=Tr%C3%A4umerei+%28Reverie%29+Robert+Schumann' },
   },
   {
     zi: 10,
     carte: {
       titlu: 'Comunicarea nonviolentă. Un limbaj al vieții', autor: 'Marshall Rosenberg',
+      url: 'https://www.google.com/search?q=Comunicarea+nonviolent%C4%83.+Un+limbaj+al+vie%C8%9Bii+Marshall+Rosenberg+carte',
       text: 'Marshall Rosenberg propune un model în patru pași: observația (fără judecată), sentimentul, nevoia din spatele lui și cererea concretă. Ideea de fond e că în spatele criticii se află o nevoie nesatisfăcută, iar când o formulăm, conflictul se înmoaie. Cartea are multe exemple și exerciții.',
       deCe: 'Un manual practic pentru conversațiile grele din familie și de la birou.',
     },
@@ -131,11 +150,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Suspinul fiziologic', durata: '2 minute', pasi: ['Inspiră pe nas până umpli plămânii.', 'Fă o a doua inspirație scurtă, peste prima.', 'Expiră lung și lent pe gură, până la golire.', 'Repetă de 3-5 ori.', 'Observă cum se schimbă tensiunea din piept.'] },
     film: { titlu: 'Paddington 2', an: 2017, regie: 'Paul King', text: 'Un ursuleț politicos și plin de optimism care se trezește acuzat pe nedrept. Un film care crede în puterea gentileței și vă lasă cu zâmbetul pe buze.' },
     intrebare: 'Ce nevoie a ta stă în spatele ultimei nemulțumiri de azi?',
+    muzica: { titlu: 'Après un rêve', autor: 'Gabriel Fauré', text: 'După un vis frumos, dimineața.', url: 'https://www.youtube.com/results?search_query=Apr%C3%A8s+un+r%C3%AAve+Gabriel+Faur%C3%A9' },
   },
   {
     zi: 11,
     carte: {
       titlu: 'Poate ar fi bine să discuți cu cineva', autor: 'Lori Gottlieb',
+      url: 'https://www.google.com/search?q=Poate+ar+fi+bine+s%C4%83+discu%C8%9Bi+cu+cineva+Lori+Gottlieb+carte',
       text: 'Psihoterapeuta Lori Gottlieb povestește despre pacienții ei și, în paralel, despre propria perioadă grea, când ajunge ea însăși la terapie. Cartea aduce în sala de cabinet cititorul și arată că oamenii care vin la terapie și cei care o fac sunt, în fond, asemănători. Se citește ca un roman, cu umor și emoție.',
       deCe: 'Pentru cine se gândește la terapie și vrea să înțeleagă cum e, dar și pentru cine caută o lectură caldă.',
     },
@@ -144,11 +165,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Plimbare conștientă', durata: '10 minute', pasi: ['Ieși afară, fără căști.', 'Simte fiecare pas: călcâi, talpă, degete.', 'Observă trei lucruri frumoase din jur.', 'Ascultă sunetele, fără să le judeci.', 'Dacă mintea fuge, întoarce-te la pași.', 'Încheie cu o respirație lungă în aerul rece.'] },
     film: { titlu: 'Silver Linings Playbook (Dincolo de aparențe)', an: 2012, regie: 'David O. Russell', text: 'Doi oameni cu răni diferite se ajută unul pe altul să se întoarcă la viață. Un film despre sănătate mintală, tandrețe și a doua șansă, cu mult umor.' },
     intrebare: 'La ce ți-ar prinde bine ajutorul cuiva în această perioadă?',
+    muzica: { titlu: 'Cântec de leagăn (Wiegenlied)', autor: 'Johannes Brahms', text: 'Cel mai cunoscut cântec de adormit copiii.', url: 'https://www.youtube.com/results?search_query=C%C3%A2ntec+de+leag%C4%83n+%28Wiegenlied%29+Johannes+Brahms' },
   },
   {
     zi: 12,
     carte: {
       titlu: 'Cele șapte principii ale unei căsnicii fericite', autor: 'John Gottman',
+      url: 'https://www.google.com/search?q=Cele+%C8%99apte+principii+ale+unei+c%C4%83snicii+fericite+John+Gottman+carte',
       text: 'John Gottman a studiat zeci de ani cupluri în laboratorul lui și a observat ce deosebește relațiile care durează. Cartea explică, printre altele, importanța prieteniei dintre parteneri, a micilor momente de apropiere zilnică și a modului în care se începe o discuție dificilă. Oferă și chestionare și exerciții practice.',
       deCe: 'Cercetare serioasă, spusă pe înțeles, cu pași pe care îi poți încerca chiar în seara asta.',
     },
@@ -157,11 +180,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Vizualizarea locului sigur', durata: '5 minute', pasi: ['Închide ochii și respiră lent.', 'Imaginează-ți un loc în care te simți în siguranță: real sau inventat.', 'Adaugă detalii: lumina, sunetele, mirosurile.', 'Simte cum corpul se lasă în acest loc.', 'Alege un cuvânt care să-l reprezinte.', 'Poți reveni aici oricând, doar spunând cuvântul în gând.'] },
     film: { titlu: 'Before Sunrise (Înainte de răsărit)', an: 1995, regie: 'Richard Linklater', text: 'Doi tineri se întâlnesc în tren și petrec o noapte vorbind prin Viena. Aproape tot filmul e conversație, și tocmai de aceea arată cât de rar e să fii ascultat cu adevărat.' },
     intrebare: 'Ce gest mic ai făcut azi pentru cineva drag?',
+    muzica: { titlu: 'Concertul pentru clarinet, Adagio', autor: 'W. A. Mozart', text: 'Seninătate pură, în câteva minute.', url: 'https://www.youtube.com/results?search_query=Concertul+pentru+clarinet%2C+Adagio+W.+A.+Mozart' },
   },
   {
     zi: 13,
     carte: {
       titlu: 'Terapia familiei', autor: 'Virginia Satir',
+      url: 'https://www.google.com/search?q=Terapia+familiei+Virginia+Satir+carte',
       text: 'Virginia Satir, una dintre pionierele terapiei de familie, descrie pas cu pas cum lucra cu familiile: cum privea comunicarea, rolurile și stima de sine ca pe un tot. Cartea e un amestec de ghid pentru profesioniști și poveste umană, cu multe exemple și un ton cald. Apărută la Editura Trei.',
       deCe: 'Pentru cine vrea să înțeleagă cum funcționează familiile și de ce același conflict se repetă de la o generație la alta.',
     },
@@ -170,11 +195,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Scrisoare către mine', durata: '7 minute', pasi: ['Ia o foaie și un pix.', 'Scrie „Dragă eu,” și apoi scrie ce ai nevoie să auzi azi.', 'Folosește un ton blând, ca pentru un prieten.', 'Nu corecta, nu șterge.', 'Citește-o o dată cu voce tare.', 'Pune scrisoarea într-un loc unde o vei revedea.'] },
     film: { titlu: 'Little Miss Sunshine', an: 2006, regie: 'Jonathan Dayton și Valerie Faris', text: 'O familie dezordonată pornește într-o călătorie cu o dubă veche, ca să ducă o fetiță la un concurs. Comic și tandru, despre cum ne iubim familia cu tot ce are ea.' },
     intrebare: 'Ce rol joci cel mai des când ești presat?',
+    muzica: { titlu: 'Vocalise', autor: 'Serghei Rahmaninov', text: 'O melodie fără cuvinte, care spune tot.', url: 'https://www.youtube.com/results?search_query=Vocalise+Serghei+Rahmaninov' },
   },
   {
     zi: 14,
     carte: {
       titlu: 'Inteligența emoțională', autor: 'Daniel Goleman',
+      url: 'https://www.google.com/search?q=Inteligen%C8%9Ba+emo%C8%9Bional%C4%83+Daniel+Goleman+carte',
       text: 'Cartea care a făcut cunoscut conceptul de inteligență emoțională: capacitatea de a ne înțelege emoțiile, de a le gestiona și de a ne înțelege cu ceilalți. Goleman explică, pe baza cercetărilor din neuroștiințe și psihologie, de ce succesul în viață depinde nu doar de IQ. Apărută la Curtea Veche în mai multe ediții.',
       deCe: 'O lectură de fond, utilă atât părinților, cât și celor care lucrează cu oameni.',
     },
@@ -183,11 +210,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Privitul la lumânare', durata: '5 minute', pasi: ['Aprinde o lumânare într-o cameră liniștită.', 'Așază-te la o distanță confortabilă.', 'Privește flacăra, mișcarea ei, culorile.', 'Când gândurile apar, întoarce privirea la flacără.', 'Respiră natural.', 'Stinge lumânarea cu recunoștință.'] },
     film: { titlu: 'Eternal Sunshine of the Spotless Mind', an: 2004, regie: 'Michel Gondry', text: 'Doi oameni își șterg amintirile unul despre celălalt și apoi se regăsesc. Un film ciudat și frumos despre faptul că și amintirile dureroase fac parte din cine suntem.' },
     intrebare: 'Ce emoție ai simțit azi și ce nume mai exact i-ai putea da?',
+    muzica: { titlu: 'Lebăda (Carnavalul animalelor)', autor: 'Camille Saint-Saëns', text: 'Violoncelul care alunecă pe apă.', url: 'https://www.youtube.com/results?search_query=Leb%C4%83da+%28Carnavalul+animalelor%29+Camille+Saint-Sa%C3%ABns' },
   },
   {
     zi: 15,
     carte: {
       titlu: 'Comunicarea eficientă cu copiii. Acasă și la școală', autor: 'Adele Faber, Elaine Mazlish și colaboratoare',
+      url: 'https://www.google.com/search?q=Comunicarea+eficient%C4%83+cu+copiii.+Acas%C4%83+%C8%99i+la+%C8%99coal%C4%83+Adele+Faber%2C+Elaine+Mazlish+%C8%99i+colaboratoare+carte',
       text: 'O carte practică, plină de dialoguri și ilustrații amuzante, despre cum vorbim cu copiii pentru a-i ajuta să-și înțeleagă sentimentele, să coopereze și să devină autonomi. Capitolele tratează sentimentele, cooperarea, alternativele la pedeapsă, lauda și rolurile atribuite copiilor.',
       deCe: 'Are exemple concrete de „în loc să spui... încearcă să spui...”, ușor de aplicat chiar de a doua zi.',
     },
@@ -196,11 +225,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Respirația cu burta', durata: '4 minute', pasi: ['Pune o mână pe abdomen.', 'Inspiră pe nas și simte cum burta se ridică.', 'Expiră lent și simte cum coboară.', 'Fă respirațiile mai lungi decât de obicei.', 'Poți face exercițiul împreună cu un copil, cu un pluș pe burtă.'] },
     film: { titlu: 'Coco', an: 2017, regie: 'Lee Unkrich', text: 'Un băiat ajunge în Țara Morților și descoperă povestea familiei lui. Un film despre memorie, muzică și faptul că cei dragi nu dispar cât timp îi amintim.' },
     intrebare: 'Ce sentiment al unui copil (sau al tău din copilărie) ai putea numi azi?',
+    muzica: { titlu: 'Andante cantabile', autor: 'P. I. Ceaikovski', text: 'Cald, ca o scrisoare veche.', url: 'https://www.youtube.com/results?search_query=Andante+cantabile+P.+I.+Ceaikovski' },
   },
   {
     zi: 16,
     carte: {
       titlu: 'Ești aici. Descoperă momentul prezent', autor: 'Thich Nhat Hanh',
+      url: 'https://www.google.com/search?q=E%C8%99ti+aici.+Descoper%C4%83+momentul+prezent+Thich+Nhat+Hanh+carte',
       text: 'Maestrul zen Thich Nhat Hanh scrie despre cum putem trăi mai adânc clipa de acum: respirând, mergând, mâncând cu atenție. Textele sunt scurte, simple și pline de blândețe. Fiecare capitol poate fi un pretext pentru o pauză de câteva minute în mijlocul zilei. Apărută la Curtea Veche.',
       deCe: 'Pentru zilele aglomerate: o lectură care nu cere efort, doar disponibilitate.',
     },
@@ -209,11 +240,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Mersul meditativ', durata: '5 minute', pasi: ['Alege o cale scurtă, de 10-15 pași.', 'Mergi foarte încet, simțind fiecare pas.', 'Sincronizează respirația cu pașii.', 'La capăt, oprește-te, respiră, întoarce-te.', 'Dacă mintea fuge, spune-i blând „revin”.'] },
     film: { titlu: 'The Secret Life of Walter Mitty', an: 2013, regie: 'Ben Stiller', text: 'Un bărbat care visează cu ochii deschiși pornește într-o călătorie reală. O poveste luminoasă despre curaj și despre viața care așteaptă dincolo de zona de confort.' },
     intrebare: 'Ce ai observat azi, pentru prima dată, într-un loc pe care îl cunoști?',
+    muzica: { titlu: 'Gnossienne nr. 1', autor: 'Erik Satie', text: 'Un mister blând, pentru o seară de iarnă.', url: 'https://www.youtube.com/results?search_query=Gnossienne+nr.+1+Erik+Satie' },
   },
   {
     zi: 17,
     carte: {
       titlu: 'Minți împrăștiate', autor: 'Gabor Maté',
+      url: 'https://www.google.com/search?q=Min%C8%9Bi+%C3%AEmpr%C4%83%C8%99tiate+Gabor+Mat%C3%A9+carte',
       text: 'Gabor Maté, medic diagnosticat el însuși cu tulburare de deficit de atenție, privește ADHD-ul dintr-o perspectivă umană: ce rol au mediul timpuriu, stresul și relațiile. Cartea îmbină povești, explicații despre creier și sugestii pentru părinți și adulți. A fost lansată în România la Ateneul Român.',
       deCe: 'O lectură care reduce rușinea: pentru cine are dificultăți de atenție și pentru cine îi iubește.',
     },
@@ -222,11 +255,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Ancorarea picioarelor', durata: '3 minute', pasi: ['Stai în picioare, cu tălpile pe podea.', 'Simte contactul cu solul.', 'Împinge ușor în podea, ca și cum ai vrea să te înalți.', 'Simte cum picioarele te susțin.', 'Respiră lent și simte greutatea corpului.'] },
     film: { titlu: 'Forrest Gump', an: 1994, regie: 'Robert Zemeckis', text: 'Povestea unui om simplu care trece prin momente mari ale istoriei, rămânând fidel bunătății lui. Un film despre cum e să fii altfel și să te iubești oricum.' },
     intrebare: 'Ce etichetă ai pus azi pe tine sau pe altcineva și ce întrebare ai putea pune în locul ei?',
+    muzica: { titlu: 'Rapsodia Română nr. 1', autor: 'George Enescu', text: 'Un strop de acasă, cu inima mare.', url: 'https://www.youtube.com/results?search_query=Rapsodia+Rom%C3%A2n%C4%83+nr.+1+George+Enescu' },
   },
   {
     zi: 18,
     carte: {
       titlu: 'Cele cinci limbaje ale iubirii', autor: 'Gary Chapman',
+      url: 'https://www.google.com/search?q=Cele+cinci+limbaje+ale+iubirii+Gary+Chapman+carte',
       text: 'Gary Chapman, consilier matrimonial, propune ideea că oamenii exprimă și primesc iubirea în moduri diferite: cuvinte de apreciere, timp de calitate, daruri, ajutor concret și atingere. Cartea te ajută să îți descoperi propriul limbaj și pe al celui de lângă tine. Un best-seller, apărut la Curtea Veche.',
       deCe: 'Un punct de plecare simplu pentru o conversație despre ce ne face să ne simțim iubiți.',
     },
@@ -235,11 +270,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Mandarina în atenție deplină', durata: '5 minute', pasi: ['Ia o clementină sau o mandarină.', 'Privește coaja, miroase-o, simte textura.', 'Desface-o încet, simțind uleiul și mirosul.', 'Pune o felie în gură fără să mesteci imediat.', 'Observă gustul, dulce, acru, rece.', 'Mănâncă în tăcere, felie cu felie.'] },
     film: { titlu: 'A Man Called Ove (Un om pe nume Ove)', an: 2015, regie: 'Hannes Holm', text: 'Un vecin morocănos al cărui univers se schimbă când o familie nouă se mută lângă el. Un film suedez despre doliu, vecinătate și cum o bunătate neașteptată poate deschide o ușă.' },
     intrebare: 'Care e limbajul tău al iubirii și al celui de lângă tine?',
+    muzica: { titlu: 'Sonata Lunii, partea I', autor: 'Ludwig van Beethoven', text: 'Noapte, lună și o liniște adâncă.', url: 'https://www.youtube.com/results?search_query=Sonata+Lunii%2C+partea+I+Ludwig+van+Beethoven' },
   },
   {
     zi: 19,
     carte: {
       titlu: 'Arta de a iubi', autor: 'Erich Fromm',
+      url: 'https://www.google.com/search?q=Arta+de+a+iubi+Erich+Fromm+carte',
       text: 'Psihanalistul și filosoful Erich Fromm argumentează că iubirea nu e doar un sentiment care ne cade în cap, ci o artă care cere exercițiu: disciplină, concentrare, răbdare și grijă. Analizează iubirea față de părinți, de copii, de semeni, erotică și de sine. O carte scurtă și densă, apărută în română la Editura Anima.',
       deCe: 'Te ajută să mai schimbi o întrebare: nu „cum să fiu iubit?”, ci „cum să iubesc bine?”.',
     },
@@ -248,11 +285,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Meditația iubirii bune', durata: '6 minute', pasi: ['Respiră lent și gândește-te la cineva drag.', 'Spune în gând: „Fii bine. Fii în siguranță. Fii liniștit.”', 'Repetă pentru tine: „Să fiu bine. Să fiu în siguranță.”', 'Extinde-o la o persoană neutră, apoi la toți cei din jur.', 'Încheie cu trei respirații lente.'] },
     film: { titlu: 'The Intouchables (Intocabilii)', an: 2011, regie: 'Olivier Nakache și Éric Toledano', text: 'O prietenie neașteptată între un aristocrat paralizat și tânărul care îi devine îngrijitor. Un film plin de umor și căldură, bazat pe o poveste adevărată.' },
     intrebare: 'Cum ai arătat azi grijă, nu doar ai simțit-o?',
+    muzica: { titlu: 'Salut d’amour', autor: 'Edward Elgar', text: 'O mică declarație de dragoste pusă pe note.', url: 'https://www.youtube.com/results?search_query=Salut+d%E2%80%99amour+Edward+Elgar' },
   },
   {
     zi: 20,
     carte: {
       titlu: 'Cum să ne certăm constructiv', autor: 'Julie Schwartz Gottman și John Gottman',
+      url: 'https://www.google.com/search?q=Cum+s%C4%83+ne+cert%C4%83m+constructiv+Julie+Schwartz+Gottman+%C8%99i+John+Gottman+carte',
       text: 'Cartea cuplului Gottman despre ceea ce nu poate fi evitat în nicio relație: conflictul. Ei arată de ce unele certuri apropie, iar altele rănesc, descriu semnele care prevestesc probleme și oferă instrumente pentru a începe o discuție blând, a repara o ceartă și a asculta mai bine.',
       deCe: 'Nu promite relații fără certuri, ci certuri din care ieșim împreună.',
     },
@@ -261,11 +300,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Expirația zumzăită', durata: '3 minute', pasi: ['Inspiră pe nas.', 'Expiră lent, scoțând un „mmm” lung, ca un zumzet.', 'Simte vibrația în piept și în față.', 'Repetă de 6-8 ori.', 'Observă cum se schimbă tensiunea din gât și din umeri.'] },
     film: { titlu: 'Babette’s Feast (Ospățul lui Babette)', an: 1987, regie: 'Gabriel Axel', text: 'O bucătăreasă refugiată pregătește o cină memorabilă pentru o comunitate austeră. Un film lent și frumos despre generozitate și despre cum o masă poate împăca oameni certați.' },
     intrebare: 'Care ar fi prima propoziție blândă pe care ai putea-o spune într-o discuție grea?',
+    muzica: { titlu: 'Canonul în re major', autor: 'Johann Pachelbel', text: 'Ca o îmbrățișare care se repetă.', url: 'https://www.youtube.com/results?search_query=Canonul+%C3%AEn+re+major+Johann+Pachelbel' },
   },
   {
     zi: 21,
     carte: {
       titlu: 'Plânsul lui Nietzsche', autor: 'Irvin D. Yalom',
+      url: 'https://www.google.com/search?q=Pl%C3%A2nsul+lui+Nietzsche+Irvin+D.+Yalom+carte',
       text: 'Un roman al psihiatrului Irvin Yalom, situat în Viena anului 1882: doctorul Josef Breuer, mentorul lui Freud, încearcă să-l ajute pe filosoful Nietzsche, iar în timp relația devine reciprocă, fiecare tratându-l pe celălalt. O poveste despre singurătate, prietenie și despre ce înseamnă să te lași ajutat. În română, la Editura Humanitas.',
       deCe: 'O carte pentru nopțile lungi: bogată, plină de idei, dar scrisă ca o poveste.',
     },
@@ -274,11 +315,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Lumânarea celei mai lungi nopți', durata: '8 minute', pasi: ['Aprinde o lumânare într-o cameră cu lumina stinsă.', 'Respiră lent și privește flacăra.', 'Gândește-te la un lucru pe care vrei să-l lași în noaptea asta.', 'Apoi la un lucru pe care vrei să-l primești de la lumină.', 'Spune-le, în gând sau în șoaptă.', 'Stinge lumânarea cu mulțumire.'] },
     film: { titlu: 'Soul', an: 2020, regie: 'Pete Docter', text: 'Un profesor de muzică ajunge, în urma unui accident, într-un loc unde sufletele își caută pasiunea. Un film despre faptul că viața bună nu stă doar în marile scopuri, ci și în detaliile obișnuite.' },
     intrebare: 'Ce lași în noaptea asta și ce aștepți de la lumină?',
+    muzica: { titlu: 'Iarna, Largo', autor: 'Antonio Vivaldi', text: 'Ploaie la fereastră și cămin cald.', url: 'https://www.youtube.com/results?search_query=Iarna%2C+Largo+Antonio+Vivaldi' },
   },
   {
     zi: 22,
     carte: {
       titlu: 'Micul Prinț', autor: 'Antoine de Saint-Exupéry',
+      url: 'https://www.google.com/search?q=Micul+Prin%C8%9B+Antoine+de+Saint-Exup%C3%A9ry+carte',
       text: 'O poveste scurtă despre un pilot rătăcit în deșert și un băiețel venit de pe o altă planetă, care întreabă lucrurile cu care oamenii mari au încetat să se mai mire. E o carte despre prietenie, responsabilitate și iubire, și se citește la orice vârstă altfel. Există mai multe ediții românești, între care cea de la Paralela 45, în traducerea lui Octavian Soviany.',
       deCe: 'E genul de carte pe care o recitești o dată la câțiva ani și care de fiecare dată spune altceva.',
     },
@@ -287,11 +330,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Ascultarea sunetelor', durata: '4 minute', pasi: ['Stai liniștit și închide ochii.', 'Ascultă cel mai îndepărtat sunet.', 'Apoi cel mai apropiat.', 'Apoi sunetul propriei respirații.', 'Rămâi cu toate, fără să le judeci.', 'Deschide ochii încet.'] },
     film: { titlu: 'The Little Prince (Micul Prinț)', an: 2015, regie: 'Mark Osborne', text: 'O adaptare animată în care povestea clasică e încadrată de a unei fetițe prea ocupate și a vecinului ei pilot. Frumoasă vizual, cu fragmente în stop-motion, potrivită pentru o seară în familie.' },
     intrebare: 'Cine ți-a rămas aproape și cui ai putea să-i spui azi asta?',
+    muzica: { titlu: 'Largo din Simfonia Lumii Noi', autor: 'Antonín Dvořák', text: 'Un dor de casă care încălzește.', url: 'https://www.youtube.com/results?search_query=Largo+din+Simfonia+Lumii+Noi+Anton%C3%ADn+Dvo%C5%99%C3%A1k' },
   },
   {
     zi: 23,
     carte: {
       titlu: 'Scrisori către un tânăr poet', autor: 'Rainer Maria Rilke',
+      url: 'https://www.google.com/search?q=Scrisori+c%C4%83tre+un+t%C3%A2n%C4%83r+poet+Rainer+Maria+Rilke+carte',
       text: 'Zece scrisori scrise de Rilke unui tânăr care i-a cerut părerea despre versurile lui. Răspunsurile sunt despre singurătate, răbdare, iubire și despre a trăi întrebările înainte de răspunsuri. O carte mică și densă, la care te poți întoarce de multe ori.',
       deCe: 'Pentru serile liniștite, când ai chef de câteva pagini care îți dau spațiu să gândești.',
     },
@@ -300,11 +345,13 @@ export const ZILE = [
     exercitiu: { titlu: 'Recunoștința de seară', durata: '5 minute', pasi: ['Înainte de culcare, așază-te într-un loc liniștit.', 'Gândește-te la trei lucruri bune din zi, oricât de mici.', 'Pentru fiecare, simte câteva secunde mulțumirea în corp.', 'Mulțumește în gând cuiva anume.', 'Respiră lent de câteva ori și mergi la somn.'] },
     film: { titlu: 'Big Fish', an: 2003, regie: 'Tim Burton', text: 'Un fiu încearcă să-și înțeleagă tatăl, povestitor pasionat, ale cărui povești par prea frumoase ca să fie adevărate. Un film despre relația dintre generații și despre adevărul care se ascunde în povești.' },
     intrebare: 'Ce întrebare ai putea să mai porți cu tine, fără să cauți un răspuns?',
+    muzica: { titlu: 'Adagio pentru coarde', autor: 'Samuel Barber', text: 'Pentru momentele în care ai nevoie de profunzime.', url: 'https://www.youtube.com/results?search_query=Adagio+pentru+coarde+Samuel+Barber' },
   },
   {
     zi: 24,
     carte: {
       titlu: 'Poveste de Crăciun', autor: 'Charles Dickens',
+      url: 'https://www.google.com/search?q=Poveste+de+Cr%C4%83ciun+Charles+Dickens+carte',
       text: 'Clasica poveste a lui Ebenezer Scrooge, un om zgârcit care, într-o noapte de Ajun, e vizitat de trei spirite ale Crăciunului: trecut, prezent și viitor. Povestea arată cum bunătatea și apartenența schimbă un om, cu umor, melancolie și o încheiere luminoasă. Există o ediție ilustrată la Editura Paralela 45, în traducerea Dianei Geacăr.',
       deCe: 'Se citește bine într-o singură seară, cu o cană caldă alături, cu toată familia.',
     },
@@ -313,5 +360,6 @@ export const ZILE = [
     exercitiu: { titlu: 'Respirația de Ajun', durata: '5 minute', pasi: ['Așază-te unde ți-e bine, poate lângă luminile bradului.', 'Inspiră pe nas numărând 4.', 'Expiră pe gură numărând 6.', 'Cu fiecare expirație, lasă să se ducă o grijă din an.', 'Cu fiecare inspirație, primește o dorință bună.', 'Rămâi câteva respirații în liniște.'] },
     film: { titlu: 'It’s a Wonderful Life (Ce viață minunată!)', an: 1946, regie: 'Frank Capra', text: 'Un om disperat din Ajun află cum ar fi arătat orașul lui fără el. Un film vechi, în alb-negru, dar încă adevărat: viețile noastre ating alte vieți mai mult decât credem.' },
     intrebare: 'Ce ai primit anul acesta și cui vrei să-i mulțumești?',
+    muzica: { titlu: 'Stille Nacht (Noapte liniștită)', autor: 'Franz Xaver Gruber', text: 'Colindul de Ajun, cântat încet.', url: 'https://www.youtube.com/results?search_query=Stille+Nacht+%28Noapte+lini%C8%99tit%C4%83%29+Franz+Xaver+Gruber' },
   },
 ];
