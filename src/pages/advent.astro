@@ -75,6 +75,12 @@ const ramura = (() => {
         <div class="cab__soclu" aria-hidden="true"></div>
       </div>
 
+      <section class="adv__colectie" id="adv-colectie" aria-labelledby="adv-col" hidden>
+        <h2 id="adv-col">Colecția ta de Advent</h2>
+        <p class="adv__col-sub">Tot ce ai deschis până acum, într-un singur loc: cărți, filme și muzică de păstrat.</p>
+        <div class="adv__col-grila" id="adv-col-grila"></div>
+      </section>
+
       <section class="adv__inscriere" aria-labelledby="adv-ins">
         <h2 id="adv-ins">Vrei ușița direct în inbox, în fiecare dimineață?</h2>
         <p>Înscrie-te gratuit și primești mesajul zilei pe email, ca să nu uiți de tine în luna asta aglomerată.</p>
@@ -137,6 +143,14 @@ const ramura = (() => {
         <h3 id="fer-film"></h3>
         <p class="fer__autor" id="fer-film-meta"></p>
         <p id="fer-film-text"></p>
+      </section>
+      <section class="fer__sec">
+        <p class="fer__eticheta">Misiunea zilei</p>
+        <p id="fer-misiune"></p>
+        <p class="fer__eticheta fer__et2">Ritualul serii</p>
+        <p id="fer-ritual"></p>
+        <p class="fer__eticheta fer__et2">Pentru cei mici</p>
+        <p id="fer-copii"></p>
       </section>
       <section class="fer__sec fer__muz">
         <p class="fer__eticheta">♪ Muzica zilei</p>
@@ -246,6 +260,17 @@ const ramura = (() => {
     .fer__link{display:inline-block;margin-top:.7rem;padding:.55rem 1.1rem;border-radius:999px;background:#1F4A35;color:#F2D58C!important;font-weight:700;font-size:.92rem;text-decoration:none}
     .fer__link:hover{background:#123222}
     .fer__muz{background:linear-gradient(135deg,rgba(201,162,77,.18),rgba(142,42,42,.08));border-radius:18px;padding:1.2rem 1.2rem 1.3rem;border-top:0;margin-left:-.4rem;margin-right:-.4rem}
+    .fer__et2{margin-top:1.1rem!important}
+    .adv__colectie{margin:2.5rem auto 0;max-width:980px;padding:1.6rem;border-radius:26px;background:rgba(251,243,222,.96);color:#2D2A22;box-shadow:0 0 0 3px #C9A24D}
+    .adv__colectie[hidden]{display:none}
+    .adv__colectie h2{margin:0;color:#1F4A35}
+    .adv__col-sub{margin:.3rem 0 1rem;color:#6B6551}
+    .adv__col-grila{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.9rem}
+    .adv__card{background:#fff;border-radius:16px;padding:1rem;border:1px solid rgba(201,162,77,.6)}
+    .adv__card b{color:#8E2A2A;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+    .adv__card p{margin:.35rem 0 0;font-size:.92rem;line-height:1.4}
+    .adv__card i{font-style:normal;font-weight:700;color:#1F4A35}
+    .adv__card button{margin-top:.7rem;border:0;border-radius:999px;padding:.4rem .9rem;background:#1F4A35;color:#F2D58C;font-weight:700;cursor:pointer}
     .fer__deCe{font-size:.97rem!important;color:#4A4636!important}
     .fer__relax ol{margin:.5rem 0 0;padding-left:1.3rem;line-height:1.7}
     .fer__relax li{margin:.3rem 0;padding-left:.2rem}
@@ -347,6 +372,9 @@ const ramura = (() => {
         document.getElementById('fer-muz-autor').textContent = d.muzica.autor;
         document.getElementById('fer-muz-text').textContent = d.muzica.text;
         document.getElementById('fer-muz-link').href = d.muzica.url;
+        document.getElementById('fer-misiune').textContent = d.misiune;
+        document.getElementById('fer-ritual').textContent = d.ritual;
+        document.getElementById('fer-copii').textContent = d.copii;
         document.getElementById('fer-intrebare').textContent = d.intrebare;
         document.querySelector('.fer__in').scrollTop = 0;
         document.getElementById('fer-gand').textContent = d.gand;
@@ -381,6 +409,24 @@ const ramura = (() => {
       dlg.addEventListener('click', function (e) { if (e.target === dlg) inchide(); });
       dlg.addEventListener('close', function () { if (ultima) ultima.focus({ preventScroll: true }); });
 
+      var _au = actualizeazaUsi;
+      actualizeazaUsi = function () { _au(); renderColectie(); };
+      function renderColectie() {
+        var sec = document.getElementById('adv-colectie'), g = document.getElementById('adv-col-grila');
+        var l = deschise.slice().sort(function (a, b) { return a - b; });
+        sec.hidden = l.length === 0; g.textContent = '';
+        l.forEach(function (n) {
+          var d = ZILE[n - 1]; if (!d) return;
+          var c = document.createElement('article'); c.className = 'adv__card';
+          var h = document.createElement('b'); h.textContent = 'Ziua ' + n; c.appendChild(h);
+          [['Carte', d.carte.titlu], ['Film', d.film.titlu], ['Muzică', d.muzica.titlu]].forEach(function (r) {
+            var p = document.createElement('p'); var e = document.createElement('i'); e.textContent = r[0] + ': '; p.appendChild(e); p.appendChild(document.createTextNode(r[1])); c.appendChild(p);
+          });
+          var bt = document.createElement('button'); bt.type = 'button'; bt.textContent = 'Deschide din nou';
+          bt.addEventListener('click', function () { deschideFereastra(n); });
+          c.appendChild(bt); g.appendChild(c);
+        });
+      }
       actualizeazaUsi(); actualizeazaStatus();
 
       // Formularul de înscriere

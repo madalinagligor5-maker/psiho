@@ -16,6 +16,9 @@ export const ZILE = [
     film: { titlu: 'Inside Out', an: 2015, regie: 'Pete Docter', text: 'Un film de animație despre emoțiile unei fete de unsprezece ani, mutată într-un oraș nou. Ne arată cu blândețe că și tristețea are un rost: ne spune ce ne lipsește și îi cheamă pe ceilalți aproape. Bun de văzut cu cei mici, dar poate mai ales fără ei.' },
     intrebare: 'Cui i-ai spus azi, cu voce tare sau în gând, că ești aici pentru el?',
     muzica: { titlu: 'Gymnopédie nr. 1', autor: 'Erik Satie', text: 'Ca o respirație lentă, pentru început de drum.', url: 'https://www.youtube.com/results?search_query=Gymnop%C3%A9die+nr.+1+Erik+Satie' },
+    misiune: 'Spune azi cuiva drag trei cuvinte: „Mă bucur că ești.”',
+    ritual: 'Aprinde o lumânare la masă și mâncați o seară fără telefoane.',
+    copii: 'Desenați împreună cele patru emoții din Inside Out și spuneți când ați simțit fiecare.',
   },
   {
     zi: 2,
@@ -31,6 +34,9 @@ export const ZILE = [
     film: { titlu: 'Ordinary People', an: 1980, regie: 'Robert Redford', text: 'O familie aparent perfectă în care nimeni nu poate vorbi despre durerea unei pierderi. Un film liniștit și dureros, despre cum tăcerea poate despărți oameni care se iubesc și cât de mult contează să ai pe cineva căruia să-i poți spune tot.' },
     intrebare: 'Când ai fost ultima dată calmat de prezența cuiva, nu de ce ți-a spus?',
     muzica: { titlu: 'Clair de lune', autor: 'Claude Debussy', text: 'Lumina blândă a unei seri liniștite.', url: 'https://www.youtube.com/results?search_query=Clair+de+lune+Claude+Debussy' },
+    misiune: 'Respiră trei ori adânc înainte de prima conversație grea a zilei.',
+    ritual: 'Fă-ți un ceai fierbinte și bea-l stând pe un scaun, fără să faci altceva.',
+    copii: 'Jocul „vulcanul”: umflați obrajii, apoi expirați lung ca să se răcească furia.',
   },
   {
     zi: 3,
@@ -46,6 +52,9 @@ export const ZILE = [
     film: { titlu: 'Good Will Hunting', an: 1997, regie: 'Gus Van Sant', text: 'Un tânăr genial care își ține oamenii la distanță și un psiholog care refuză să fie păcălit de armura lui. Una dintre cele mai cunoscute scene despre ce înseamnă să fii văzut și acceptat fără condiții.' },
     intrebare: 'Ce parte din tine ai ascuns azi ca să pari „în regulă”?',
     muzica: { titlu: 'Aria din Suita nr. 3', autor: 'J. S. Bach', text: 'O melodie care parcă te ține de mână.', url: 'https://www.youtube.com/results?search_query=Aria+din+Suita+nr.+3+J.+S.+Bach' },
+    misiune: 'Spune-ți o dată cu voce tare: „Sunt suficient așa cum sunt.”',
+    ritual: 'Ia o baie sau un duș cald, cu lumina mică.',
+    copii: 'Faceți împreună un „borcan al lucrurilor bune”: câte un bilet pe zi.',
   },
   {
     zi: 4,
@@ -61,6 +70,9 @@ export const ZILE = [
     film: { titlu: 'La vita è bella (Viața e frumoasă)', an: 1997, regie: 'Roberto Benigni', text: 'Un tată care, în plin război, transformă groaza într-un joc pentru fiul lui. Un film care aduce împreună râsul și lacrimile și arată că sensul poate fi ceva pe care îl creăm pentru cei pe care îi iubim.' },
     intrebare: 'Care e un „pentru ce” care te-a ținut în picioare în ultima vreme?',
     muzica: { titlu: 'Spiegel im Spiegel', autor: 'Arvo Pärt', text: 'Aproape tăcere, ca să lase loc gândurilor.', url: 'https://www.youtube.com/results?search_query=Spiegel+im+Spiegel+Arvo+P%C3%A4rt' },
+    misiune: 'Scrie pe un bilet un «pentru ce» al zilei și pune-l în buzunar.',
+    ritual: 'Citește câteva pagini dintr-o carte, la lumina unei veioze.',
+    copii: 'Întreabă copilul: „Ce a fost cel mai frumos moment azi?” și ascultă fără să corectezi.',
   },
   {
     zi: 5,
@@ -76,6 +88,9 @@ export const ZILE = [
     film: { titlu: 'Mary and Max', an: 2009, regie: 'Adam Elliot', text: 'O animație în lut despre prietenia prin scrisori dintre o fetiță singuratică din Australia și un bărbat cu sindrom Asperger din New York. Tandră, uneori tristă, și mai ales onestă cu privire la singurătate și la cât de rar ne simțim înțeleși.' },
     intrebare: 'Ce nevoie a ta a rămas nespusă azi?',
     muzica: { titlu: 'Nocturna op. 9 nr. 2', autor: 'Frédéric Chopin', text: 'Un vals de noapte, tandru și melancolic.', url: 'https://www.youtube.com/results?search_query=Nocturna+op.+9+nr.+2+Fr%C3%A9d%C3%A9ric+Chopin' },
+    misiune: 'Alege o persoană și ascult-o cinci minute, fără să dai sfaturi.',
+    ritual: 'Pune o muzică lentă și așază-te cu o pătură pe umeri.',
+    copii: 'Construiți o „cutie a liniștii” cu un obiect moale, o poză și o piatră.',
   },
   {
     zi: 6,
@@ -91,6 +106,9 @@ export const ZILE = [
     film: { titlu: 'Amélie', an: 2001, regie: 'Jean-Pierre Jeunet', text: 'O tânără parizienă timidă care hotărăște să facă mici bucurii în viața celor din jur și, încet, descoperă că are nevoie de curaj și pentru ea. Un film colorat, plin de detalii mici, ideal pentru o seară în care vrei să zâmbești.' },
     intrebare: 'Ce ți-a spus corpul azi și ce i-ai răspuns?',
     muzica: { titlu: 'Nuvole bianche', autor: 'Ludovico Einaudi', text: 'Nori albi și un pian care nu se grăbește.', url: 'https://www.youtube.com/results?search_query=Nuvole+bianche+Ludovico+Einaudi' },
+    misiune: 'Fă o pauză de două minute fără ecrane, în fiecare ceas.',
+    ritual: 'Pregătește cacao caldă și bea-o încet.',
+    copii: 'Mergeți la plimbare și strângeți trei frunze sau pietre cu forme speciale.',
   },
   {
     zi: 7,
@@ -106,6 +124,9 @@ export const ZILE = [
     film: { titlu: 'Marriage Story', an: 2019, regie: 'Noah Baumbach', text: 'Povestea unui divorț care voia să fie civilizat și devine tot mai dureros. Un portret sincer al iubirii care se schimbă și al celor pe care îi lasă pe loc. Greu, dar foarte uman.' },
     intrebare: 'Ce întrebare nouă i-ai pune azi celui mai apropiat om?',
     muzica: { titlu: 'Pavane pour une infante défunte', autor: 'Maurice Ravel', text: 'Grațioasă și puțin tristă, ca o amintire.', url: 'https://www.youtube.com/results?search_query=Pavane+pour+une+infante+d%C3%A9funte+Maurice+Ravel' },
+    misiune: 'Trimite un mesaj scurt unei persoane la care te-ai gândit.',
+    ritual: 'Aprinde o lumânare și vorbește 10 minute cu partenerul sau o prietenă.',
+    copii: 'Faceți un desen comun, fiecare completând pe rând câte o linie.',
   },
   {
     zi: 8,
@@ -121,6 +142,9 @@ export const ZILE = [
     film: { titlu: 'Dead Poets Society (Clubul poeților dispăruți)', an: 1989, regie: 'Peter Weir', text: 'Un profesor care îi învață pe elevi să-și caute vocea, într-o școală care pretinde conformism. Despre curajul de a gândi liber și despre prețul pe care îl poate avea.' },
     intrebare: 'Cui i-ai dat azi timp să se audă pe sine?',
     muzica: { titlu: 'On the Nature of Daylight', autor: 'Max Richter', text: 'Pentru când ai nevoie să plângi puțin, fără motiv.', url: 'https://www.youtube.com/results?search_query=On+the+Nature+of+Daylight+Max+Richter' },
+    misiune: 'Ascultă azi pe cineva până la capăt, fără să-l întrerupi.',
+    ritual: 'Scrie trei rânduri în jurnal înainte de culcare.',
+    copii: 'Jucați „oglinda”: unul face o mișcare, celălalt o copiază.',
   },
   {
     zi: 9,
@@ -136,6 +160,9 @@ export const ZILE = [
     film: { titlu: 'Wonder', an: 2017, regie: 'Stephen Chbosky', text: 'Un băiat cu o diferență facială merge pentru prima dată la școală. Un film despre bunătate, curaj și despre cum arată familia care te susține. Potrivit pentru toată familia.' },
     intrebare: 'Ce i-ai spune unui prieten aflat în locul tău de azi?',
     muzica: { titlu: 'Träumerei (Reverie)', autor: 'Robert Schumann', text: 'O reverie scurtă, ca un vis cu ochii deschiși.', url: 'https://www.youtube.com/results?search_query=Tr%C3%A4umerei+%28Reverie%29+Robert+Schumann' },
+    misiune: 'Spune-ți azi o propoziție blândă când greșești.',
+    ritual: 'Pune o mână pe inimă înainte să adormi.',
+    copii: 'Învățați împreună o frază blândă pe care o spuneți când vă e greu.',
   },
   {
     zi: 10,
@@ -151,6 +178,9 @@ export const ZILE = [
     film: { titlu: 'Paddington 2', an: 2017, regie: 'Paul King', text: 'Un ursuleț politicos și plin de optimism care se trezește acuzat pe nedrept. Un film care crede în puterea gentileței și vă lasă cu zâmbetul pe buze.' },
     intrebare: 'Ce nevoie a ta stă în spatele ultimei nemulțumiri de azi?',
     muzica: { titlu: 'Après un rêve', autor: 'Gabriel Fauré', text: 'După un vis frumos, dimineața.', url: 'https://www.youtube.com/results?search_query=Apr%C3%A8s+un+r%C3%AAve+Gabriel+Faur%C3%A9' },
+    misiune: 'Reformulează o critică în trei pași: observație, sentiment, nevoie.',
+    ritual: 'Fă o plimbare scurtă după cină.',
+    copii: 'Citiți un fragment dintr-o poveste și vorbiți despre ce a simțit personajul.',
   },
   {
     zi: 11,
@@ -166,6 +196,9 @@ export const ZILE = [
     film: { titlu: 'Silver Linings Playbook (Dincolo de aparențe)', an: 2012, regie: 'David O. Russell', text: 'Doi oameni cu răni diferite se ajută unul pe altul să se întoarcă la viață. Un film despre sănătate mintală, tandrețe și a doua șansă, cu mult umor.' },
     intrebare: 'La ce ți-ar prinde bine ajutorul cuiva în această perioadă?',
     muzica: { titlu: 'Cântec de leagăn (Wiegenlied)', autor: 'Johannes Brahms', text: 'Cel mai cunoscut cântec de adormit copiii.', url: 'https://www.youtube.com/results?search_query=C%C3%A2ntec+de+leag%C4%83n+%28Wiegenlied%29+Johannes+Brahms' },
+    misiune: 'Programează ceva simplu cu cineva drag, chiar și o cafea.',
+    ritual: 'Ia-ți zece minute de singurătate bună, fără sarcini.',
+    copii: 'Faceți împreună o listă cu oamenii care ne ajută.',
   },
   {
     zi: 12,
@@ -181,6 +214,9 @@ export const ZILE = [
     film: { titlu: 'Before Sunrise (Înainte de răsărit)', an: 1995, regie: 'Richard Linklater', text: 'Doi tineri se întâlnesc în tren și petrec o noapte vorbind prin Viena. Aproape tot filmul e conversație, și tocmai de aceea arată cât de rar e să fii ascultat cu adevărat.' },
     intrebare: 'Ce gest mic ai făcut azi pentru cineva drag?',
     muzica: { titlu: 'Concertul pentru clarinet, Adagio', autor: 'W. A. Mozart', text: 'Seninătate pură, în câteva minute.', url: 'https://www.youtube.com/results?search_query=Concertul+pentru+clarinet%2C+Adagio+W.+A.+Mozart' },
+    misiune: 'Începe un reproș cu o propoziție blândă, nu cu „niciodată”.',
+    ritual: 'Mănâncă ceva cald, într-o masă fără grabă.',
+    copii: 'Faceți un joc de-a „cine știe mai multe despre celălalt”.',
   },
   {
     zi: 13,
@@ -196,6 +232,9 @@ export const ZILE = [
     film: { titlu: 'Little Miss Sunshine', an: 2006, regie: 'Jonathan Dayton și Valerie Faris', text: 'O familie dezordonată pornește într-o călătorie cu o dubă veche, ca să ducă o fetiță la un concurs. Comic și tandru, despre cum ne iubim familia cu tot ce are ea.' },
     intrebare: 'Ce rol joci cel mai des când ești presat?',
     muzica: { titlu: 'Vocalise', autor: 'Serghei Rahmaninov', text: 'O melodie fără cuvinte, care spune tot.', url: 'https://www.youtube.com/results?search_query=Vocalise+Serghei+Rahmaninov' },
+    misiune: 'Fă un lucru mic pentru familie, fără să-l anunți.',
+    ritual: 'Rearanjează un colț al casei ca să fie mai cald.',
+    copii: 'Faceți o poză a familiei, grimasă sau zâmbet, și lipiți-o în casă.',
   },
   {
     zi: 14,
@@ -211,6 +250,9 @@ export const ZILE = [
     film: { titlu: 'Eternal Sunshine of the Spotless Mind', an: 2004, regie: 'Michel Gondry', text: 'Doi oameni își șterg amintirile unul despre celălalt și apoi se regăsesc. Un film ciudat și frumos despre faptul că și amintirile dureroase fac parte din cine suntem.' },
     intrebare: 'Ce emoție ai simțit azi și ce nume mai exact i-ai putea da?',
     muzica: { titlu: 'Lebăda (Carnavalul animalelor)', autor: 'Camille Saint-Saëns', text: 'Violoncelul care alunecă pe apă.', url: 'https://www.youtube.com/results?search_query=Leb%C4%83da+%28Carnavalul+animalelor%29+Camille+Saint-Sa%C3%ABns' },
+    misiune: 'Numește de trei ori azi ce simți, folosind cuvinte precise.',
+    ritual: 'Notează pe o foaie trei emoții ale zilei și lasă-le acolo.',
+    copii: 'Desenați cum arată „supărarea” și apoi cum se poate muta ea din casă.',
   },
   {
     zi: 15,
@@ -226,6 +268,9 @@ export const ZILE = [
     film: { titlu: 'Coco', an: 2017, regie: 'Lee Unkrich', text: 'Un băiat ajunge în Țara Morților și descoperă povestea familiei lui. Un film despre memorie, muzică și faptul că cei dragi nu dispar cât timp îi amintim.' },
     intrebare: 'Ce sentiment al unui copil (sau al tău din copilărie) ai putea numi azi?',
     muzica: { titlu: 'Andante cantabile', autor: 'P. I. Ceaikovski', text: 'Cald, ca o scrisoare veche.', url: 'https://www.youtube.com/results?search_query=Andante+cantabile+P.+I.+Ceaikovski' },
+    misiune: 'Numește un sentiment al copilului înainte să dai o regulă.',
+    ritual: 'Spune o poveste scurtă, sau citește una, înainte de culcare.',
+    copii: 'Faceți un „colț al calmului” cu perne și o carte.',
   },
   {
     zi: 16,
@@ -241,6 +286,9 @@ export const ZILE = [
     film: { titlu: 'The Secret Life of Walter Mitty', an: 2013, regie: 'Ben Stiller', text: 'Un bărbat care visează cu ochii deschiși pornește într-o călătorie reală. O poveste luminoasă despre curaj și despre viața care așteaptă dincolo de zona de confort.' },
     intrebare: 'Ce ai observat azi, pentru prima dată, într-un loc pe care îl cunoști?',
     muzica: { titlu: 'Gnossienne nr. 1', autor: 'Erik Satie', text: 'Un mister blând, pentru o seară de iarnă.', url: 'https://www.youtube.com/results?search_query=Gnossienne+nr.+1+Erik+Satie' },
+    misiune: 'Mănâncă o masă fără ecran și observă gusturile.',
+    ritual: 'Lasă telefonul în altă cameră cu o oră înainte de somn.',
+    copii: 'Jucați „detectivul de sunete”: ce auziți afară?',
   },
   {
     zi: 17,
@@ -256,6 +304,9 @@ export const ZILE = [
     film: { titlu: 'Forrest Gump', an: 1994, regie: 'Robert Zemeckis', text: 'Povestea unui om simplu care trece prin momente mari ale istoriei, rămânând fidel bunătății lui. Un film despre cum e să fii altfel și să te iubești oricum.' },
     intrebare: 'Ce etichetă ai pus azi pe tine sau pe altcineva și ce întrebare ai putea pune în locul ei?',
     muzica: { titlu: 'Rapsodia Română nr. 1', autor: 'George Enescu', text: 'Un strop de acasă, cu inima mare.', url: 'https://www.youtube.com/results?search_query=Rapsodia+Rom%C3%A2n%C4%83+nr.+1+George+Enescu' },
+    misiune: 'Alege o dificultate și întreabă-te: «Ce îmi lipsește acum?»',
+    ritual: 'Stai o jumătate de oră fără să faci nimic „util”.',
+    copii: 'Plecați într-o mică excursie de trei străzi și observați detalii noi.',
   },
   {
     zi: 18,
@@ -271,6 +322,9 @@ export const ZILE = [
     film: { titlu: 'A Man Called Ove (Un om pe nume Ove)', an: 2015, regie: 'Hannes Holm', text: 'Un vecin morocănos al cărui univers se schimbă când o familie nouă se mută lângă el. Un film suedez despre doliu, vecinătate și cum o bunătate neașteptată poate deschide o ușă.' },
     intrebare: 'Care e limbajul tău al iubirii și al celui de lângă tine?',
     muzica: { titlu: 'Sonata Lunii, partea I', autor: 'Ludwig van Beethoven', text: 'Noapte, lună și o liniște adâncă.', url: 'https://www.youtube.com/results?search_query=Sonata+Lunii%2C+partea+I+Ludwig+van+Beethoven' },
+    misiune: 'Întreabă pe cineva drag: „Ce te face să te simți iubit?”',
+    ritual: 'Scrie o scrisoare de mulțumire și lasă-o la vedere.',
+    copii: 'Faceți împreună felicitări mici pentru bunici sau vecini.',
   },
   {
     zi: 19,
@@ -286,6 +340,9 @@ export const ZILE = [
     film: { titlu: 'The Intouchables (Intocabilii)', an: 2011, regie: 'Olivier Nakache și Éric Toledano', text: 'O prietenie neașteptată între un aristocrat paralizat și tânărul care îi devine îngrijitor. Un film plin de umor și căldură, bazat pe o poveste adevărată.' },
     intrebare: 'Cum ai arătat azi grijă, nu doar ai simțit-o?',
     muzica: { titlu: 'Salut d’amour', autor: 'Edward Elgar', text: 'O mică declarație de dragoste pusă pe note.', url: 'https://www.youtube.com/results?search_query=Salut+d%E2%80%99amour+Edward+Elgar' },
+    misiune: 'Dăruiește azi un compliment sincer, nu unul de complezență.',
+    ritual: 'Fă-ți o baie de picioare sau un masaj scurt pe mâini.',
+    copii: 'Spuneți fiecare ce vă place la celălalt, pe rând.',
   },
   {
     zi: 20,
@@ -301,6 +358,9 @@ export const ZILE = [
     film: { titlu: 'Babette’s Feast (Ospățul lui Babette)', an: 1987, regie: 'Gabriel Axel', text: 'O bucătăreasă refugiată pregătește o cină memorabilă pentru o comunitate austeră. Un film lent și frumos despre generozitate și despre cum o masă poate împăca oameni certați.' },
     intrebare: 'Care ar fi prima propoziție blândă pe care ai putea-o spune într-o discuție grea?',
     muzica: { titlu: 'Canonul în re major', autor: 'Johann Pachelbel', text: 'Ca o îmbrățișare care se repetă.', url: 'https://www.youtube.com/results?search_query=Canonul+%C3%AEn+re+major+Johann+Pachelbel' },
+    misiune: 'Alege un conflict mic și începe-l cu o frază blândă.',
+    ritual: 'Fă o masă gătită din ceva simplu, împreună.',
+    copii: 'Jucați un joc de societate, unde pierderea e, de fapt, un pretext de râs.',
   },
   {
     zi: 21,
@@ -316,6 +376,9 @@ export const ZILE = [
     film: { titlu: 'Soul', an: 2020, regie: 'Pete Docter', text: 'Un profesor de muzică ajunge, în urma unui accident, într-un loc unde sufletele își caută pasiunea. Un film despre faptul că viața bună nu stă doar în marile scopuri, ci și în detaliile obișnuite.' },
     intrebare: 'Ce lași în noaptea asta și ce aștepți de la lumină?',
     muzica: { titlu: 'Iarna, Largo', autor: 'Antonio Vivaldi', text: 'Ploaie la fereastră și cămin cald.', url: 'https://www.youtube.com/results?search_query=Iarna%2C+Largo+Antonio+Vivaldi' },
+    misiune: 'Termină azi un lucru început demult, orice ar fi.',
+    ritual: 'Pregătește-ți hainele de mâine și stinge lumina mai devreme.',
+    copii: 'Faceți ornamente simple din hârtie sau aluat.',
   },
   {
     zi: 22,
@@ -331,6 +394,9 @@ export const ZILE = [
     film: { titlu: 'The Little Prince (Micul Prinț)', an: 2015, regie: 'Mark Osborne', text: 'O adaptare animată în care povestea clasică e încadrată de a unei fetițe prea ocupate și a vecinului ei pilot. Frumoasă vizual, cu fragmente în stop-motion, potrivită pentru o seară în familie.' },
     intrebare: 'Cine ți-a rămas aproape și cui ai putea să-i spui azi asta?',
     muzica: { titlu: 'Largo din Simfonia Lumii Noi', autor: 'Antonín Dvořák', text: 'Un dor de casă care încălzește.', url: 'https://www.youtube.com/results?search_query=Largo+din+Simfonia+Lumii+Noi+Anton%C3%ADn+Dvo%C5%99%C3%A1k' },
+    misiune: 'Stai afară cinci minute în lumina de dimineață.',
+    ritual: 'Aprinde lumina bradului și lasă restul camerei întunecat.',
+    copii: 'Spuneți povești despre cele mai lungi nopți, la lumânare.',
   },
   {
     zi: 23,
@@ -346,6 +412,9 @@ export const ZILE = [
     film: { titlu: 'Big Fish', an: 2003, regie: 'Tim Burton', text: 'Un fiu încearcă să-și înțeleagă tatăl, povestitor pasionat, ale cărui povești par prea frumoase ca să fie adevărate. Un film despre relația dintre generații și despre adevărul care se ascunde în povești.' },
     intrebare: 'Ce întrebare ai putea să mai porți cu tine, fără să cauți un răspuns?',
     muzica: { titlu: 'Adagio pentru coarde', autor: 'Samuel Barber', text: 'Pentru momentele în care ai nevoie de profunzime.', url: 'https://www.youtube.com/results?search_query=Adagio+pentru+coarde+Samuel+Barber' },
+    misiune: 'Dă un telefon sau scrie cuiva pe care l-ai apropiat și l-ai uitat.',
+    ritual: 'Ascultă muzică pe întuneric, cu ochii închiși.',
+    copii: 'Desenați cerul de noapte cu steluțe pe hârtie neagră.',
   },
   {
     zi: 24,
@@ -361,5 +430,8 @@ export const ZILE = [
     film: { titlu: 'It’s a Wonderful Life (Ce viață minunată!)', an: 1946, regie: 'Frank Capra', text: 'Un om disperat din Ajun află cum ar fi arătat orașul lui fără el. Un film vechi, în alb-negru, dar încă adevărat: viețile noastre ating alte vieți mai mult decât credem.' },
     intrebare: 'Ce ai primit anul acesta și cui vrei să-i mulțumești?',
     muzica: { titlu: 'Stille Nacht (Noapte liniștită)', autor: 'Franz Xaver Gruber', text: 'Colindul de Ajun, cântat încet.', url: 'https://www.youtube.com/results?search_query=Stille+Nacht+%28Noapte+lini%C8%99tit%C4%83%29+Franz+Xaver+Gruber' },
+    misiune: 'Spune-ți o mulțumire concretă înainte de somn.',
+    ritual: 'Lasă lucrurile mici pe a doua zi și odihnește-te.',
+    copii: 'Pregătiți un pachet de bunătăți pentru cineva din vecini.',
   },
 ];
