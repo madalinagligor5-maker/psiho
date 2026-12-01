@@ -1,0 +1,363 @@
+---
+import Pagina from '../layouts/Pagina.astro';
+import { ZILE } from '../data/advent.js';
+
+// Ordinea ușițelor: amestecată, ca la un calendar de Advent adevărat
+const ordine = [7, 19, 3, 12, 22, 5, 16, 1, 24, 9, 14, 20, 11, 6, 18, 2, 23, 10, 21, 13, 4, 17, 8, 15];
+
+// Stele și fulgi la poziții fixe (aceleași la fiecare build)
+const pr = (i, a) => { const x = Math.sin(i * 12.9898 + a * 78.233) * 43758.5453; return x - Math.floor(x); };
+const stele = Array.from({ length: 38 }, (_, i) => ({
+  l: Math.round(pr(i, 1) * 98) + 1,
+  t: Math.round(pr(i, 2) * 96) + 1,
+  s: [9, 11, 14, 18][Math.floor(pr(i, 3) * 4)],
+  d: (pr(i, 4) * 4).toFixed(1),
+}));
+const fulgi = Array.from({ length: 22 }, (_, i) => ({
+  l: Math.round(pr(i, 5) * 100),
+  s: 3 + Math.round(pr(i, 6) * 5),
+  d: (6 + pr(i, 7) * 9).toFixed(1),
+  w: (pr(i, 8) * 12).toFixed(1),
+}));
+
+// Ramură de brad cu luminițe (SVG)
+const ramura = (() => {
+  const p = ['<line x1="130" y1="0" x2="130" y2="420" stroke="#0C2218" stroke-width="5"/>'];
+  let y = 12, k = 0;
+  while (y < 420) {
+    const L = Math.min(122, 56 + Math.round(64 * (1 - Math.abs(y - 210) / 230)));
+    p.push(`<path d="M130 ${y} Q${130 - L * 0.5} ${y + 8} ${130 - L} ${y + 34}" stroke="#2F7550" stroke-width="7" stroke-linecap="round" fill="none"/>`);
+    p.push(`<path d="M130 ${y + 10} Q${130 - L * 0.4} ${y + 22} ${130 - L * 0.8} ${y + 52}" stroke="#1F5A3B" stroke-width="6" stroke-linecap="round" fill="none"/>`);
+    if (k % 2 === 0) p.push(`<circle cx="${130 - L}" cy="${y + 34}" r="4" fill="#F2D58C"/>`);
+    y += 26; k++;
+  }
+  return p.join('');
+})();
+---
+<Pagina
+  titlu="Calendar de Advent pentru suflet | Adam Cristina · Psiholog Timișoara"
+  descriere="24 de ușițe, câte una pe zi, între 1 și 24 decembrie: o carte, un gând bun și o idee din terapia sistemică și psihologie. Gratuit, de la Adam Cristina."
+>
+  <section class="adv" id="advent">
+    <div class="adv__stele" aria-hidden="true">
+      {stele.map((s) => <i style={`left:${s.l}%;top:${s.t}%;font-size:${s.s}px;animation-delay:${s.d}s`}>✦</i>)}
+    </div>
+    <div class="adv__fulgi" aria-hidden="true">
+      {fulgi.map((f) => <b style={`left:${f.l}%;width:${f.s}px;height:${f.s}px;animation-duration:${f.d}s;animation-delay:-${f.w}s`}></b>)}
+    </div>
+    <svg class="adv__brad adv__brad--st" viewBox="0 0 130 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true" set:html={ramura}></svg>
+    <svg class="adv__brad adv__brad--dr" viewBox="0 0 130 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true" set:html={ramura}></svg>
+
+    <div class="adv__in">
+      <header class="adv__cap">
+        <p class="adv__eyebrow">✦ Newsletter · 1–24 decembrie ✦</p>
+        <h1>Calendar de Advent <em>pentru suflet</em></h1>
+        <p class="adv__lede">24 de ușițe, câte una pe zi. Într-un decembrie plin de alergat, deschide o pauză blândă: <b>o carte</b>, <b>un gând bun</b> și <b>o idee din terapia sistemică</b> și psihologie.</p>
+        <p class="adv__status" id="adv-status" role="status" aria-live="polite">Se încarcă calendarul…</p>
+      </header>
+
+      <div class="cab">
+        <div class="cab__coroana" aria-hidden="true"><span>✦</span></div>
+        <ol class="cab__grila" id="adv-grila">
+          {ordine.map((n) => (
+            <li class="cab__celula">
+              <button type="button" class={`usa c${n % 3}`} data-zi={n} aria-label={`Ușița ${n}`}>
+                <span class="usa__in" aria-hidden="true"><span class="usa__lumina"></span><span class="usa__stea">✦</span></span>
+                <span class="usa__fata" aria-hidden="true">
+                  <span class="usa__panou"></span>
+                  <span class="usa__nr">{n}</span>
+                  <svg class="usa__lacat" viewBox="0 0 24 24" width="22" height="22"><path d="M7 10V8a5 5 0 0 1 10 0v2h1.5a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5v-8A1.5 1.5 0 0 1 5.5 10H7Zm2 0h6V8a3 3 0 0 0-6 0v2Z" fill="currentColor"/></svg>
+                </span>
+              </button>
+            </li>
+          ))}
+        </ol>
+        <div class="cab__soclu" aria-hidden="true"></div>
+      </div>
+
+      <section class="adv__inscriere" aria-labelledby="adv-ins">
+        <h2 id="adv-ins">Vrei ușița direct în inbox, în fiecare dimineață?</h2>
+        <p>Înscrie-te gratuit și primești mesajul zilei pe email, ca să nu uiți de tine în luna asta aglomerată.</p>
+        <form class="adv__form" id="adv-form" novalidate>
+          <input type="hidden" name="access_key" value="beedf521-7a91-4329-9b2f-816696abb58d" />
+          <input type="hidden" name="subject" value="Înscriere Calendar de Advent — cristinaadam.ro/advent" />
+          <input type="hidden" name="from_name" value="Calendar de Advent Adam Cristina" />
+          <input type="hidden" name="tip" value="Abonare newsletter (pagina Calendar de Advent)" />
+          <label class="adv__sr" for="adv-email">Adresa de email</label>
+          <div class="adv__rand">
+            <input id="adv-email" type="email" name="email" required autocomplete="email" placeholder="adresa@exemplu.ro" />
+            <button type="submit" class="adv__btn" id="adv-btn">Mă înscriu gratuit</button>
+          </div>
+          <label class="adv__acord">
+            <input type="checkbox" name="consimtamant" value="Da" required />
+            <span>Sunt de acord să primesc mesajele calendarului și newsletterul și am citit <a href="/confidentialitate">politica de confidențialitate</a>. Mă pot retrage oricând.</span>
+          </label>
+          <input type="checkbox" name="botcheck" class="adv__sr" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p class="adv__msg" id="adv-msg" role="status" aria-live="polite"></p>
+        </form>
+        <p class="adv__semn">Cu drag, <b>Cristina Adam</b> · psiholog clinician, Timișoara și online · <a href="https://www.instagram.com/terapie.cu.cristina" rel="noopener">@terapie.cu.cristina</a></p>
+      </section>
+    </div>
+  </section>
+
+  <dialog class="fer" id="adv-dialog" aria-labelledby="fer-titlu">
+    <article class="fer__in">
+      <button type="button" class="fer__x" id="fer-x" aria-label="Închide">×</button>
+      <header class="fer__cap">
+        <span class="fer__glob" id="fer-nr" aria-hidden="true">1</span>
+        <p class="fer__eyebrow">Calendar de Advent pentru suflet</p>
+        <h2 id="fer-titlu">Ziua 1</h2>
+        <p class="fer__data" id="fer-data">1 decembrie</p>
+      </header>
+      <section class="fer__sec">
+        <p class="fer__eticheta">Cartea zilei</p>
+        <h3 id="fer-carte"></h3>
+        <p class="fer__autor" id="fer-autor"></p>
+        <p id="fer-carte-text"></p>
+      </section>
+      <section class="fer__sec">
+        <p class="fer__eticheta">Gândul zilei</p>
+        <blockquote id="fer-gand"></blockquote>
+      </section>
+      <section class="fer__sec">
+        <p class="fer__eticheta">Ideea zilei</p>
+        <h3 id="fer-idee"></h3>
+        <p id="fer-idee-text"></p>
+      </section>
+      <p class="fer__maine" id="fer-maine"></p>
+    </article>
+  </dialog>
+
+  <div class="adv__toast" id="adv-toast" role="status" aria-live="polite"></div>
+
+  <style is:global>
+    .advent-bar{display:none}
+    .adv{position:relative;overflow:hidden;isolation:isolate;color:#F6ECD2;background:radial-gradient(120% 90% at 50% 0%,#2C6A49 0%,#1B4531 38%,#102A1E 100%);padding:clamp(2rem,5vw,4rem) 0 clamp(3rem,7vw,6rem)}
+    .adv__stele{position:absolute;inset:0;z-index:-1;pointer-events:none}
+    .adv__stele i{position:absolute;color:#F2D58C;font-style:normal;line-height:1;animation:advTw 3.8s ease-in-out infinite}
+    @keyframes advTw{0%,100%{opacity:.2;transform:scale(.75)}50%{opacity:1;transform:scale(1.15)}}
+    .adv__fulgi{position:absolute;inset:0;z-index:-1;pointer-events:none}
+    .adv__fulgi b{position:absolute;top:-10px;border-radius:50%;background:rgba(255,250,235,.85);animation:advSnow linear infinite}
+    @keyframes advSnow{to{transform:translate3d(30px,110vh,0)}}
+    .adv__brad{position:absolute;top:0;height:min(100%,860px);width:min(17vw,220px);z-index:-1;pointer-events:none;opacity:.85;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
+    .adv__brad--st{left:-4px;transform:scaleX(-1)}.adv__brad--dr{right:-4px}
+    .adv__in{width:min(1040px,92vw);margin-inline:auto}
+    .adv__cap{text-align:center;max-width:44rem;margin-inline:auto}
+    .adv__eyebrow{margin:0;font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#E9C87A}
+    .adv h1{margin:.7rem 0 .8rem;font-size:clamp(2.3rem,1.2rem + 4.6vw,4.6rem);line-height:1.02;color:#FBF1D9;font-weight:600}
+    .adv h1 em{display:block;font-weight:500;color:#F2D58C}
+    .adv__lede{margin:0 auto;max-width:38rem;font-size:clamp(1rem,.95rem + .3vw,1.15rem);line-height:1.65;color:#E7DCC0}
+    .adv__lede b{color:#FBF1D9}
+    .adv__status{display:inline-block;margin:1.3rem 0 0;padding:.55rem 1.1rem;border-radius:999px;background:rgba(246,236,210,.1);border:1px solid rgba(233,200,122,.45);color:#F2D58C;font-weight:600;font-size:.95rem}
+
+    /* dulapul calendarului */
+    .cab{position:relative;margin:3.2rem auto 0;max-width:960px;padding:clamp(1rem,3vw,1.8rem);border-radius:28px 28px 14px 14px;background:linear-gradient(180deg,#1B4531,#123222);border:2px solid #C9A24D;box-shadow:0 0 0 6px #0C2218,0 0 0 8px rgba(233,200,122,.5),0 30px 60px rgba(0,0,0,.45),inset 0 0 40px rgba(0,0,0,.35)}
+    .cab__coroana{position:absolute;left:50%;top:-34px;transform:translateX(-50%);width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#FBE7A8,#D3A545 75%);color:#3A2B07;font-size:30px;box-shadow:0 0 28px rgba(242,213,140,.75),0 0 0 5px #0C2218}
+    .cab__grila{list-style:none;margin:0;padding:1.2rem 0 0;display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(.5rem,1.6vw,1rem)}
+    .cab__celula{perspective:700px}
+    .cab__soclu{height:14px;margin:1.2rem -1.8rem -1.8rem;border-radius:0 0 12px 12px;background:linear-gradient(180deg,#C9A24D,#8B6A26)}
+
+    /* ușița */
+    .usa{all:unset;box-sizing:border-box;position:relative;display:block;width:100%;aspect-ratio:3/4;cursor:pointer;border-radius:50% 50% 8px 8px/36% 36% 8px 8px;-webkit-tap-highlight-color:transparent}
+    .usa:focus-visible{outline:3px solid #F2D58C;outline-offset:3px}
+    .usa__in{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:radial-gradient(circle at 50% 70%,#FFE9A8 0%,#F2C45E 38%,#B07A1F 100%);box-shadow:inset 0 0 22px rgba(80,40,0,.55);display:grid;place-items:center}
+    .usa__lumina{position:absolute;inset:-20%;background:radial-gradient(circle,rgba(255,244,200,.9),transparent 60%);opacity:0;transition:opacity .8s}
+    .usa__stea{position:relative;font-size:clamp(20px,3.4vw,34px);color:#fff7dc;text-shadow:0 0 14px rgba(255,255,255,.9);opacity:0;transform:scale(.4);transition:opacity .6s .35s,transform .6s .35s}
+    .usa__fata{position:absolute;inset:0;border-radius:inherit;transform-origin:left center;transition:transform .95s var(--ease,cubic-bezier(.16,1,.3,1));backface-visibility:hidden;display:grid;place-items:center;box-shadow:0 6px 14px rgba(0,0,0,.4),inset 0 0 0 2px rgba(242,213,140,.75),inset 0 2px 0 rgba(255,255,255,.18)}
+    .usa__panou{position:absolute;inset:7px;border-radius:inherit;border:1px solid rgba(242,213,140,.55)}
+    .usa__nr{position:relative;font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,4vw,2.6rem);color:#F2D58C;text-shadow:0 2px 6px rgba(0,0,0,.4);line-height:1}
+    .usa__lacat{position:absolute;bottom:12%;left:50%;margin-left:-11px;color:rgba(242,213,140,.75)}
+    .usa.c0 .usa__fata{background:radial-gradient(circle at 35% 28%,#B83A3A,#7E1F25 72%)}
+    .usa.c1 .usa__fata{background:radial-gradient(circle at 35% 28%,#3F8A5F,#1F5238 72%)}
+    .usa.c2 .usa__fata{background:radial-gradient(circle at 35% 28%,#C99A4A,#8D5F1E 72%)}
+    .usa.c2 .usa__nr{color:#FFF6DA}
+    .usa:not(.is-locked) .usa__lacat{display:none}
+    .usa.is-locked{cursor:not-allowed}
+    .usa.is-locked .usa__fata{filter:saturate(.55) brightness(.72)}
+    .usa.is-today .usa__fata{animation:advPuls 2.2s ease-in-out infinite}
+    @keyframes advPuls{0%,100%{box-shadow:0 6px 14px rgba(0,0,0,.4),inset 0 0 0 2px rgba(242,213,140,.75),0 0 0 0 rgba(242,213,140,.7)}50%{box-shadow:0 6px 14px rgba(0,0,0,.4),inset 0 0 0 2px #FBE7A8,0 0 24px 6px rgba(242,213,140,.75)}}
+    .usa:not(.is-locked):hover .usa__fata{transform:rotateY(-24deg)}
+    .usa.is-open .usa__fata{transform:rotateY(-118deg);animation:none}
+    .usa.is-open .usa__lumina{opacity:1}
+    .usa.is-open .usa__stea{opacity:1;transform:scale(1)}
+    .usa.is-shake{animation:advShake .45s}
+    @keyframes advShake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+
+    /* inscriere */
+    .adv__inscriere{margin:clamp(3rem,6vw,5rem) auto 0;max-width:40rem;text-align:center}
+    .adv__inscriere h2{font-size:clamp(1.5rem,1.1rem + 1.6vw,2.2rem);color:#FBF1D9}
+    .adv__inscriere>p{color:#E7DCC0;line-height:1.65;margin:.7rem 0 1.3rem}
+    .adv__form{text-align:left}
+    .adv__rand{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem}
+    .adv__rand input[type=email]{min-width:0;width:100%;font:inherit;color:#2A1F1B;background:#FFFBF2;border:2px solid transparent;border-radius:999px;padding:.85rem 1.2rem}
+    .adv__rand input[type=email]:focus{outline:none;border-color:#E9C87A}
+    .adv__btn{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:999px;padding:.85rem 1.5rem;background:linear-gradient(180deg,#F2D58C,#DDB45C);color:#2B2410;box-shadow:0 8px 22px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.5);white-space:nowrap;transition:transform .2s}
+    .adv__btn:hover{transform:translateY(-2px)}.adv__btn[disabled]{opacity:.65;cursor:default}
+    .adv__acord{display:flex;gap:.6rem;align-items:flex-start;margin-top:.8rem;font-size:.8rem;line-height:1.5;color:#CFC5AA}
+    .adv__acord input{margin-top:.2rem;accent-color:#E9C87A}.adv__acord a{color:#F2D58C}
+    .adv__msg{margin:.7rem 0 0;min-height:1.2em;font-size:.92rem;color:#F2D58C;font-weight:600;text-align:center}.adv__msg.err{color:#FFB4A2}
+    .adv__sr{position:absolute;left:-9999px;width:1px;height:1px}
+    .adv__semn{margin:2rem 0 0;font-size:.9rem;color:#CFC5AA}.adv__semn b{color:#F6ECD2}.adv__semn a{color:#F2D58C}
+
+    /* fereastra cu mesajul zilei */
+    .fer{border:0;padding:0;background:transparent;max-width:min(640px,94vw);width:100%;max-height:92vh;color:#2D2A22;overflow:visible}
+    .fer::backdrop{background:rgba(8,24,16,.78);backdrop-filter:blur(3px)}
+    .fer[open]{animation:ferIn .5s cubic-bezier(.16,1,.3,1)}
+    @keyframes ferIn{from{opacity:0;transform:translateY(24px) scale(.94)}}
+    .fer__in{position:relative;max-height:90vh;overflow:auto;background:#FBF3DE;border-radius:28px;padding:clamp(1.6rem,4vw,2.6rem);box-shadow:0 0 0 3px #C9A24D,0 0 0 9px #123222,0 40px 80px rgba(0,0,0,.5)}
+    .fer__x{position:absolute;right:14px;top:10px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(31,74,53,.1);color:#1F4A35;font-size:28px;line-height:1;cursor:pointer}
+    .fer__x:hover{background:rgba(31,74,53,.2)}
+    .fer__cap{text-align:center}
+    .fer__glob{display:inline-grid;place-items:center;width:78px;height:78px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#B83A3A,#7E1F25 72%);color:#F2D58C;font-family:var(--serif);font-weight:600;font-size:2.2rem;box-shadow:0 0 0 4px #FBF3DE,0 0 0 6px #C9A24D,0 10px 22px rgba(126,31,37,.4)}
+    .fer__eyebrow{margin:.9rem 0 0;font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8E2A2A}
+    .fer h2{margin:.3rem 0 0;font-size:clamp(1.9rem,1.4rem + 2vw,2.6rem);color:#1F4A35}
+    .fer__data{margin:.2rem 0 0;color:#6B6551;font-style:italic}
+    .fer__sec{margin-top:1.5rem;padding-top:1.3rem;border-top:1px solid rgba(201,162,77,.55)}
+    .fer__eticheta{margin:0 0 .5rem;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8E2A2A}
+    .fer h3{margin:0;font-size:1.35rem;color:#1F4A35;line-height:1.25}
+    .fer__autor{margin:.15rem 0 .5rem;color:#6B6551;font-size:.95rem}
+    .fer__sec p:not(.fer__eticheta):not(.fer__autor){margin:.4rem 0 0;line-height:1.7;font-size:1.02rem;color:#2D2A22}
+    .fer blockquote{margin:0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid #D8A44B;font-family:var(--serif);font-size:1.35rem;line-height:1.5;color:#1F4A35;font-style:italic}
+    .fer__maine{margin:1.6rem 0 0;text-align:center;color:#6B6551;font-size:.92rem}
+
+    .adv__toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);opacity:0;pointer-events:none;z-index:50;max-width:min(92vw,28rem);padding:.8rem 1.2rem;border-radius:16px;background:#102A1E;color:#F6ECD2;border:1px solid #C9A24D;box-shadow:0 14px 34px rgba(0,0,0,.4);text-align:center;transition:opacity .3s,transform .3s}
+    .adv__toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+    @media(max-width:760px){.cab__grila{grid-template-columns:repeat(4,1fr)}.adv__brad{opacity:.4;width:26vw}.cab__soclu{margin-inline:-1rem;margin-bottom:-1rem}}
+    @media(max-width:380px){.cab__grila{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:560px){.adv__rand{grid-template-columns:1fr}.adv__btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){.adv__stele i,.adv__fulgi b,.usa.is-today .usa__fata{animation:none}.adv__fulgi{display:none}.usa__fata,.usa__stea{transition:none}.fer[open]{animation:none}}
+  </style>
+
+  <script is:inline define:vars={{ ZILE }}>
+    (function () {
+      var ANUL = 2026;
+      var DOAR_ASTAZI = false; // true = se poate deschide doar ușița zilei curente; false = și cele din zilele trecute
+      var CHEIE = 'advent-deschise-' + ANUL;
+
+      // Data de azi, în ora României (sau ?zi=N pentru previzualizare)
+      function ziCurenta() {
+        var q = new URLSearchParams(location.search).get('zi');
+        if (q && /^\d{1,2}$/.test(q)) return Math.min(24, +q);
+        var p = {};
+        new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest', year: 'numeric', month: '2-digit', day: '2-digit' })
+          .formatToParts(new Date()).forEach(function (x) { p[x.type] = +x.value; });
+        if (p.year > ANUL) return 24;
+        if (p.year < ANUL || p.month < 12) return 0;
+        return p.day > 24 ? 24 : p.day;
+      }
+      function zileLaDecembrie() {
+        var p = {};
+        new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bucharest', year: 'numeric', month: '2-digit', day: '2-digit' })
+          .formatToParts(new Date()).forEach(function (x) { p[x.type] = +x.value; });
+        var azi = Date.UTC(p.year, p.month - 1, p.day);
+        return Math.max(1, Math.round((Date.UTC(ANUL, 11, 1) - azi) / 86400000));
+      }
+
+      var zi = ziCurenta();
+      var deschise = [];
+      try { deschise = JSON.parse(localStorage.getItem(CHEIE) || '[]'); } catch (e) { deschise = []; }
+      function salveaza() { try { localStorage.setItem(CHEIE, JSON.stringify(deschise)); } catch (e) {} }
+
+      var usi = Array.prototype.slice.call(document.querySelectorAll('.usa'));
+      var status = document.getElementById('adv-status');
+      var toast = document.getElementById('adv-toast'), toastT;
+      var dlg = document.getElementById('adv-dialog'), ultima = null;
+
+      function poateDeschide(n) { return DOAR_ASTAZI ? n === zi : n <= zi; }
+      function arata(msg) {
+        toast.textContent = msg; toast.classList.add('is-on');
+        clearTimeout(toastT); toastT = setTimeout(function () { toast.classList.remove('is-on'); }, 3200);
+      }
+
+      function actualizeazaUsi() {
+        usi.forEach(function (b) {
+          var n = +b.dataset.zi, ok = poateDeschide(n), desch = deschise.indexOf(n) > -1;
+          b.classList.toggle('is-locked', !ok);
+          b.classList.toggle('is-today', ok && n === zi && !desch);
+          b.classList.toggle('is-open', desch);
+          b.setAttribute('aria-label', 'Ușița ' + n + (desch ? ', deschisă' : ok ? ', poți s-o deschizi' : ', încă închisă, se deschide pe ' + n + ' decembrie'));
+        });
+      }
+      function actualizeazaStatus() {
+        var t;
+        if (zi === 0) {
+          var z = zileLaDecembrie();
+          t = 'Prima ușiță se deschide pe 1 decembrie, peste ' + z + (z === 1 ? ' zi.' : ' zile.');
+        } else if (zi < 24) {
+          t = 'Azi e ' + zi + ' decembrie: ușița cu numărul ' + zi + ' te așteaptă.';
+          if (deschise.indexOf(zi) > -1) t = 'Ai deschis ușița de azi. Revino mâine pentru ușița ' + (zi + 1) + '.';
+        } else {
+          t = 'Calendarul e deschis. Toate cele 24 de ușițe te așteaptă.';
+        }
+        if (deschise.length) t += ' Deschise: ' + deschise.length + ' din 24.';
+        status.textContent = t;
+      }
+
+      function deschideFereastra(n) {
+        var d = ZILE[n - 1];
+        document.getElementById('fer-nr').textContent = n;
+        document.getElementById('fer-titlu').textContent = 'Ziua ' + n;
+        document.getElementById('fer-data').textContent = n + ' decembrie';
+        document.getElementById('fer-carte').textContent = d.carte.titlu;
+        document.getElementById('fer-autor').textContent = d.carte.autor;
+        document.getElementById('fer-carte-text').textContent = d.carte.text;
+        document.getElementById('fer-gand').textContent = d.gand;
+        document.getElementById('fer-idee').textContent = d.idee.titlu;
+        document.getElementById('fer-idee-text').textContent = d.idee.text;
+        document.getElementById('fer-maine').textContent = n < 24 ? (n === zi ? 'Mâine se deschide ușița cu numărul ' + (n + 1) + '.' : '') : 'Crăciun liniștit. Mulțumesc că ai fost alături de mine.';
+        if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+      }
+      function inchide() { if (dlg.open) dlg.close(); }
+
+      usi.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var n = +b.dataset.zi;
+          ultima = b;
+          if (!poateDeschide(n)) {
+            b.classList.remove('is-shake'); void b.offsetWidth; b.classList.add('is-shake');
+            arata(n > zi ? 'Ușița ' + n + ' se deschide pe ' + n + ' decembrie. Mai ai puțină răbdare.' : 'Calendarul îți dă voie să deschizi doar ușița zilei de azi.');
+            return;
+          }
+          if (deschise.indexOf(n) === -1) {
+            deschise.push(n); salveaza();
+            b.classList.add('is-open'); b.classList.remove('is-today');
+            actualizeazaUsi(); actualizeazaStatus();
+            if (window.dataLayer) window.dataLayer.push({ event: 'advent_usita', zi: n });
+            setTimeout(function () { deschideFereastra(n); }, 650);
+          } else {
+            deschideFereastra(n);
+          }
+        });
+      });
+      document.getElementById('fer-x').addEventListener('click', inchide);
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) inchide(); });
+      dlg.addEventListener('close', function () { if (ultima) ultima.focus({ preventScroll: true }); });
+
+      actualizeazaUsi(); actualizeazaStatus();
+
+      // Formularul de înscriere
+      var f = document.getElementById('adv-form');
+      var msg = document.getElementById('adv-msg'), btn = document.getElementById('adv-btn');
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (f.botcheck.checked) return;
+        if (!f.email.value || !f.email.checkValidity()) { msg.textContent = 'Scrie o adresă de email validă.'; msg.className = 'adv__msg err'; f.email.focus(); return; }
+        if (!f.consimtamant.checked) { msg.textContent = 'Bifează acordul ca să te poți înscrie.'; msg.className = 'adv__msg err'; return; }
+        btn.disabled = true; btn.textContent = 'Se înscrie...'; msg.textContent = ''; msg.className = 'adv__msg';
+        var data = {}; new FormData(f).forEach(function (v, k) { data[k] = v; });
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data)
+        }).then(function (r) { return r.json(); }).then(function (j) {
+          if (!j.success) throw new Error(j.message || 'eroare');
+          try { localStorage.setItem('newsletter-popup-v1', JSON.stringify({ abonat: true, la: new Date().toISOString() })); } catch (e) {}
+          if (window.dataLayer) window.dataLayer.push({ event: 'newsletter_abonare', sursa: 'advent_pagina' });
+          f.reset(); msg.textContent = 'Te-ai înscris. Mulțumesc! Ușița zilei ajunge pe email.'; btn.textContent = 'Înscris ✓';
+        }).catch(function () {
+          msg.textContent = 'Înscrierea nu a reușit. Încearcă din nou sau scrie la terapiecunico@gmail.com.'; msg.className = 'adv__msg err';
+          btn.disabled = false; btn.textContent = 'Mă înscriu gratuit';
+        });
+      });
+    })();
+  </script>
+</Pagina>

@@ -1,0 +1,148 @@
+// Conținutul Calendarului de Advent pentru suflet, ziua 1 = 1 decembrie.
+// carte.titlu = titlul cărții (original sau românesc, cum îl știi tu); poți edita liber textele de mai jos.
+export const ZILE = [
+  {
+    zi: 1,
+    carte: { titlu: 'Hold Me Tight', autor: 'Sue Johnson', text: 'O carte despre cât de mult ne susține o legătură sigură cu cei dragi și cum o putem reface atunci când se rupe.' },
+    gand: 'Azi nu trebuie să fii perfect. E de ajuns să fii prezent: pentru tine și pentru cei pe care îi iubești.',
+    idee: { titlu: 'Cercul Siguranței', text: 'Orice copil (și orice adult) are nevoie de un loc sigur din care să plece să exploreze lumea și la care să se poată întoarce. Când cineva e speriat sau trist, mai întâi primește emoția, abia apoi regula. Încearcă azi o frază: «Văd că ți-e greu. Sunt aici.»' },
+  },
+  {
+    zi: 2,
+    carte: { titlu: 'The Whole-Brain Child', autor: 'Daniel J. Siegel și Tina Payne Bryson', text: 'Strategii simple, de zi cu zi, prin care înțelegem creierul în dezvoltare al copilului și îl ajutăm să treacă mai ușor prin emoții mari.' },
+    gand: 'Ai voie să încetinești. Nu tot ce e urgent e și important.',
+    idee: { titlu: 'Co-reglarea', text: 'Sistemul nervos al unui copil se liniștește lângă un adult calm. Înainte să înveți un copil să se calmeze singur, el are nevoie să se calmeze împreună cu tine. Respiră tu primul: calmul tău e contagios.' },
+  },
+  {
+    zi: 3,
+    carte: { titlu: 'The Gifts of Imperfection', autor: 'Brené Brown', text: 'Despre curajul de a fi autentic, de a renunța la perfecțiune și de a ne simți demni de iubire exact așa cum suntem.' },
+    gand: 'Nu trebuie să meriți odihna. O ai voie și așa.',
+    idee: { titlu: 'Tiparul, nu vinovatul', text: 'În terapia sistemică nu căutăm cine are vina. Ne întrebăm ce se repetă între oameni: cine face ce, la ce, și cum răspunde celălalt. Când vezi tiparul, nu mai lupți unul cu altul, ci amândoi cu tiparul.' },
+  },
+  {
+    zi: 4,
+    carte: { titlu: 'Man’s Search for Meaning', autor: 'Viktor Frankl', text: 'Experiența unui psihiatru care a supraviețuit lagărelor și o idee care a rămas: chiar și în cele mai grele momente, sensul ne poate ține în picioare.' },
+    gand: 'Între ceea ce ți se întâmplă și felul în care răspunzi există un spațiu mic. Azi, caută-l.',
+    idee: { titlu: 'Pauza', text: 'O expirație lungă înainte să răspunzi poate schimba o întreagă conversație. Când expirăm rar și adânc, corpul primește semnalul că e în siguranță, iar mintea poate alege, în loc să reacționeze.' },
+  },
+  {
+    zi: 5,
+    carte: { titlu: 'A Secure Base', autor: 'John Bowlby', text: 'Una dintre lucrările de bază despre atașament: de ce avem nevoie de cineva sigur de la care să plecăm în lume și la care să ne putem întoarce.' },
+    gand: 'Cei care te iubesc nu trebuie să fie perfecți. Trebuie doar să se întoarcă.',
+    idee: { titlu: 'Reparația', text: 'În relații nu contează să nu greșim niciodată, ci să ne întoarcem și să reparăm. «Mi-a părut rău cum am vorbit adineauri. Hai să încercăm din nou» îi arată copilului (și partenerului) că relația rezistă după o greșeală.' },
+  },
+  {
+    zi: 6,
+    carte: { titlu: 'Burnout', autor: 'Emily și Amelia Nagoski', text: 'Despre diferența dintre a scăpa de ce te stresează și a-ți lăsa corpul să închidă ciclul stresului. O carte practică și blândă pentru cei care dau mult.' },
+    gand: 'Corpul tău nu e un dușman. E mesagerul care ți-a ținut companie în toate zilele grele.',
+    idee: { titlu: 'Fereastra de toleranță', text: 'Fiecare avem o zonă în care ne simțim suficient de calmi ca să gândim și să vorbim. Peste ea ne agităm sau explodăm, sub ea ne închidem. Să știi unde ești azi, fără judecată, e primul pas spre echilibru.' },
+  },
+  {
+    zi: 7,
+    carte: { titlu: 'Mating in Captivity', autor: 'Esther Perel', text: 'O privire matură asupra felului în care siguranța și dorința conviețuiesc (sau se ciocnesc) în relațiile de lungă durată.' },
+    gand: 'Relațiile se hrănesc din lucruri mici, făcute des.',
+    idee: { titlu: 'Circularitatea', text: 'În cuplu și în familie, comportamentele se cheamă unul pe altul: cum reacționez eu schimbă cum reacționezi tu, și invers. Nu există un singur început al certului, ci un cerc. Iar cercul se poate rupe oriunde, chiar dintr-un gest mic.' },
+  },
+  {
+    zi: 8,
+    carte: { titlu: 'On Becoming a Person', autor: 'Carl Rogers', text: 'Despre ascultare, acceptare și schimbarea care apare atunci când ne simțim cu adevărat înțeleși.' },
+    gand: 'Uneori, cel mai mare dar pe care îl poți face cuiva este atenția ta întreagă.',
+    idee: { titlu: 'Validarea', text: '«Înțeleg de ce îți e greu» nu înseamnă «sunt de acord cu tot», ci «te văd». Un om care se simte văzut se liniștește mai repede și devine mai deschis să asculte la rândul lui.' },
+  },
+  {
+    zi: 9,
+    carte: { titlu: 'Self-Compassion', autor: 'Kristin Neff', text: 'Cum ne tratăm cu aceeași blândețe cu care ne-am trata un prieten drag, fără să ne lăsăm mai puțin exigenți.' },
+    gand: 'Vorbește-ți azi așa cum i-ai vorbi unui prieten drag.',
+    idee: { titlu: 'Cele trei fețe ale autocompasiunii', text: 'Bunătate față de tine în loc de critică, conștiința că suferința e parte din condiția umană (nu ești singurul care se luptă) și atenție la ce simți, fără să te scufunzi în asta.' },
+  },
+  {
+    zi: 10,
+    carte: { titlu: 'Nonviolent Communication', autor: 'Marshall Rosenberg', text: 'Un limbaj pentru a spune ce simțim și de ce avem nevoie fără să acuzăm, și pentru a-l auzi pe celălalt fără să ne apărăm.' },
+    gand: 'În spatele unei critici se ascunde, de cele mai multe ori, o nevoie nespusă.',
+    idee: { titlu: 'Patru pași pentru o conversație grea', text: 'Descrie ce s-a întâmplat fără etichete, spune ce simți, numește nevoia din spatele sentimentului și apoi formulează o cerere concretă. Exemplu: «Când nu răspunzi la mesaje, mă simt singură. Am nevoie să știu că ții la mine. Poți să-mi scrii măcar un rând seara?»' },
+  },
+  {
+    zi: 11,
+    carte: { titlu: 'Maybe You Should Talk to Someone', autor: 'Lori Gottlieb', text: 'Povestea unei terapeute care ajunge, la rândul ei, pe canapeaua altui terapeut. Aflăm ce se întâmplă, de fapt, într-un cabinet de psihoterapie.' },
+    gand: 'A cere ajutor nu e semn de slăbiciune, ci de curaj.',
+    idee: { titlu: 'Ce este terapia sistemică', text: 'Privește omul în rețeaua lui de relații: familie, cuplu, prieteni, muncă. Simptomul unuia spune adesea ceva despre întreg sistemul, iar uneori schimbarea apare când se mișcă ceva în relațiile dintre oameni.' },
+  },
+  {
+    zi: 12,
+    carte: { titlu: 'The Dance of Anger', autor: 'Harriet Lerner', text: 'Despre furie ca mesager: ne spune unde ne sunt încălcate limitele și ce avem nevoie să schimbăm în relațiile noastre.' },
+    gand: 'Furia nu e dușmanul tău. E un semnal că ceva important pentru tine nu e respectat.',
+    idee: { titlu: 'Limitele ca act de grijă', text: 'A spune «nu» poate proteja o relație, nu o distruge. O limită clară, spusă calm, îi spune celuilalt unde ești tu și cum poate fi aproape de tine fără să te rănească.' },
+  },
+  {
+    zi: 13,
+    carte: { titlu: 'Peoplemaking', autor: 'Virginia Satir', text: 'Un clasic al terapiei de familie, scris limpede: despre comunicare, stima de sine și felul în care familiile devin locuri de creștere.' },
+    gand: 'Fiecare familie are tipare. Le poți privi cu blândețe.',
+    idee: { titlu: 'Cum vorbim când suntem stresați', text: 'Virginia Satir a descris câteva «poziții de stres»: împăciuitorul care cedează, acuzatorul care atacă, calculatul care se retrage în rațiune și distratul care schimbă subiectul. Care e a ta când ți-e greu? Doar să o recunoști te scoate din pilotul automat.' },
+  },
+  {
+    zi: 14,
+    carte: { titlu: 'Mindsight', autor: 'Daniel J. Siegel', text: 'Despre capacitatea de a ne observa propria minte și de a ne schimba tiparele, cu exemple din cabinetul unui psihiatru.' },
+    gand: 'Poți observa un gând fără să-l crezi.',
+    idee: { titlu: 'Numește ca să domolești', text: 'Când dai un nume emoției («simt frică», «simt rușine»), intensitatea ei scade. Pare mic, dar creierul se liniștește când poate pune cuvinte pe ceea ce trăiește. Încearcă azi, în gând: «Observ că simt…»' },
+  },
+  {
+    zi: 15,
+    carte: { titlu: 'Trauma and Recovery', autor: 'Judith Herman', text: 'O carte fundamentală despre cum se vindecă oamenii după experiențe dificile: pas cu pas, cu siguranță mai întâi.' },
+    gand: 'Vindecarea se întâmplă, de obicei, în relații sigure, nu în singurătate.',
+    idee: { titlu: 'Siguranța vine întâi', text: 'În terapie nu începem cu cele mai grele amintiri. Începem cu siguranța: un ritm potrivit, o relație de încredere, resurse. Abia pe acest teren putem privi mai departe, fără să ne copleșim.' },
+  },
+  {
+    zi: 16,
+    carte: { titlu: 'Home Is Where We Start From', autor: 'D. W. Winnicott', text: 'Eseuri blânde despre familie, joc și dezvoltarea sănătoasă, de la pediatrul și psihanalistul care a vorbit despre «mama suficient de bună».' },
+    gand: 'Nu trebuie să fii un părinte perfect. Ajunge să fii unul suficient de bun.',
+    idee: { titlu: 'Părintele suficient de bun', text: 'Winnicott a observat că micile eșecuri, cele pe care le reparăm, îi ajută pe copii să crească. Un părinte perfect nu există, iar copiii nu au nevoie de unul. Au nevoie de cineva prezent, care se întoarce.' },
+  },
+  {
+    zi: 17,
+    carte: { titlu: 'How to Talk So Kids Will Listen & Listen So Kids Will Talk', autor: 'Adele Faber și Elaine Mazlish', text: 'Exerciții simple, cu exemple concrete, pentru a vorbi cu copiii astfel încât să te audă și să-ți povestească.' },
+    gand: 'Un copil ascultat învață să asculte.',
+    idee: { titlu: 'Oglindește ce simte', text: 'În loc de «Nu e nimic» sau «Termină cu plânsul», încearcă «Pare că te-a supărat tare». Copilul nu are nevoie de soluții imediate, ci să afle că emoția lui are voie să existe.' },
+  },
+  {
+    zi: 18,
+    carte: { titlu: 'Radical Acceptance', autor: 'Tara Brach', text: 'Despre a ne întâlni cu noi înșine cu blândețe, fără a ne mai judeca pentru ce simțim, într-o carte plină de meditații scurte.' },
+    gand: 'Ce ai nevoie să auzi azi de la tine?',
+    idee: { titlu: 'Emoțiile vin și trec', text: 'O emoție puternică urcă, atinge un vârf și coboară, ca un val, dacă nu o alimentăm cu povești. Când îți dai voie să o simți câteva minute, fără să faci nimic cu ea, de multe ori trece mai repede decât te așteptai.' },
+  },
+  {
+    zi: 19,
+    carte: { titlu: 'Chatter', autor: 'Ethan Kross', text: 'Despre vocea din capul nostru: când ne ajută și când ne încurcă, plus tehnici bazate pe cercetare ca să o domolim.' },
+    gand: 'Când mintea se învârte în același cerc, ieși din el cu un pas în spate.',
+    idee: { titlu: 'Distanțarea psihologică', text: 'Încearcă să-ți vorbești la persoana a treia: «Ce ar avea nevoie Cristina acum?» sau să te privești ca și cum ai fi un prieten bun care te sfătuiește. Această mică distanță scade intensitatea emoției și te ajută să vezi mai limpede.' },
+  },
+  {
+    zi: 20,
+    carte: { titlu: 'Attached', autor: 'Amir Levine și Rachel Heller', text: 'O introducere accesibilă în stilurile de atașament la adulți: de ce ne apropiem sau ne ferim, și ce putem face când stilurile partenerilor se ciocnesc.' },
+    gand: 'Nevoia de apropiere nu e o slăbiciune. E omenească.',
+    idee: { titlu: 'Stilurile de atașament', text: 'Unii oameni caută mai multă apropiere, alții mai multă distanță. Nu sunt etichete fixe, ci tipare învățate, care se pot schimba prin relații sigure. A înțelege al tău și al partenerului schimbă felul în care citiți gesturile unul altuia.' },
+  },
+  {
+    zi: 21,
+    carte: { titlu: 'Love’s Executioner', autor: 'Irvin D. Yalom', text: 'Povești din cabinetul unui psihoterapeut, spuse cu căldură și umor: despre teamă, pierdere, sens și curajul de a fi om.' },
+    gand: 'Azi e cea mai lungă noapte a anului. De mâine, lumina crește din nou, puțin câte puțin.',
+    idee: { titlu: 'Ritualurile mici', text: 'O masă împreună, o poveste seara, o lumânare aprinsă: ritualurile dau familiilor și oamenilor sentimentul că sunt în siguranță și că au un loc. Nu trebuie să fie mari. Trebuie să fie ale tale și să se repete.' },
+  },
+  {
+    zi: 22,
+    carte: { titlu: 'Micul Prinț', autor: 'Antoine de Saint-Exupéry', text: 'O poveste scurtă despre prietenie, răbdare și despre ce înseamnă să «îmblânzești» pe cineva, adică să construiești o legătură în timp.' },
+    gand: 'Timpul pe care îl petreci cu cineva este ceea ce îl face important pentru tine.',
+    idee: { titlu: 'Zece minute fără ecrane', text: 'Apropierea nu se construiește în marile momente, ci în cele mici, repetate. Zece minute pe zi, doar tu și celălalt, fără telefoane: o plimbare, un ceai, un joc. Pare puțin, dar se adună.' },
+  },
+  {
+    zi: 23,
+    carte: { titlu: 'Letters to a Young Poet', autor: 'Rainer Maria Rilke', text: 'Zece scrisori despre singurătate, răbdare și a trăi întrebările înainte de răspunsuri. O carte mică, de citit încet, lângă o lumânare.' },
+    gand: 'Ai voie să nu ai toate răspunsurile. Ai voie să trăiești întrebările.',
+    idee: { titlu: 'Recunoștința, în trei lucruri', text: 'Înainte să adormi, notează trei lucruri mici care au mers bine azi: o cafea caldă, un mesaj, un zâmbet. Cercetările arată că a căuta, în mod deliberat, ce e bun ne ajută să ne simțim mai bine în timp.' },
+  },
+  {
+    zi: 24,
+    carte: { titlu: 'O carte din copilărie, recitită', autor: 'Alegerea ta', text: 'În seara asta nu îți recomand un titlu nou. Caută cartea care ți-a plăcut cel mai mult când erai mic și recitește un capitol. Lasă-ți copilul din tine să se așeze lângă lumină.' },
+    gand: 'Ai ajuns până aici cu grijă pentru tine. Mulțumesc că ai fost alături de mine în aceste 24 de zile.',
+    idee: { titlu: 'Ce rămâne', text: 'Dincolo de cărți și idei, rămân relațiile: cei cu care râzi, cei care te ascultă, cei pe care îi asculți. Îngrijește-le, și începe cu tine. Crăciun liniștit și un an nou blând, cu mai multă pace în suflet. Cu drag, Cristina' },
+  },
+];
