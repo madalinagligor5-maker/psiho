@@ -7,7 +7,7 @@
 <meta name="description" content="Adam Cristina, psiholog clinician în Timișoara. Ședințe individuale, evaluare psihologică și sprijin pentru anxietate, epuizare și dificultăți relaționale.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Adam Cristina">
-<meta name="theme-color" content="#F8F1EA">
+<meta name="theme-color" content="#F6FAFB">
 <link rel="canonical" href="https://cristinaadam.ro/">
 <link rel="alternate" hreflang="ro-RO" href="https://cristinaadam.ro/">
 <link rel="alternate" type="application/rss+xml" title="Articole Adam Cristina" href="https://cristinaadam.ro/rss.xml">
@@ -27,6 +27,8 @@
 <meta name="twitter:description" content="Ședințe individuale și evaluări psihologice, în Timișoara și online.">
 <meta name="twitter:image" content="https://cristinaadam.ro/assets/images/adam-cristina-psiholog.jpeg">
 <link rel="preload" href="/assets/fonts/Caveat-logo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SourceSerif4-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/AtkinsonNext-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -119,28 +121,60 @@
     font-family:"Caveat"; font-style:normal; font-weight:400 700; font-display:swap;
     src:url("/assets/fonts/Caveat-logo.woff2") format("woff2");
   }
+  @font-face {
+    font-family: "Source Serif 4";
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url("/assets/fonts/SourceSerif4-normal-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  @font-face {
+    font-family: "Source Serif 4";
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url("/assets/fonts/SourceSerif4-normal-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: "Atkinson Hyperlegible Next";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("/assets/fonts/AtkinsonNext-normal-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  @font-face {
+    font-family: "Atkinson Hyperlegible Next";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("/assets/fonts/AtkinsonNext-normal-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
   :root{
-    --bg:#F8F1EA; --surface:#FFFDFC; --surface-2:#F2E3D8;
-    --ink:#3C2B26; --ink-soft:#6F5B53; --ink-faint:#907B72;
-    --line:#E8D8CD; --line-2:#D9C3B6;
-    --sage:#747860; --sage-bg:#E7E6D8;
-    --lav:#B87665; --lav-bg:#F1DCD3;
-    --bleu:#9A6658; --azur:#F4E4DC;
+    --bg:#F6FAFB; --surface:#FFFFFF; --surface-2:#E3F0F5;
+    --ink:#20323A; --ink-soft:#46585F; --ink-faint:#5B6E77;
+    --line:#D3E2E6; --line-2:#B9CED3;
+    --sage:#3E6152; --sage-bg:#E6F0E5;
+    --lav:#5E4E86; --lav-bg:#EDE9F5;
+    --bleu:#2E5A6B; --azur:#E3F0F5;
     --accent:var(--sage);
-    --shadow:0 1px 2px rgba(80,48,37,.04), 0 18px 48px rgba(104,66,50,.09);
-    --serif:"Iowan Old Style",Georgia,"Times New Roman",serif;
-    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --shadow:0 1px 2px rgba(32,50,58,.04), 0 18px 48px rgba(32,50,58,.07);
+    --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+    --sans:"Atkinson Hyperlegible Next",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     --r:16px; --ease:cubic-bezier(.16,1,.3,1);
     --wrap:min(1200px,92vw);
   }
   @media (prefers-color-scheme:dark){
     :root{
-      --bg:#241A17; --surface:#30231F; --surface-2:#392721;
-      --ink:#F6ECE6; --ink-soft:#D0BBB0; --ink-faint:#AA9185;
-      --line:#49342D; --line-2:#60463C;
-      --sage:#C4C6A8; --sage-bg:#3E4032;
-      --lav:#DCA997; --lav-bg:#4A302A;
-      --bleu:#D7A18F; --azur:#432E28;
+      --bg:#121C20; --surface:#1B282D; --surface-2:#223238;
+      --ink:#EAF3F5; --ink-soft:#B9CBD1; --ink-faint:#93A9B0;
+      --line:#2E4147; --line-2:#3F565D;
+      --sage:#A8CDB5; --sage-bg:#24352C;
+      --lav:#C9BEE3; --lav-bg:#2E2A40;
+      --bleu:#8FC3D6; --azur:#1F3138;
       --shadow:0 1px 2px rgba(0,0,0,.25), 0 18px 50px rgba(0,0,0,.32);
     }
   }
@@ -433,6 +467,7 @@
   @media(prefers-reduced-motion:reduce){.card,.feel li,.btn{transition:none}}
 
 </style>
+<link rel="stylesheet" href="/assets/css/home-v2.css">
 <!-- Google Tag Manager, cu Consent Mode v2: totul refuzat pana la accept in banner -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -455,6 +490,8 @@
 <body>
 
 <a class="skip-link" href="#continut">Sari la conținut</a>
+
+<div id="smooth-wrapper"><div id="smooth-content">
 
 <section class="advent" id="advent" aria-labelledby="advent-titlu">
   <div class="advent__stars" aria-hidden="true"><i style="left:43%;top:25%;font-size:16px;animation-delay:2.3s">✦</i><i style="left:11%;top:74%;font-size:8px;animation-delay:1.3s">✦</i><i style="left:9%;top:70%;font-size:10px;animation-delay:0.1s">✦</i><i style="left:57%;top:59%;font-size:8px;animation-delay:0.8s">✦</i><i style="left:72%;top:60%;font-size:8px;animation-delay:2.9s">✦</i><i style="left:17%;top:34%;font-size:8px;animation-delay:2.0s">✦</i><i style="left:52%;top:12%;font-size:10px;animation-delay:0.2s">✦</i><i style="left:19%;top:43%;font-size:16px;animation-delay:0.5s">✦</i><i style="left:17%;top:79%;font-size:12px;animation-delay:2.0s">✦</i><i style="left:89%;top:29%;font-size:8px;animation-delay:2.0s">✦</i><i style="left:83%;top:30%;font-size:12px;animation-delay:0.3s">✦</i><i style="left:93%;top:14%;font-size:8px;animation-delay:2.2s">✦</i><i style="left:65%;top:74%;font-size:16px;animation-delay:2.7s">✦</i><i style="left:61%;top:80%;font-size:16px;animation-delay:1.3s">✦</i><i style="left:33%;top:29%;font-size:10px;animation-delay:0.3s">✦</i><i style="left:40%;top:73%;font-size:16px;animation-delay:3.1s">✦</i><i style="left:95%;top:63%;font-size:12px;animation-delay:2.1s">✦</i><i style="left:11%;top:21%;font-size:16px;animation-delay:0.6s">✦</i><i style="left:45%;top:25%;font-size:16px;animation-delay:1.5s">✦</i><i style="left:87%;top:15%;font-size:12px;animation-delay:1.2s">✦</i><i style="left:46%;top:82%;font-size:16px;animation-delay:2.0s">✦</i><i style="left:60%;top:14%;font-size:8px;animation-delay:3.3s">✦</i><i style="left:62%;top:91%;font-size:8px;animation-delay:0.2s">✦</i><i style="left:91%;top:45%;font-size:16px;animation-delay:1.0s">✦</i><i style="left:51%;top:91%;font-size:12px;animation-delay:0.1s">✦</i><i style="left:61%;top:51%;font-size:10px;animation-delay:2.1s">✦</i></div>
@@ -533,7 +570,6 @@
     <div class="hero__glow"></div>
     <div class="wrap hero__layout">
       <div class="hero__copy">
-      <p class="eyebrow rise in">Adam Cristina · psiholog clinician</p>
       <h1 class="rise in d1">Psiholog în Timișoara.<br><em>Claritate, fără grabă.</em></h1>
       <p class="lede rise in d2" data-c="hero_lede">Ofer ședințe individuale și evaluări psihologice pentru adulți care trec prin anxietate, epuizare sau dificultăți relaționale, în Timișoara și online.</p>
       <div class="hero__cta rise in d3">
@@ -546,7 +582,7 @@
           <img src="/assets/images/adam-cristina-psiholog.jpeg" width="1254" height="1254" alt="Adam Cristina, psiholog clinician în Timișoara" fetchpriority="high">
         </figure>
         <p class="hero__aside-kicker">Abordarea mea</p>
-        <p class="hero__aside-title">Nu caut vinovatul.<br>Caut tiparul.</p>
+        <p class="hero__aside-title">Nu caut vinovatul.<br>Caut <span class="marcaj">tiparul<span class="marcaj__linie" aria-hidden="true"></span></span>.</p>
         <p class="hero__aside-note">Cabinet în Timișoara · ședințe online<br>Cod CPR 26689 · regim autonom</p>
         <a href="#despre" class="text-link">Despre mine</a>
       </aside>
@@ -557,7 +593,6 @@
   <section class="band intro" id="despre">
     <div class="wrap intro__grid">
       <div>
-        <p class="eyebrow band__eyebrow rise">Despre mine</p>
         <p class="big rise d1">Sunt <span class="who">Adam Cristina</span>, <span data-c="cine_tail">psiholog clinician și psihoterapeut în formare.</span></p>
       </div>
       <div class="rise d2">
@@ -568,68 +603,135 @@
     </div>
   </section>
 
-  <div class="divider"></div>
 
   <!-- AI AJUNS AICI -->
-  <section class="band">
-    <div class="wrap">
-      <p class="eyebrow band__eyebrow rise">Ai ajuns aici pentru că</p>
-      <h2 class="lead rise d1">Poți cere sprijin înainte ca lucrurile să devină copleșitoare.</h2>
-      <ul class="feel">
-        <li class="rise"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg></span><span>Te trezești obosit chiar și după o noapte întreagă, și nu mai știi de când.</span></li>
-        <li class="rise d1"><span class="badge lav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></svg></span><span>Le duci pe toate, dar simți că nimeni nu te mai întreabă pe tine ce ai nevoie.</span></li>
-        <li class="rise d2"><span class="badge az"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 10a4 4 0 1 1 8 0c0 3-4 4-4 7"/><circle cx="12" cy="20" r="0.6" fill="currentColor"/></svg></span><span>Aceleași tensiuni revin, cu oameni diferiți, și te întrebi ce anume ține de tine.</span></li>
-        <li class="rise d3"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 15c0-4 3-7 7-7s7 3 7 7M9 15v3M15 15v3"/></svg></span><span>Gândurile nu se opresc seara, iar dimineața o iau de la capăt.</span></li>
-      </ul>
+  <section class="band" aria-labelledby="titlu-recunoastere">
+    <div class="wrap recunoastere">
+      <div class="recunoastere__cap rise">
+        <h2 class="lead" id="titlu-recunoastere">Ai ajuns aici pentru că…</h2>
+        <p>Poți cere sprijin înainte ca lucrurile să devină copleșitoare.</p>
+      </div>
+      <ol class="recunoastere__lista">
+        <li class="rise"><span class="recunoastere__nr" aria-hidden="true">01</span><p>Te trezești obosit chiar și după o noapte întreagă, și nu mai știi de când.</p></li>
+        <li class="rise"><span class="recunoastere__nr" aria-hidden="true">02</span><p>Le duci pe toate, dar simți că nimeni nu te mai întreabă pe tine ce ai nevoie.</p></li>
+        <li class="rise"><span class="recunoastere__nr" aria-hidden="true">03</span><p>Aceleași tensiuni revin, cu oameni diferiți, și te întrebi ce anume ține de tine.</p></li>
+        <li class="rise"><span class="recunoastere__nr" aria-hidden="true">04</span><p>Gândurile nu se opresc seara, iar dimineața o iau de la capăt.</p></li>
+      </ol>
     </div>
   </section>
 
-  <!-- CUM LUCRAM -->
-  <section class="band" id="cum" style="background:var(--surface-2)">
+  <!-- CUM LUCREZ — momentul paginii: ramura creste pe scroll -->
+  <section class="band band--azur tipar" id="cum" aria-labelledby="titlu-tipar">
     <div class="wrap">
-      <p class="eyebrow band__eyebrow rise">Cum lucrez</p>
-      <h2 class="lead rise d1">Înțelegem contextul, nu doar simptomul.</h2>
-      <p class="muted rise d2" style="margin-top:1.2rem; max-width:60ch">Mă uit la felul în care experiențele, relațiile și rolurile tale se leagă de ceea ce trăiești acum. Când observi mai clar un tipar, poți începe să alegi alt răspuns, pas cu pas.</p>
-      <blockquote class="quote rise d2">
-        <p>Nu ești problema pe care trebuie să o reparăm. Ești persoana cu care lucrăm.</p>
-        <cite>abordarea mea, pe scurt</cite>
-      </blockquote>
-    </div>
-  </section>
+      <header class="tipar__cap rise">
+        <h2 class="lead" id="titlu-tipar">Înțelegem contextul, nu doar simptomul.</h2>
+        <p class="muted">Mă uit la felul în care experiențele, relațiile și rolurile tale se leagă de ceea ce trăiești acum. Când observi mai clar un tipar, poți începe să alegi alt răspuns, pas cu pas.</p>
+      </header>
 
-  <!-- SERVICII -->
-  <section class="band" id="servicii">
-    <div class="wrap">
-      <p class="eyebrow band__eyebrow rise">Ședințe și evaluări</p>
-      <h2 class="lead rise d1">Prețurile, de la început.</h2>
-      <p class="muted rise d2" style="margin-top:1rem; max-width:52ch">Afișez costurile direct, ca să poți decide în cunoștință de cauză dacă serviciul ți se potrivește.</p>
-      <div class="svc">
-        <div class="card rise"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 18c0-4 3-6 8-6s8 2 8 6"/><circle cx="12" cy="7" r="3"/></svg></span><h3>Ședință individuală</h3><p class="price"><span data-c="pret_individual">150</span> lei <small>· 50 min</small></p><p class="desc">O conversație confidențială, cu obiective stabilite împreună și spațiu pentru ceea ce îți este greu să pui în cuvinte.</p><a class="card__link" href="/servicii/consiliere-psihologica-timisoara/">Detalii despre consiliere →</a></div>
-        <div class="card rise d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><h3>Ședință online</h3><p class="price"><span data-c="pret_online">150</span> lei <small>· 50 min</small></p><p class="desc">Aceeași ședință, de oriunde ai un spațiu liniștit. Potrivită pentru un program încărcat sau pentru distanță.</p><a class="card__link" href="/servicii/psiholog-online/">Cum funcționează online →</a></div>
-        <div class="card rise d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M9 3h6l-1 6h3l-8 12 2-8H6z"/></svg></span><h3>Evaluare psihologică</h3><p class="price"><span data-c="pret_evaluare">180</span> lei <small>· 50 min</small></p><p class="desc">Una sau mai multe întâlniri, instrumente standardizate și discutarea rezultatelor, finalizate cu un raport de evaluare.</p><a class="card__link" href="/servicii/evaluare-psihologica-timisoara/">Detalii despre evaluare →</a></div>
-        <div class="card rise d3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><h3>Fișe CES și încadrare grad</h3><p class="price"><span data-c="pret_fise">180</span> lei</p><p class="desc">Documentație psihologică pentru comisiile de evaluare: cerințe educaționale speciale și încadrare în grad de handicap.</p></div>
+      <div class="tipar__corp">
+        <div class="tipar__fig" aria-hidden="true">
+          <svg class="tipar__svg" viewBox="0 0 360 560" fill="none" focusable="false">
+            <g class="tipar__legaturi">
+              <path d="M62 388 C 8 300, 18 150, 158 64"/>
+              <path d="M298 292 C 352 210, 316 104, 202 62"/>
+              <path d="M70 186 C 52 150, 96 96, 158 68"/>
+            </g>
+            <path class="tipar__tulpina" d="M180 548 C 172 480 188 440 180 380 C 172 320 190 270 180 210 C 172 150 188 112 180 72"/>
+            <path class="tipar__ram" d="M180 424 C 150 424 108 414 66 388"/>
+            <path class="tipar__ram" d="M180 318 C 214 316 262 308 300 292"/>
+            <path class="tipar__ram" d="M180 212 C 150 212 108 204 72 186"/>
+            <g class="tipar__nod"><circle cx="62" cy="386" r="7"/><text x="86" y="418" text-anchor="start">familia</text></g>
+            <g class="tipar__nod"><circle cx="304" cy="290" r="7"/><text x="284" y="322" text-anchor="end">cuplul</text></g>
+            <g class="tipar__nod"><circle cx="68" cy="184" r="7"/><text x="92" y="212" text-anchor="start">munca</text></g>
+            <g class="tipar__frunze">
+              <path d="M180 500 C 196 490 214 492 226 502 C 212 512 194 512 180 500 Z"/>
+              <path d="M180 360 C 164 350 146 352 134 362 C 148 372 166 372 180 360 Z"/>
+              <path d="M180 262 C 196 252 214 254 226 264 C 212 274 194 274 180 262 Z"/>
+              <path d="M180 140 C 164 130 146 132 134 142 C 148 152 166 152 180 140 Z"/>
+            </g>
+            <g class="tipar__varf">
+              <circle cx="180" cy="52" r="9"/><circle cx="162" cy="40" r="5.5"/><circle cx="199" cy="38" r="4.5"/>
+              <text x="180" y="18" text-anchor="middle">simptomul</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="tipar__pasi">
+          <span class="tipar__fir" aria-hidden="true"><span class="tipar__fir-linie"></span></span>
+          <article class="tipar__pas">
+            <h3>Începem cu tine</h3>
+            <p>Nu cu o listă de simptome. Cu cine ești, cu ce ai cărat până aici, cu ce ți-a fost greu să spui cuiva.</p>
+          </article>
+          <article class="tipar__pas">
+            <h3>Familia în care ai crescut</h3>
+            <p>Reguli nescrise, roluri primite fără să le alegi: cel care împacă, cel care tace, cel care duce totul. Cândva au fost cea mai bună soluție.</p>
+          </article>
+          <article class="tipar__pas">
+            <h3>Cuplul de acum</h3>
+            <p>Aceeași ceartă, cu oameni diferiți. Uneori nu e despre el sau despre ea, ci despre ce se rejoacă între voi.</p>
+          </article>
+          <article class="tipar__pas">
+            <h3>Munca</h3>
+            <p>Epuizarea nu vine doar din cât muncești. Vine și din ce ți se cere să fii acolo, și din cât de rar ești întrebat cum îți este.</p>
+          </article>
+          <article class="tipar__pas tipar__pas--final">
+            <h3>Simptomul, citit altfel</h3>
+            <p>Anxietatea, oboseala, somnul prost sunt semnale, nu defecte. Când vezi tiparul care le leagă, încetezi să te cerți cu ele și începi să le citești.</p>
+            <blockquote class="tipar__citat"><p>Nu ești problema pe care trebuie să o reparăm. Ești persoana cu care lucrăm.</p></blockquote>
+          </article>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- SERVICII -->
+  <section class="band" id="servicii" aria-labelledby="titlu-servicii">
+    <div class="wrap tarife">
+      <div class="tarife__cap rise">
+        <h2 class="lead" id="titlu-servicii">Prețurile, de la început.</h2>
+        <p>Afișez costurile direct, ca să poți decide în cunoștință de cauză dacă serviciul ți se potrivește.</p>
+      </div>
+      <dl class="tarife__registru">
+        <div class="tarife__rand tarife__rand--intai rise">
+          <dt>Ședința de cunoaștere<span>20 de minute. Îmi spui ce cauți, îți explic cum lucrez. Fără obligația de a continua.</span></dt>
+          <dd>gratuită</dd>
+        </div>
+        <div class="tarife__rand rise">
+          <dt>Ședință individuală<span>50 min · O conversație confidențială, cu obiective stabilite împreună și spațiu pentru ceea ce îți este greu să pui în cuvinte.</span><a href="/servicii/consiliere-psihologica-timisoara/">Detalii despre consiliere →</a></dt>
+          <dd><span data-c="pret_individual">150</span> lei</dd>
+        </div>
+        <div class="tarife__rand rise">
+          <dt>Ședință online<span>50 min · Aceeași ședință, de oriunde ai un spațiu liniștit. Potrivită pentru un program încărcat sau pentru distanță.</span><a href="/servicii/psiholog-online/">Cum funcționează online →</a></dt>
+          <dd><span data-c="pret_online">150</span> lei</dd>
+        </div>
+        <div class="tarife__rand rise">
+          <dt>Evaluare psihologică<span>50 min · Una sau mai multe întâlniri, instrumente standardizate și discutarea rezultatelor, finalizate cu un raport de evaluare.</span><a href="/servicii/evaluare-psihologica-timisoara/">Detalii despre evaluare →</a></dt>
+          <dd><span data-c="pret_evaluare">180</span> lei</dd>
+        </div>
+        <div class="tarife__rand rise">
+          <dt>Fișe CES și încadrare grad<span>Documentație psihologică pentru comisiile de evaluare: cerințe educaționale speciale și încadrare în grad de handicap.</span></dt>
+          <dd><span data-c="pret_fise">180</span> lei</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
   <!-- PASI -->
-  <section class="band" style="background:var(--surface-2)">
+  <section class="band" aria-labelledby="titlu-pasi">
     <div class="wrap">
-      <p class="eyebrow band__eyebrow rise">De la primul mesaj la prima ședință</p>
-      <h2 class="lead rise d1">Patru pași, în ritmul tău.</h2>
-      <div class="steps">
-        <div class="step rise"><h3>Iei legătura</h3><p>Un formular scurt, un mesaj sau un email. Nu e nevoie să explici totul dinainte.</p></div>
-        <div class="step rise d1"><h3>Ședința de cunoaștere</h3><p>Douăzeci de minute, gratuit. Afli cum lucrez și îmi spui ce cauți, fără niciun angajament.</p></div>
-        <div class="step rise d2"><h3>Decizi tu</h3><p>Dacă simți că ți se potrivește abordarea mea, stabilim prima ședință. Dacă nu, e la fel de firesc.</p></div>
-        <div class="step rise d3"><h3>Începem</h3><p>La cabinet sau online, la un interval pe care îl stabilim împreună.</p></div>
+      <h2 class="lead rise" id="titlu-pasi">De la primul mesaj la prima ședință, în patru pași.</h2>
+      <div class="pasi2">
+        <div class="pasi2__pas rise"><span class="pasi2__nr" aria-hidden="true">1</span><h3>Iei legătura</h3><p>Un formular scurt, un mesaj sau un email. Nu e nevoie să explici totul dinainte.</p></div>
+        <div class="pasi2__pas rise"><span class="pasi2__nr" aria-hidden="true">2</span><h3>Ședința de cunoaștere</h3><p>Douăzeci de minute, gratuit. Afli cum lucrez și îmi spui ce cauți, fără niciun angajament.</p></div>
+        <div class="pasi2__pas rise"><span class="pasi2__nr" aria-hidden="true">3</span><h3>Decizi tu</h3><p>Dacă simți că ți se potrivește abordarea mea, stabilim prima ședință. Dacă nu, e la fel de firesc.</p></div>
+        <div class="pasi2__pas rise"><span class="pasi2__nr" aria-hidden="true">4</span><h3>Începem</h3><p>La cabinet sau online, la un interval pe care îl stabilim împreună.</p></div>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section class="band" id="intrebari">
+  <section class="band band--azur" id="intrebari">
     <div class="wrap" style="max-width:min(820px,92vw)">
-      <p class="eyebrow band__eyebrow rise">Întrebări frecvente</p>
       <h2 class="lead rise d1">Ce e util să știi înainte să ne auzim.</h2>
       <div class="faq rise d1">
         <details><summary>De unde știu dacă mi-ar fi util sprijinul psihologic?<span class="plus"></span></summary><div class="ans">Nu trebuie să aștepți o criză sau un diagnostic. Poți veni cu o dificultate concretă, cu o stare care persistă sau pur și simplu cu nevoia de a înțelege mai bine ce ți se întâmplă. Discuția inițială te ajută să vezi dacă abordarea mea ți se potrivește.</div></details>
@@ -645,9 +747,7 @@
   <section class="band" id="contact">
     <div class="wrap">
       <div class="final rise">
-        <div class="final__glow"></div>
-        <p class="eyebrow" style="justify-content:center">Când ești gata</p>
-        <h2>Putem începe cu o conversație scurtă.</h2>
+                <h2>Putem începe cu o conversație scurtă.</h2>
         <p>Discuția de cunoaștere durează 20 de minute, este gratuită și nu te obligă să continui. Îmi spui pe scurt ce cauți, îți explic felul în care lucrez și vedem dacă are sens să stabilim o primă ședință.</p>
         <form class="form" id="contact-form">
           <input type="hidden" name="access_key" id="w3key" value="beedf521-7a91-4329-9b2f-816696abb58d">
@@ -671,7 +771,6 @@
   <section class="band" id="newsletter">
     <div class="wrap newsletter rise">
       <div>
-        <p class="eyebrow">Newsletter</p>
         <h2>Psihologie explicată fără grabă.</h2>
         <p>Primești articole noi și idei practice despre anxietate, epuizare, relații și parenting. Fără mesaje dese și fără promisiuni simpliste.</p>
       </div>
@@ -729,6 +828,8 @@
     </div>
   </div>
 </footer>
+
+</div></div><!-- /smooth -->
 
 <script>
   (function(){
@@ -793,16 +894,20 @@
         });
       });
     }
-    // Reveal on scroll
-    var risers = document.querySelectorAll('.rise:not(.in)');
-    if('IntersectionObserver' in window && !reduce){
-      var io = new IntersectionObserver(function(entries){
-        entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-      }, {threshold:.14, rootMargin:'0px 0px -8% 0px'});
-      risers.forEach(function(el){ io.observe(el); });
-    } else {
-      risers.forEach(function(el){ el.classList.add('in'); });
-    }
+    // Reveal on scroll. Cu GSAP incarcat (home-v2.js), aparitiile le conduce GSAP;
+    // aici ramane varianta de rezerva.
+    document.addEventListener('DOMContentLoaded', function(){
+      if(window.gsap && window.ScrollTrigger) return;
+      var risers = document.querySelectorAll('.rise:not(.in)');
+      if('IntersectionObserver' in window && !reduce){
+        var io = new IntersectionObserver(function(entries){
+          entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+        }, {threshold:.14, rootMargin:'0px 0px -8% 0px'});
+        risers.forEach(function(el){ io.observe(el); });
+      } else {
+        risers.forEach(function(el){ el.classList.add('in'); });
+      }
+    });
     // Fundal viu: rețea de fire și noduri care se leagă (tiparul). Culori exacte
     // din brand, citite din CSS. Calm, respiră. Se oprește la reduced-motion.
     (function network(){
@@ -874,5 +979,9 @@
     });
   })();
 </script>
+<script defer src="/assets/js/vendor/gsap.min.js"></script>
+<script defer src="/assets/js/vendor/ScrollTrigger.min.js"></script>
+<script defer src="/assets/js/vendor/ScrollSmoother.min.js"></script>
+<script defer src="/assets/js/home-v2.js"></script>
 </body>
 </html>

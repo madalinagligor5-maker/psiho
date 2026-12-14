@@ -1,0 +1,191 @@
+/* ==========================================================================
+   Pagina principala — redesign „v2" (se incarca DUPA <style>-ul din index.html).
+
+   Paleta e cea a clientei (ceata, azur, salvie, lavanda, bleu); tokenii din
+   :root sunt actualizati in index.html si base.css. Disciplina culorilor:
+     bleu    = doar actiuni (butoane)
+     lavanda = rar: marcajul din titlu si „tiparul" din sectiunea Cum lucrez
+     salvie  = ramura, linkuri, suprafete calme
+   Fara gradiente pe suprafete, fara glassmorphism, fara etichete (kickers)
+   deasupra titlurilor. Bannerul de Advent ramane neschimbat.
+   ========================================================================== */
+
+/* Bannerul de Advent isi pastreaza fontul si culorile vechi. */
+.advent, .advent-bar { --serif: "Iowan Old Style", Georgia, "Times New Roman", serif; }
+
+.sr-only-v2 { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+
+/* ---- Antet: plin, fara blur ------------------------------------------------ */
+header.top { background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.marca { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02em; }
+.btn { background: var(--bleu); color: #fff; box-shadow: none; border-radius: 10px; }
+.btn:hover { background: color-mix(in srgb, var(--bleu) 86%, #000); }
+@media (prefers-color-scheme: dark) { .btn { color: #0F1D22; } .btn:hover { background: color-mix(in srgb, var(--bleu) 88%, #fff); } }
+nav.main a:hover { color: var(--ink); }
+
+/* Cu smooth scroll activ (doar desktop cu mouse), antetul iese din container
+   si e fixat de JS; aici doar aspectul. */
+header.top.top--fixed { position: fixed; left: 0; right: 0; top: 0; z-index: 60; will-change: transform; }
+
+/* ---- Benzi ---------------------------------------------------------------- */
+section.band { padding: clamp(4rem, 3rem + 6vw, 8rem) 0; }
+.band--azur  { background: var(--surface-2); }
+.band--verde { background: var(--sage-bg); }
+.divider { display: none; }
+
+h2.lead {
+  font-size: clamp(1.9rem, 1.3rem + 2vw, 3rem);
+  line-height: 1.12; letter-spacing: -0.018em; max-width: 22ch; font-weight: 600;
+}
+p { text-wrap: pretty; }
+
+/* ---- Hero ----------------------------------------------------------------- */
+.hero { min-height: auto; padding: clamp(2.5rem, 1.5rem + 5vw, 6rem) 0 clamp(3.5rem, 2rem + 6vw, 7rem); }
+.hero__glow { display: none; }
+.hero__canvas { opacity: .55; }
+.hero h1 {
+  font-size: clamp(2.4rem, 1.2rem + 3.8vw, 4.1rem);
+  line-height: 1.04; letter-spacing: -0.03em; font-weight: 600; margin-top: 0; max-width: 13ch;
+}
+.hero h1 em { font-style: normal; font-weight: 600; color: var(--sage); }
+.hero .lede { font-family: var(--serif); font-size: clamp(1.15rem, 1.05rem + .5vw, 1.3rem); line-height: 1.55; max-width: 40ch; color: var(--ink); }
+.hero__cta { margin-top: 2rem; }
+.hero__note { color: var(--ink-soft); }
+.hero__layout { gap: clamp(2.5rem, 6vw, 4rem); }
+@media (min-width: 60rem) { .hero__layout { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); } }
+.hero__portrait::after { border-color: color-mix(in srgb, var(--lav) 60%, transparent); }
+.hero__portrait img { box-shadow: none; }
+.hero__aside-title { font: 600 clamp(1.5rem, 1.2rem + 1vw, 1.9rem)/1.2 var(--serif); }
+.hero__aside-kicker { color: var(--ink-soft); }
+
+/* Marcajul de sub „tiparul": banda plata de lavanda, trasata la incarcare. */
+.marcaj { position: relative; display: inline-block; isolation: isolate; }
+.marcaj__linie {
+  position: absolute; z-index: -1; left: -.04em; right: -.04em; bottom: .06em; height: .32em;
+  background: var(--lav-bg); transform-origin: left center;
+}
+@media (prefers-color-scheme: dark) { .marcaj__linie { background: color-mix(in srgb, var(--lav) 45%, transparent); } }
+
+/* ---- Intro personal -------------------------------------------------------- */
+.intro .who { font-family: var(--serif); font-style: normal; font-weight: 600; color: var(--sage); }
+.intro p.big { font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.6rem); max-width: 24ch; }
+
+/* ---- Recunoasteri: note de caiet, nu carduri ------------------------------- */
+.recunoastere { display: grid; gap: var(--s5, 3rem); }
+@media (min-width: 60rem) {
+  .recunoastere { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(3rem, 7vw, 7rem); align-items: start; }
+}
+.recunoastere__cap h2 { margin-bottom: 1.2rem; }
+.recunoastere__cap p { color: var(--ink-soft); max-width: 36ch; }
+.recunoastere__lista { list-style: none; margin: 0; padding: 0; }
+.recunoastere__lista li {
+  display: grid; grid-template-columns: 2.75rem 1fr; gap: 1rem; align-items: baseline;
+  padding: 1.5rem 0; border-top: 1px solid var(--line-2);
+}
+.recunoastere__lista li:last-child { border-bottom: 1px solid var(--line-2); }
+.recunoastere__nr { font-family: "Caveat", var(--serif); font-size: 1.6rem; line-height: 1; color: var(--sage); }
+.recunoastere__lista p {
+  margin: 0; max-width: 30ch; font-family: var(--serif);
+  font-size: clamp(1.3rem, 1.05rem + .9vw, 1.75rem); line-height: 1.32; letter-spacing: -.008em;
+}
+
+/* ---- TIPARUL: momentul paginii --------------------------------------------- */
+.tipar__cap { max-width: 44rem; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.tipar__cap h2 { margin-bottom: 1.2rem; }
+.tipar__cap p { max-width: 54ch; }
+.tipar__corp { position: relative; }
+.tipar__fig { display: none; }
+.tipar__pasi { position: relative; padding-left: 2rem; }
+.tipar__fir { position: absolute; left: .35rem; top: .6rem; bottom: .6rem; width: 2px; background: color-mix(in srgb, var(--sage) 22%, transparent); border-radius: 2px; }
+.tipar__fir-linie { position: absolute; inset: 0; background: var(--sage); transform-origin: top center; border-radius: 2px; }
+.tipar__pas { position: relative; padding-block: 2rem; }
+.tipar__pas::before {
+  content: ""; position: absolute; left: -2rem; top: 2.45rem; width: .8rem; height: .8rem;
+  border-radius: 50%; background: var(--surface-2); border: 2px solid var(--sage);
+}
+.tipar__pas--final::before { background: var(--lav-bg); border-color: var(--lav); width: 1rem; height: 1rem; left: -2.1rem; }
+.tipar__pas h3 { font-size: clamp(1.45rem, 1.2rem + 1vw, 2rem); margin-bottom: .9rem; }
+.tipar__pas p { max-width: 42ch; margin: 0; color: var(--ink); }
+.tipar__citat { margin: 2rem 0 0; padding: 1.4rem 1.5rem; background: var(--surface); border: 1px solid var(--lav-bg); border-radius: 12px; max-width: 34ch; }
+.tipar__citat p { font-family: var(--serif); font-size: clamp(1.25rem, 1.1rem + .8vw, 1.6rem); line-height: 1.3; color: var(--lav); font-weight: 600; }
+
+@media (min-width: 60rem) {
+  .tipar__corp { display: grid; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); gap: clamp(3rem, 7vw, 7rem); }
+  .tipar__fig { display: block; align-self: start; height: min(78vh, 40rem); position: sticky; top: 7rem; }
+  .smooth .tipar__fig { position: static; }
+  .tipar__svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .tipar__pasi { padding-left: 0; }
+  .tipar__fir, .tipar__pas::before { display: none; }
+  .tipar__pas { min-height: 68vh; display: flex; flex-direction: column; justify-content: center; padding-block: 3rem; }
+  .tipar__pas:first-of-type { min-height: 58vh; }
+  .tipar__pas--final { min-height: 72vh; }
+  .gsap .tipar__pas { transition: opacity .4s var(--ease); }
+  .gsap:not(.reduce) .tipar__pas { opacity: .72; }   /* ~5:1 pe fundalul azur */
+  .gsap:not(.reduce) .tipar__pas.activ, .gsap:not(.reduce) .tipar__pas--final { opacity: 1; }
+}
+.tipar__tulpina, .tipar__ram { stroke: var(--sage); stroke-width: 2; stroke-linecap: round; fill: none; }
+.tipar__frunze path { fill: color-mix(in srgb, var(--sage) 38%, var(--surface-2)); }
+.tipar__nod circle { fill: var(--surface-2); stroke: var(--sage); stroke-width: 2; }
+.tipar__nod text { font-family: var(--serif); font-size: 17px; font-weight: 600; fill: var(--ink); }
+.tipar__varf circle { fill: var(--lav-bg); stroke: var(--lav); stroke-width: 1.5; }
+.tipar__varf text { font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; fill: var(--lav); }
+.tipar__legaturi path { stroke: var(--lav); stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 1 7; fill: none; }
+@media (max-width: 59.99rem) {
+  .gsap:not(.reduce) .tipar__pas::before { transition: background-color .3s var(--ease); }
+  .gsap:not(.reduce) .tipar__pas:not(.activ)::before { background: var(--surface-2); }
+  .gsap:not(.reduce) .tipar__pas.activ::before { background: var(--sage); }
+  .gsap:not(.reduce) .tipar__pas--final.activ::before { background: var(--lav); }
+}
+
+/* ---- Servicii: registru, nu carduri ---------------------------------------- */
+.tarife { display: grid; gap: 3rem; }
+@media (min-width: 60rem) { .tarife { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(3rem, 7vw, 7rem); align-items: start; } }
+.tarife__cap h2 { margin-bottom: 1.2rem; }
+.tarife__cap p { max-width: 40ch; color: var(--ink-soft); }
+.tarife__registru { margin: 0; }
+.tarife__rand { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: baseline; padding-block: 1.9rem; border-top: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); }
+.tarife__rand:last-child { border-bottom: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); }
+.tarife__rand dt { font-family: var(--serif); font-size: clamp(1.3rem, 1.1rem + .8vw, 1.75rem); font-weight: 600; line-height: 1.2; }
+.tarife__rand dt span { display: block; margin-top: .5rem; font-family: var(--sans); font-size: .98rem; font-weight: 400; line-height: 1.55; color: var(--ink-soft); max-width: 42ch; }
+.tarife__rand dt a { display: inline-block; margin-top: .6rem; font-family: var(--sans); font-size: .95rem; font-weight: 600; color: var(--sage); text-underline-offset: 4px; }
+.tarife__rand dd { margin: 0; font-family: var(--serif); font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.3rem); font-weight: 600; white-space: nowrap; font-variant-numeric: lining-nums; }
+.tarife__rand dd small { font-family: var(--sans); font-size: .85rem; font-weight: 400; color: var(--ink-soft); }
+.tarife__rand--intai dd { color: var(--bleu); }
+@media (prefers-color-scheme: dark) { .tarife__rand--intai dd { color: var(--bleu); } }
+
+/* ---- Pasi ------------------------------------------------------------------ */
+.pasi2 { display: grid; gap: 2.5rem 2rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+@media (min-width: 40rem) { .pasi2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .pasi2 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pasi2__pas { position: relative; padding-top: 2.6rem; border-top: 2px solid color-mix(in srgb, var(--sage) 35%, transparent); }
+.pasi2__nr {
+  position: absolute; top: -1.15rem; left: 0; width: 2.2rem; height: 2.2rem; display: grid; place-items: center;
+  border-radius: 50%; background: var(--bg); border: 2px solid var(--sage); font-family: var(--serif); font-weight: 600; color: var(--sage);
+}
+.pasi2__pas h3 { font-size: 1.3rem; margin-bottom: .6rem; }
+.pasi2__pas p { margin: 0; font-size: .98rem; line-height: 1.6; color: var(--ink-soft); }
+
+/* ---- FAQ ------------------------------------------------------------------- */
+.faq summary { font-size: clamp(1.15rem, 1.05rem + .5vw, 1.4rem); }
+.faq .plus::before, .faq .plus::after { background: var(--sage); }
+
+/* ---- Contact si newsletter: fara luminita, suprafete plate ------------------ */
+.final { background: var(--surface); box-shadow: none; }
+.final__glow { display: none; }
+.newsletter { background: var(--lav-bg); }
+@media (prefers-color-scheme: dark) { .newsletter { background: color-mix(in srgb, var(--lav) 14%, var(--surface)); } }
+.form-msg.ok { color: var(--sage); }
+
+/* ---- Interactiuni discrete -------------------------------------------------- */
+.btn { transition: background-color .15s var(--ease), transform .15s var(--ease); }
+.btn:hover { transform: none; }
+.btn:active { transform: translateY(1px); }
+:focus-visible { outline: 3px solid var(--bleu); outline-offset: 3px; }
+@media (prefers-color-scheme: dark) { :focus-visible { outline-color: var(--sage); } }
+
+/* ---- Aparitii la scroll ---------------------------------------------------- */
+.gsap .rise { transition: none; }
+.fara-gsap .rise { opacity: 1; transform: none; }
+.smooth { scroll-behavior: auto; }
+
+@media (prefers-reduced-motion: reduce) { .marcaj__linie { transform: none !important; } }

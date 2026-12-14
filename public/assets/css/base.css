@@ -3,27 +3,60 @@
   font-family:"Caveat"; font-style:normal; font-weight:400 700; font-display:swap;
   src:url("/assets/fonts/Caveat-logo.woff2") format("woff2");
 }
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/assets/fonts/SourceSerif4-normal-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/assets/fonts/SourceSerif4-normal-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/AtkinsonNext-normal-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/AtkinsonNext-normal-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 :root{
-  --bg:#F8F1EA; --surface:#FFFDFC; --surface-2:#F2E3D8;
-  --ink:#3C2B26; --ink-soft:#6F5B53; --ink-faint:#907B72;
-  --line:#E8D8CD; --line-2:#D9C3B6;
-  --sage:#747860; --sage-bg:#E7E6D8;
-  --lav:#B87665; --lav-bg:#F1DCD3;
-  --bleu:#9A6658; --azur:#F4E4DC;
-  --shadow:0 1px 2px rgba(80,48,37,.04), 0 18px 48px rgba(104,66,50,.09);
-  --serif:"Iowan Old Style",Georgia,"Times New Roman",serif;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --bg:#F6FAFB; --surface:#FFFFFF; --surface-2:#E3F0F5;
+  --ink:#20323A; --ink-soft:#46585F; --ink-faint:#5B6E77;
+  --line:#D3E2E6; --line-2:#B9CED3;
+  --sage:#3E6152; --sage-bg:#E6F0E5;
+  --lav:#5E4E86; --lav-bg:#EDE9F5;
+  --bleu:#2E5A6B; --azur:#E3F0F5;
+  --shadow:0 1px 2px rgba(32,50,58,.04), 0 18px 48px rgba(32,50,58,.07);
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Atkinson Hyperlegible Next",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --r:16px; --ease:cubic-bezier(.16,1,.3,1); --wrap:min(1200px,92vw);
 }
 @media (prefers-color-scheme:dark){
   :root{
-    --bg:#241A17; --surface:#30231F; --surface-2:#392721;
-    --ink:#F6ECE6; --ink-soft:#D0BBB0; --ink-faint:#AA9185;
-    --line:#49342D; --line-2:#60463C;
-    --sage:#C4C6A8; --sage-bg:#3E4032; --lav:#DCA997; --lav-bg:#4A302A; --bleu:#D7A18F; --azur:#432E28;
+    --bg:#121C20; --surface:#1B282D; --surface-2:#223238;
+    --ink:#EAF3F5; --ink-soft:#B9CBD1; --ink-faint:#93A9B0;
+    --line:#2E4147; --line-2:#3F565D;
+    --sage:#A8CDB5; --sage-bg:#24352C; --lav:#C9BEE3; --lav-bg:#2E2A40; --bleu:#8FC3D6; --azur:#1F3138;
     --shadow:0 1px 2px rgba(0,0,0,.25), 0 18px 50px rgba(0,0,0,.32);
   }
 }
+.advent-bar,.advent{--serif:"Iowan Old Style",Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:1.0625rem; line-height:1.65; -webkit-font-smoothing:antialiased}
@@ -44,7 +77,7 @@ a{color:var(--sage)}
 .advent-bar__sub{opacity:.85}
 .advent-bar__cta{flex:none;background:#E9C87A;color:#1F3A2B;font-weight:700;font-size:.82rem;padding:.3rem .85rem;border-radius:999px;white-space:nowrap}
 @media(max-width:700px){.advent-bar{justify-content:space-between;gap:.6rem;font-size:.82rem;padding:.5rem .8rem;text-align:left}.advent-bar__sub,.advent-bar__star{display:none}}
-header.top{position:sticky; top:0; z-index:40; background:color-mix(in srgb,var(--bg) 82%,transparent); backdrop-filter:saturate(140%) blur(12px); border-bottom:1px solid var(--line)}
+header.top{position:sticky; top:0; z-index:40; background:var(--bg); border-bottom:1px solid var(--line)}
 .bar{width:var(--wrap); margin-inline:auto; display:flex; align-items:center; gap:1.5rem; height:74px}
 .bar .marca{margin-right:auto}
 .marca{display:inline-flex;align-items:center;gap:.72rem;font-family:"Caveat",var(--serif); font-weight:700; font-size:1.7rem; line-height:1; text-decoration:none; color:var(--ink); white-space:nowrap}
@@ -56,9 +89,9 @@ nav.main a{text-decoration:none; color:var(--ink-soft); font-size:.95rem; font-w
 nav.main a:hover{color:var(--ink)}
 nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--sage);text-underline-offset:.45rem}
 @media (min-width:900px){ nav.main{display:flex} }
-.btn{display:inline-flex; align-items:center; gap:.5rem; font:inherit; font-weight:600; font-size:.95rem; text-decoration:none; cursor:pointer; border:0; border-radius:999px; padding:.7rem 1.35rem; background:var(--sage); color:#fff; transition:transform .2s var(--ease),background .2s; box-shadow:0 6px 18px color-mix(in srgb,var(--sage) 30%,transparent); flex:none}
-@media (prefers-color-scheme:dark){ .btn{color:#10201A} }
-.btn:hover{transform:translateY(-2px);background:color-mix(in srgb,var(--sage) 88%,var(--ink))}
+.btn{display:inline-flex; align-items:center; gap:.5rem; font:inherit; font-weight:600; font-size:.95rem; text-decoration:none; cursor:pointer; border:0; border-radius:999px; padding:.7rem 1.35rem; background:var(--bleu); color:#fff; transition:transform .2s var(--ease),background .2s; box-shadow:none; flex:none}
+@media (prefers-color-scheme:dark){ .btn{color:#0F1D22} .btn:hover{background:color-mix(in srgb,var(--bleu) 88%,#fff)} }
+.btn:hover{transform:none;background:color-mix(in srgb,var(--bleu) 86%,#000)}
 .btn:active{transform:translateY(0) scale(.98)}
 
 /* article listing */
