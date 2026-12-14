@@ -26,11 +26,15 @@ $puncte = [
 
   <?php foreach ($puncte as [$y, $latura, $ton]): ?>
     <?php $rot = $latura === 1 ? -28 : -152; ?>
+    <?php /* Grupul exterior doar așază frunza (atributul transform); cel interior
+             se leagănă din CSS. Separate, ca animația să nu suprascrie poziția. */ ?>
     <g class="botanic__grup" transform="translate(50 <?= $y ?>) rotate(<?= $rot ?>)">
-      <path class="botanic__ram" d="M0 0 L 10 0"/>
-      <path class="botanic__frunza<?= $ton === 'cald' ? ' botanic__frunza--cald' : '' ?>"
-            d="M10 0 C 18 -7, 34 -6, 46 0 C 34 6, 18 7, 10 0 Z"/>
-      <path class="botanic__vena" d="M13 0 Q 28 0, 43 0"/>
+      <g class="botanic__sway">
+        <path class="botanic__ram" d="M0 0 L 10 0"/>
+        <path class="botanic__frunza<?= $ton === 'cald' ? ' botanic__frunza--cald' : '' ?>"
+              d="M10 0 C 18 -7, 34 -6, 46 0 C 34 6, 18 7, 10 0 Z"/>
+        <path class="botanic__vena" d="M13 0 Q 28 0, 43 0"/>
+      </g>
     </g>
   <?php endforeach ?>
 

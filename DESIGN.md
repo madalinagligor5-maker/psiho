@@ -12,6 +12,14 @@ typography:
     titlu: 1.5rem
     h2: 1.75rem
     h1: 2.5rem
+  # Trepte fluide folosite pe pagina de acasa (acasa.css). Documentate aici ca să
+  # fie intenționate, nu „în afara scării".
+  fluidH2: clamp(1.9rem, 1.3rem + 2vw, 3rem)
+  fluidHero: clamp(2.6rem, 1.3rem + 5.2vw, 5.4rem)
+  fluidLead: clamp(1.3rem, 1.05rem + 0.9vw, 1.75rem)
+  fluidH3: clamp(1.3rem, 1.1rem + 0.8vw, 1.75rem)
+  fluidArticolMare: clamp(1.8rem, 1.3rem + 1.8vw, 2.7rem)
+  fluidPret: clamp(1.5rem, 1.2rem + 1.2vw, 2.3rem)
   corp:
     fontFamily: "Atkinson Hyperlegible Next"
     fontSize: 1.125rem
@@ -92,6 +100,22 @@ schimbat la revizuire e notat la final.
 > relaxată la „mișcare calmă" (§5 în PRODUCT.md, rescris) — apariții blânde la
 > scroll, legănarea botanică, ridicarea cardurilor la hover; totul dezactivat la
 > `prefers-reduced-motion`. Toate perechile noi de culori sunt verificate WCAG.
+
+---
+
+## Actualizare — pagina de acasă „v2"
+
+- **Layout:** benzi pe toată lățimea, cu fundal propriu (ceață, azur pal, verde
+  pal, bleu la final). Hero asimetric (titlu + arc cu ramură). Prețurile sunt un
+  registru, nu carduri. Fără etichete mici în majuscule deasupra titlurilor
+  (detectate de Impeccable ca tipar generic).
+- **Momentul unic:** ramura care crește pe scroll în „Cum lucrăm" — familia,
+  cuplul, munca sunt ramuri laterale; la final, legăturile lavandă către vârf
+  (simptomul) arată „tiparul". Desktop: figură fixată; telefon: fir vertical.
+- **Culori:** bleu = doar acțiuni; lavandă = rar (marcajul din titlu, tiparul).
+- **Imagini:** un plasator clar pentru cabinet; pune `assets/images/cabinet.webp`
+  și apare automat.
+- Codul: `acasa.css`, `acasa.js`, `miscare.js` (global: apariții + smooth scroll).
 
 ---
 

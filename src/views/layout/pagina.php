@@ -51,6 +51,9 @@ $analiza  = config('analiza');
 <link rel="preload" href="<?= e(asset('assets/fonts/AtkinsonNext-normal-latin.woff2')) ?>" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="<?= e(asset('assets/fonts/Caveat-logo.woff2')) ?>" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="<?= e(asset('assets/css/site.css')) ?>">
+<?php if (!empty($pagina_acasa)): ?>
+<link rel="stylesheet" href="<?= e(asset('assets/css/acasa.css')) ?>">
+<?php endif ?>
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ro_RO">
@@ -131,12 +134,16 @@ $analiza  = config('analiza');
 <?php endif ?>
 </head>
 
-<body>
+<body<?= !empty($pagina_acasa) ? ' class="acasa"' : '' ?>>
 
 <a class="sari-la-continut" href="#continut">Sari la conținut</a>
 
 <!-- Bară de progres la scroll -->
 <div class="progres-scroll" aria-hidden="true"><div class="progres-scroll__bara"></div></div>
+
+<?php /* Învelișul cerut de ScrollSmoother (doar pe desktop cu mouse, vezi miscare.js).
+        Elementele fixe (bară de progres, WhatsApp, CTA mobil, cookies) rămân în afară. */ ?>
+<div id="smooth-wrapper"><div id="smooth-content">
 
 <header class="antet">
   <div class="invelis">
@@ -248,6 +255,8 @@ $analiza  = config('analiza');
   </div>
 </footer>
 
+</div></div><!-- /smooth -->
+
 <?php if ($whatsapp !== '' && !str_contains($whatsapp, 'COMPLETEZ')): ?>
 <a class="whatsapp"
    href="https://wa.me/<?= e($whatsapp) ?>"
@@ -273,6 +282,14 @@ $analiza  = config('analiza');
 
 <?= view('layout/banner-cookies') ?>
 
+<?php /* GSAP, găzduit local (fără CDN — GDPR și performanță). Ordinea contează. */ ?>
+<script src="<?= e(asset('assets/js/vendor/gsap.min.js')) ?>" defer></script>
+<script src="<?= e(asset('assets/js/vendor/ScrollTrigger.min.js')) ?>" defer></script>
+<script src="<?= e(asset('assets/js/vendor/ScrollSmoother.min.js')) ?>" defer></script>
 <script src="<?= e(asset('assets/js/site.js')) ?>" defer></script>
+<script src="<?= e(asset('assets/js/miscare.js')) ?>" defer></script>
+<?php if (!empty($pagina_acasa)): ?>
+<script src="<?= e(asset('assets/js/acasa.js')) ?>" defer></script>
+<?php endif ?>
 </body>
 </html>

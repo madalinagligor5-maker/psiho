@@ -1,0 +1,609 @@
+/* ==========================================================================
+   Pagina de acasa — stratul „v2".
+
+   Se încarcă DUPĂ site.css, doar pe prima pagină. Nu înlocuiește nimic din
+   site.css: pagina nouă folosește clase proprii (.banda, .hero2, .tipar, ...),
+   așa că celelalte pagini rămân neschimbate.
+
+   Paleta e aceeași a clientei (variabilele din site.css). Disciplina:
+     bleu    = doar acțiuni (butoane)
+     lavandă = rar: marcajul din titlu și „tiparul" din momentul principal
+     salvie  = ramura botanică și suprafețele calme
+   Fără gradiente pe suprafețe, fără sclipici, fără umbre grele.
+
+   Mișcarea: miscare.js (apariții, smooth scroll) și acasa.js (hero + momentul
+   „tiparul"). Tot ce e ascuns inițial se arată de la sine dacă GSAP nu se
+   încarcă, sau dacă vizitatorul a cerut mai puțină mișcare.
+   ========================================================================== */
+
+.vizual-ascuns {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Legăturile mici ale firului vechi nu au ce căuta pe pagina asta. */
+.acasa .sectiune::before,
+.acasa .cu-fir::before { display: none; }
+
+/* --------------------------------------------------------------------------
+   Benzi: fiecare secțiune are o bandă pe toată lățimea, cu fundal propriu.
+   Ritmul vine din alternarea suprafețelor, nu din ornamente.
+   -------------------------------------------------------------------------- */
+
+.banda { padding-block: clamp(4rem, 3rem + 6vw, 8rem); }
+.banda--azur  { background: var(--azur); }
+.banda--verde { background: var(--verde-pal); }
+.banda--hero  { padding-block: clamp(2.5rem, 1.5rem + 5vw, 6rem) clamp(3.5rem, 2rem + 6vw, 7rem); }
+
+.banda__in {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+.acasa h2 {
+  font-size: clamp(1.9rem, 1.3rem + 2vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+}
+
+/* Fără rânduri cu un singur cuvânt la capăt de paragraf. */
+.acasa p { text-wrap: pretty; }
+
+/* Textul de pe benzile colorate: piatra pe fundal tintat e la limită (4.4:1),
+   așa că folosim varianta mai închisă. */
+.banda--azur .meta,
+.banda--verde .meta { color: var(--cerneala-moale); }
+
+/* --------------------------------------------------------------------------
+   Apariții: stare inițială (GSAP le animă). Fără JS sau fără GSAP, rămân vizibile.
+   -------------------------------------------------------------------------- */
+
+.js [data-apare],
+.js [data-intrare] { opacity: 0; }
+.js [data-apare].vizibil,
+.js [data-intrare].vizibil { opacity: 1; }
+.fara-gsap [data-apare],
+.fara-gsap [data-intrare] { opacity: 1; }
+.gsap .reveal { transition: none; }
+
+/* --------------------------------------------------------------------------
+   1. HERO — asimetric: titlul în stânga, o ramură mare în arcul din dreapta.
+   -------------------------------------------------------------------------- */
+
+.hero2 {
+  display: grid;
+  gap: clamp(2.5rem, 6vw, 4rem);
+  align-items: center;
+}
+@media (min-width: 60rem) {
+  .hero2 { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
+}
+
+.hero2 h1 {
+  font-size: clamp(2.6rem, 1.3rem + 5.2vw, 5.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.028em;
+  font-weight: 600;
+  max-width: 11.5ch;
+  margin: 0 0 var(--s4);
+  text-wrap: balance;
+}
+
+/* Marcajul de sub „tiparul": o bandă plată de lavandă, trasată la încărcare. */
+.marcaj {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+}
+.marcaj__linie {
+  position: absolute;
+  z-index: -1;
+  left: -0.04em; right: -0.04em;
+  bottom: 0.06em;
+  height: 0.3em;
+  background: var(--lavanda);
+  transform-origin: left center;
+}
+
+.hero2__sub {
+  font-family: var(--font-display);
+  font-size: var(--t-corp-mare);
+  line-height: 1.55;
+  max-width: 40ch;
+  margin-bottom: var(--s4);
+}
+.hero2__actiuni {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s3);
+}
+.hero2__meta { color: var(--cerneala-moale); font-size: var(--t-mic); max-width: 24ch; }
+
+/* Arcul: o formă plată, verde pal, cu ramura înăuntru. */
+.hero2__arc {
+  position: relative;
+  width: 100%;
+  max-width: 24rem;
+  aspect-ratio: 4 / 5.2;
+  justify-self: center;
+  background: var(--verde-pal);
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+  border-bottom-left-radius: var(--raza-mediu);
+  border-bottom-right-radius: var(--raza-mediu);
+}
+@media (min-width: 60rem) { .hero2__arc { justify-self: end; max-width: 26rem; } }
+@media (max-width: 39.99rem) { .hero2__arc { max-width: 15rem; } }
+
+.hero2__luna {
+  position: absolute;
+  top: 9%; right: 7%;
+  width: 14%; aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--lavanda);
+}
+.hero2__planta {
+  position: absolute;
+  inset: 12% 18% 0;
+}
+.hero2__planta .botanic { height: 100%; width: 100%; }
+.hero2__planta .botanic__frunza       { opacity: 0.95; }
+.hero2__planta .botanic__frunza--cald { opacity: 0.95; }
+.hero2__planta .botanic__tulpina,
+.hero2__planta .botanic__ram { stroke-width: 1.6; }
+
+/* --------------------------------------------------------------------------
+   2. RECUNOAȘTERI — note de caiet, nu listă cu iconițe.
+   -------------------------------------------------------------------------- */
+
+.recunoastere {
+  display: grid;
+  gap: var(--s5);
+}
+@media (min-width: 60rem) {
+  .recunoastere {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(3rem, 7vw, 7rem);
+    align-items: start;
+  }
+  .recunoastere__nota { grid-column: 2; }
+}
+.recunoastere__intro {
+  font-family: var(--font-display);
+  font-size: var(--t-corp-mare);
+  line-height: 1.55;
+}
+
+.recunoastere__lista {
+  list-style: none;
+  margin: 0; padding: 0;
+  counter-reset: none;
+}
+.recunoastere__lista li {
+  display: grid;
+  grid-template-columns: 2.75rem 1fr;
+  gap: var(--s2);
+  align-items: baseline;
+  padding-block: var(--s3);
+  border-top: 1px solid var(--salvie);
+}
+.recunoastere__lista li:last-child { border-bottom: 1px solid var(--salvie); }
+.recunoastere__nr {
+  font-family: "Caveat", var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--salvie-inchis);
+}
+.recunoastere__lista p {
+  margin: 0;
+  max-width: 30ch;
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 1.05rem + 0.9vw, 1.75rem);
+  line-height: 1.32;
+  letter-spacing: -0.008em;
+}
+.recunoastere__nota { color: var(--cerneala-moale); max-width: 46ch; }
+
+/* --------------------------------------------------------------------------
+   3. TIPARUL — momentul paginii.
+
+   Desktop: figura (ramura) stă fixată în stânga și se desenează pe măsură ce
+   citești; fiecare context (familia, cuplul, munca) e o ramură laterală.
+   Telefon: fără figură; un fir vertical în stânga textului, desenat pe scroll.
+   -------------------------------------------------------------------------- */
+
+.tipar__cap { max-width: 44rem; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.tipar__cap h2 { margin-bottom: var(--s3); }
+.tipar__cap p:last-child { max-width: 52ch; }
+
+.tipar__corp { position: relative; }
+
+/* Figura e ascunsă pe telefon. */
+.tipar__fig { display: none; }
+
+/* Firul de pe telefon. */
+.tipar__pasi { position: relative; padding-left: 2rem; }
+.tipar__fir {
+  position: absolute;
+  left: 0.35rem; top: 0.6rem; bottom: 0.6rem;
+  width: 2px;
+  background: rgb(62 97 82 / 0.2);
+  border-radius: 2px;
+}
+.tipar__fir-linie {
+  position: absolute;
+  inset: 0;
+  background: var(--salvie-inchis);
+  transform-origin: top center;
+  border-radius: 2px;
+}
+
+.tipar__pas {
+  position: relative;
+  padding-block: var(--s4);
+}
+.tipar__pas::before {
+  content: "";
+  position: absolute;
+  left: -2rem; top: 2.15rem;
+  width: 0.8rem; height: 0.8rem;
+  border-radius: 50%;
+  background: var(--azur);
+  border: 2px solid var(--salvie-inchis);
+}
+.tipar__pas--final::before {
+  background: var(--lavanda);
+  border-color: var(--lavanda-text);
+  width: 1rem; height: 1rem;
+  left: -2.1rem;
+}
+.tipar__pas h3 {
+  font-size: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+  margin-bottom: var(--s2);
+}
+.tipar__pas p { max-width: 42ch; margin-bottom: 0; }
+
+.tipar__citat {
+  margin: var(--s4) 0 var(--s3);
+  padding: var(--s3) var(--s3);
+  background: var(--alb);
+  border-radius: var(--raza-mediu);
+  border: 1px solid var(--lavanda);
+}
+.tipar__citat p {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.65rem);
+  line-height: 1.3;
+  color: var(--lavanda-text);
+  font-weight: 600;
+  max-width: 24ch;
+}
+.tipar__link { margin-top: var(--s2); }
+
+/* Desktop. */
+@media (min-width: 60rem) {
+  .tipar__corp {
+    display: grid;
+    grid-template-columns: minmax(0, 27rem) minmax(0, 1fr);
+    gap: clamp(3rem, 7vw, 7rem);
+  }
+  .tipar__fig {
+    display: block;
+    align-self: start;
+    height: min(78vh, 40rem);
+    /* Fără smooth scroll (reduced-motion, touch) rămâne fixată nativ. Cu smooth
+       scroll, o fixează ScrollTrigger (sticky nu merge în containerul animat). */
+    position: sticky;
+    top: 2rem;
+  }
+  .smooth .tipar__fig { position: static; }
+  .tipar__svg { width: 100%; height: 100%; display: block; overflow: visible; }
+
+  .tipar__pasi { padding-left: 0; }
+  .tipar__fir,
+  .tipar__pas::before { display: none; }
+
+  .tipar__pas {
+    min-height: 68vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: var(--s5);
+  }
+  .tipar__pas:first-of-type { min-height: 58vh; }
+  .tipar__pas--final { min-height: 72vh; }
+
+  /* Pasul activ e plin; ceilalți se estompează. Doar cu GSAP și fără reduced-motion. */
+  .gsap .tipar__pas { transition: opacity 400ms var(--usor); }
+  /* 0.72 pe azur dă ~5:1: pașii inactivi rămân lizibili (WCAG AA). */
+  .gsap:not(.reduce) .tipar__pas { opacity: 0.72; }
+  .gsap:not(.reduce) .tipar__pas.activ,
+  .gsap:not(.reduce) .tipar__pas--final { opacity: 1; } /* ultimul poartă un link: nu-l estompăm */
+}
+
+/* Desenul SVG */
+.tipar__tulpina,
+.tipar__ram {
+  stroke: var(--salvie-inchis);
+  stroke-width: 2;
+  stroke-linecap: round;
+  fill: none;
+}
+.tipar__frunze path { fill: var(--salvie); }
+.tipar__nod circle {
+  fill: var(--azur);
+  stroke: var(--salvie-inchis);
+  stroke-width: 2;
+}
+.tipar__nod text {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  fill: var(--cerneala);
+}
+.tipar__varf circle { fill: var(--lavanda); stroke: var(--lavanda-text); stroke-width: 1.5; }
+.tipar__varf text {
+  font-family: var(--font-corp);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  fill: var(--lavanda-text);
+}
+.tipar__legaturi path {
+  stroke: var(--lavanda-text);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-dasharray: 1 7;
+  fill: none;
+}
+
+/* --------------------------------------------------------------------------
+   4. CINE SUNTEM
+   -------------------------------------------------------------------------- */
+
+.echipa2 { display: grid; gap: var(--s5); align-items: center; }
+@media (min-width: 60rem) {
+  .echipa2 {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: clamp(3rem, 7vw, 7rem);
+  }
+}
+.echipa2__text h2 { margin-bottom: var(--s3); }
+.echipa2__lista {
+  list-style: none;
+  margin: var(--s4) 0;
+  padding: 0;
+}
+.echipa2__lista li {
+  display: grid;
+  gap: 0.2rem;
+  padding-block: var(--s3);
+  border-top: 1px solid var(--salvie);
+}
+.echipa2__lista li:last-child { border-bottom: 1px solid var(--salvie); }
+.echipa2__nume {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 1.15rem + 1vw, 1.9rem);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+}
+.echipa2__rol { color: var(--cerneala-moale); }
+
+/* Plasator clar pentru imagine. Dacă există assets/images/cabinet.webp, apare poza. */
+.slot-foto {
+  margin: 0;
+  aspect-ratio: 4 / 4.6;
+  width: 100%;
+  max-width: 30rem;
+  justify-self: center;
+  display: grid;
+  place-content: center;
+  gap: var(--s2);
+  padding: var(--s4);
+  text-align: center;
+  background: var(--verde-pal);
+  border: 2px dashed var(--salvie-inchis);
+  border-radius: var(--raza-mediu);
+  color: var(--cerneala-moale);
+}
+.slot-foto__eticheta { font-size: var(--t-mic); line-height: 1.5; max-width: 26ch; margin-inline: auto; }
+.slot-foto__cale { font-family: ui-monospace, monospace; font-size: var(--t-nota); color: var(--salvie-inchis); }
+.slot-foto--plin { padding: 0; border: 0; overflow: hidden; display: block; }
+.slot-foto--plin img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* --------------------------------------------------------------------------
+   5. PREȚURI — registru, nu carduri.
+   -------------------------------------------------------------------------- */
+
+.tarife { display: grid; gap: var(--s5); }
+@media (min-width: 60rem) {
+  .tarife {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(3rem, 7vw, 7rem);
+    align-items: start;
+  }
+  .tarife__link { grid-column: 2; }
+}
+.tarife__cap h2 { margin-bottom: var(--s3); }
+.tarife__cap p:last-child { max-width: 40ch; color: var(--cerneala); }
+
+.tarife__registru { margin: 0; }
+.tarife__rand {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--s3);
+  align-items: baseline;
+  padding-block: var(--s4);
+  border-top: 1px solid rgb(32 50 58 / 0.22);
+}
+.tarife__rand:last-child { border-bottom: 1px solid rgb(32 50 58 / 0.22); }
+.tarife__rand dt {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.tarife__rand dt span {
+  display: block;
+  margin-top: 0.4rem;
+  font-family: var(--font-corp);
+  font-size: var(--t-mic);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--cerneala-moale);
+  max-width: 40ch;
+}
+.tarife__rand dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.3rem);
+  font-weight: 600;
+  white-space: nowrap;
+  font-variant-numeric: lining-nums;
+}
+.tarife__rand--intai dd { color: var(--bleu); }
+
+/* --------------------------------------------------------------------------
+   6. PAȘI
+   -------------------------------------------------------------------------- */
+
+.pasi2__cap { margin-bottom: clamp(2.5rem, 5vw, 4rem); max-width: 40rem; }
+.pasi2__lista {
+  list-style: none;
+  margin: 0; padding: 0;
+  display: grid;
+  gap: var(--s5) var(--s4);
+}
+@media (min-width: 40rem) { .pasi2__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .pasi2__lista { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.pasi2__lista li { position: relative; padding-top: var(--s5); border-top: 2px solid var(--salvie); }
+.pasi2__nr {
+  position: absolute;
+  top: -1.1rem; left: 0;
+  width: 2.2rem; height: 2.2rem;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--crem);
+  border: 2px solid var(--salvie-inchis);
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--salvie-inchis);
+}
+.pasi2__lista h3 { font-size: var(--t-h3); margin-bottom: var(--s1); }
+.pasi2__lista p { margin: 0; font-size: var(--t-mic); line-height: 1.6; }
+
+/* --------------------------------------------------------------------------
+   7. ARTICOLE
+   -------------------------------------------------------------------------- */
+
+.lectura__cap { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.lectura__lista { display: grid; gap: 0; }
+@media (min-width: 60rem) {
+  .lectura__lista {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    column-gap: clamp(3rem, 6vw, 6rem);
+  }
+  .lectura__articol--mare { grid-row: span 2; }
+}
+.lectura__articol {
+  padding-block: var(--s4);
+  border-top: 1px solid rgb(32 50 58 / 0.22);
+}
+.lectura__articol h3 {
+  font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.65rem);
+  margin: var(--s1) 0 var(--s2);
+}
+.lectura__articol--mare h3 { font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.7rem); line-height: 1.12; }
+.lectura__articol h3 a { color: var(--cerneala); text-decoration: none; }
+.lectura__articol p:last-child { margin: 0; max-width: 48ch; }
+.lectura__toate { margin-top: var(--s4); }
+
+/* --------------------------------------------------------------------------
+   8. FAQ
+   -------------------------------------------------------------------------- */
+
+.faq2 { display: grid; gap: var(--s5); }
+@media (min-width: 60rem) {
+  .faq2 {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(3rem, 7vw, 7rem);
+    align-items: start;
+  }
+}
+.faq2 .intrebare summary { font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem); }
+
+/* --------------------------------------------------------------------------
+   Interacțiuni discrete (butoane, linkuri): doar CSS, fără bounce.
+   -------------------------------------------------------------------------- */
+
+.acasa .buton {
+  transition:
+    background-color var(--d-rapid) var(--usor),
+    border-color var(--d-rapid) var(--usor),
+    color var(--d-rapid) var(--usor),
+    transform var(--d-rapid) var(--usor);
+}
+.acasa .buton:active { transform: translateY(1px); }
+.acasa .progres-scroll__bara { background: var(--bleu); }
+
+/* Apăsare și focus lizibile și la tastatură. */
+.acasa a:focus-visible,
+.acasa summary:focus-visible {
+  outline: 3px solid var(--bleu);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Reduced motion: totul e vizibil din start, desenul e complet, nimic nu se
+   mișcă. (Aparițiile devin simple fade-uri din JS.)
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .marcaj__linie { transform: none !important; }
+}
+
+/* Telefon: nodurile firului se umplu când firul ajunge la ele. */
+@media (max-width: 59.99rem) {
+  .gsap:not(.reduce) .tipar__pas::before { transition: background-color 300ms var(--usor); }
+  .gsap:not(.reduce) .tipar__pas:not(.activ)::before { background: var(--azur); }
+  .gsap:not(.reduce) .tipar__pas.activ::before { background: var(--salvie-inchis); }
+  .gsap:not(.reduce) .tipar__pas--final.activ::before { background: var(--lavanda-text); }
+}
+
+/* --------------------------------------------------------------------------
+   9. CHEMARE LA ACȚIUNE — bandă bleu: închiderea paginii. Butonul se inversează
+   (crem pe bleu), ca să rămână singurul punct luminos.
+   -------------------------------------------------------------------------- */
+
+.banda--bleu { background: var(--bleu); color: var(--alb); }
+.banda--bleu h2 { color: var(--alb); }
+.chemare2 { display: grid; gap: var(--s5); align-items: center; }
+@media (min-width: 60rem) {
+  .chemare2 { grid-template-columns: minmax(0, 1fr) minmax(0, 14rem); gap: clamp(3rem, 8vw, 8rem); }
+}
+.chemare2__text h2 { margin-bottom: var(--s3); max-width: 16ch; }
+.chemare2__text p { color: rgb(246 250 251 / 0.92); max-width: 46ch; margin-bottom: var(--s4); }
+.banda--bleu .buton--principal { background: var(--crem); color: var(--bleu); }
+.banda--bleu .buton--principal:hover { background: var(--alb); color: var(--bleu); }
+.banda--bleu a:focus-visible { outline-color: var(--alb); }
+.chemare2__planta { width: 9rem; justify-self: center; }
+@media (min-width: 60rem) { .chemare2__planta { width: 100%; justify-self: end; } }
+.chemare2__planta .botanic__tulpina,
+.chemare2__planta .botanic__ram,
+.chemare2__planta .botanic__vena { stroke: rgb(246 250 251 / 0.75); }
+.chemare2__planta .botanic__frunza { fill: rgb(246 250 251 / 0.3); opacity: 1; }
+.chemare2__planta .botanic__frunza--cald,
+.chemare2__planta .botanic__bob { fill: var(--lavanda); opacity: 1; }
+
+.recunoastere__cap h2 { margin-bottom: var(--s3); }

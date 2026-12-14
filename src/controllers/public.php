@@ -20,6 +20,8 @@ function pagina_acasa(): void
         'descriere' => 'Cabinet de psihologie din Timișoara. Anxietate, depresie, burnout, terapie de familie, '
             . 'evaluări și documentație psihologică. „Nu caut vinovatul, caut tiparul.”',
         'ruta'      => '/',
+        'fara_fir'  => true,
+        'pagina_acasa' => true,
         'articole'  => Articol::recente(3),
         'faq'       => Faq::toate(true),
         'psihologi' => Psiholog::toti(),

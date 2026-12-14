@@ -96,6 +96,10 @@ nimic nu zboară, nimic nu se repetă insistent.
   singură dată), ramura botanică ce se leagănă foarte lent, ridicare ușoară a
   cardurilor la hover, plus tranzițiile de dinainte (hover/focus, meniu mobil,
   validare formular, acordeon FAQ).
+- **Adăugat (pagina de acasă):** GSAP + ScrollTrigger, găzduite local în
+  `public_html/assets/js/vendor/`. Smooth scroll ușor DOAR pe desktop cu mouse
+  (ScrollSmoother), nativ pe telefon și la reduced-motion. Un singur moment
+  legat de scroll: ramura care crește în „Cum lucrăm" (`acasa.js`).
 - **Interzis:** parallax, bounce, overshoot, animații care se repetă agresiv,
   orice mișcare care agită.
 - `prefers-reduced-motion` înlocuiește mișcarea cu opacitate; conținutul e

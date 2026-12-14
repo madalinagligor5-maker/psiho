@@ -25,8 +25,13 @@
 
   var vreaMiscare = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var deRevelat = document.querySelectorAll('.reveal');
+  if (!window.gsap) document.documentElement.classList.add('fara-gsap');
 
-  if (vreaMiscare && 'IntersectionObserver' in window && deRevelat.length) {
+  // Dacă GSAP e încărcat, aparițiile le conduce miscare.js; aici rămâne doar
+  // varianta de rezervă (fără GSAP).
+  if (window.gsap) {
+    /* miscare.js se ocupă */
+  } else if (vreaMiscare && 'IntersectionObserver' in window && deRevelat.length) {
     var observator = new IntersectionObserver(function (intrari) {
       intrari.forEach(function (intrare) {
         if (intrare.isIntersecting) {
@@ -56,8 +61,8 @@
   var ctaPrag = 0;
 
   // Pragul de la care apare CTA-ul mobil: după ce trece de hero (sau ~500px).
-  var hero = document.querySelector('.hero');
-  ctaPrag = hero ? Math.max(320, hero.offsetTop + hero.offsetHeight - 120) : 500;
+  var hero = document.querySelector('.hero, .banda--hero');
+  ctaPrag = hero ? Math.max(320, hero.getBoundingClientRect().bottom + (window.scrollY || 0) - 120) : 500;
 
   var tichetScroll = false;
   function laScroll() {
